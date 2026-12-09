@@ -1,0 +1,9 @@
+mask,scenario,potential
+000,robust_precomputed,0.4957968650735023
+001,robust_precomputed,0.5349225731344933
+010,robust_precomputed,0.6019011699755393
+011,robust_precomputed,0.6393024655796231
+100,robust_precomputed,0.5293220629070974
+101,robust_precomputed,0.5830957302275606
+110,robust_precomputed,0.6214912022392943
+111,robust_precomputed,0.6734832741993144

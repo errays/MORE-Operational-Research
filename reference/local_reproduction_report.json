@@ -1,0 +1,21 @@
+{
+  "files_compared": 60,
+  "byte_identical": 60,
+  "byte_mismatches": [],
+  "article_tables_byte_identical": true,
+  "article_table_rows": 117,
+  "exact_certificates_verified": 49,
+  "native_regression_requested": true,
+  "python": "3.13.5",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "PYTHONHASHSEED": null
+  },
+  "studio30_advanced_byte_identical": true,
+  "studio25_integration_byte_identical": true,
+  "diagnostic_differences": {},
+  "unexpected_differences": [],
+  "scientific_reproduction_passed": true
+}

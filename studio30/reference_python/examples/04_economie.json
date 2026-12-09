@@ -1,0 +1,65 @@
+{
+  "name": "Économie",
+  "variables": [
+    "activité A",
+    "activité B"
+  ],
+  "baseline": [
+    10,
+    5
+  ],
+  "objectives": [
+    {
+      "name": "Valeur ajoutée",
+      "coeff": [
+        3,
+        5
+      ],
+      "lower": 0,
+      "upper": 200,
+      "sense": "max",
+      "weight": 1
+    },
+    {
+      "name": "Émissions",
+      "coeff": [
+        2,
+        1
+      ],
+      "lower": 0,
+      "upper": 80,
+      "sense": "min",
+      "weight": 1
+    }
+  ],
+  "resources": [
+    {
+      "name": "heures travail",
+      "coeff": [
+        1,
+        2
+      ],
+      "limit": 40,
+      "reference_limit": 50
+    },
+    {
+      "name": "énergie",
+      "coeff": [
+        2,
+        1
+      ],
+      "limit": 40,
+      "reference_limit": 45
+    }
+  ],
+  "A": [
+    [
+      -1,
+      -1
+    ]
+  ],
+  "rhs": [
+    -15
+  ],
+  "actions": []
+}

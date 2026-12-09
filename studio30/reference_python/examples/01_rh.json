@@ -1,0 +1,70 @@
+{
+  "name": "Ressources humaines",
+  "variables": [
+    "dossiers_A",
+    "dossiers_B"
+  ],
+  "baseline": [
+    10,
+    10
+  ],
+  "objectives": [
+    {
+      "name": "Dossiers traités",
+      "coeff": [
+        1,
+        1
+      ],
+      "lower": 0,
+      "upper": 100,
+      "sense": "max",
+      "weight": 1
+    }
+  ],
+  "resources": [
+    {
+      "name": "heures agents",
+      "coeff": [
+        1,
+        1
+      ],
+      "limit": 40,
+      "reference_limit": 50
+    },
+    {
+      "name": "heures spécialistes",
+      "coeff": [
+        0,
+        2
+      ],
+      "limit": 20,
+      "reference_limit": 40
+    }
+  ],
+  "A": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rhs": [
+    20,
+    30
+  ],
+  "actions": [
+    {
+      "name": "Polyvalence",
+      "relax": [
+        10,
+        0
+      ],
+      "use": {
+        "heures spécialistes": 4
+      }
+    }
+  ]
+}

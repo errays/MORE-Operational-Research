@@ -1,0 +1,82 @@
+{
+  "name": "Management robuste",
+  "variables": [
+    "projets A",
+    "projets B"
+  ],
+  "baseline": [
+    2,
+    2
+  ],
+  "objectives": [
+    {
+      "name": "Valeur projets",
+      "coeff": [
+        3,
+        4
+      ],
+      "lower": 0,
+      "upper": 60,
+      "sense": "max",
+      "weight": 1
+    }
+  ],
+  "resources": [
+    {
+      "name": "heures équipe",
+      "coeff": [
+        2,
+        3
+      ],
+      "limit": 30,
+      "reference_limit": 40
+    },
+    {
+      "name": "heures coordination",
+      "coeff": [
+        1,
+        1
+      ],
+      "limit": 10,
+      "reference_limit": 12
+    }
+  ],
+  "A": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "scenarios": [
+    {
+      "name": "normal",
+      "rhs": [
+        8,
+        8
+      ]
+    },
+    {
+      "name": "stress",
+      "rhs": [
+        6,
+        7
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "name": "Simplifier validation",
+      "relax": [
+        2,
+        0
+      ],
+      "use": {
+        "heures coordination": 1
+      }
+    }
+  ]
+}

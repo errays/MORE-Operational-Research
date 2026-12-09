@@ -1,0 +1,87 @@
+{
+  "backend": "finite enumeration",
+  "scope": "supplied candidates only",
+  "recourse": "static",
+  "evaluations": 16,
+  "Q": 0.11666666666666667,
+  "V0": 0.6666666666666667,
+  "V_current": 0.6666666666666667,
+  "V_reference": 0.7023809523809524,
+  "MOEI": 0.175,
+  "internal_gain": 0.55,
+  "resource_expansion_gain": 0.0357142857142857,
+  "current": {
+    "potential": 0.6666666666666667,
+    "targets": [
+      {
+        "decision": 8,
+        "scenario": 3,
+        "objectives": [
+          0.2,
+          8
+        ],
+        "resource_use": [
+          8
+        ],
+        "z": [
+          0.8,
+          0.3333333333333333
+        ],
+        "utility": 0.7066666666666668
+      },
+      {
+        "decision": 8,
+        "scenario": 4,
+        "objectives": [
+          0.25,
+          8
+        ],
+        "resource_use": [
+          8
+        ],
+        "z": [
+          0.75,
+          0.3333333333333333
+        ],
+        "utility": 0.6666666666666667
+      }
+    ]
+  },
+  "reference": {
+    "potential": 0.7023809523809524,
+    "targets": [
+      {
+        "decision": 11,
+        "scenario": 3,
+        "objectives": [
+          0.125,
+          11
+        ],
+        "resource_use": [
+          11
+        ],
+        "z": [
+          0.875,
+          0.08333333333333333
+        ],
+        "utility": 0.7166666666666667
+      },
+      {
+        "decision": 11,
+        "scenario": 4,
+        "objectives": [
+          0.14285714285714285,
+          11
+        ],
+        "resource_use": [
+          11
+        ],
+        "z": [
+          0.8571428571428572,
+          0.08333333333333333
+        ],
+        "utility": 0.7023809523809524
+      }
+    ]
+  }
+}

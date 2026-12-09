@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+reproduction/
+more31/data/star98.csv
+more31/results/star98_holdout.csv
+studio30/bin/
+studio30/results/
+studio30/web/
+studio30/examples/exemple_sante.csv
+.env
+*.pem

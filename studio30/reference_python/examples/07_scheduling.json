@@ -1,0 +1,129 @@
+{
+  "name": "Ordonnancement maintenance",
+  "variables": [
+    "J1-D1",
+    "J1-D2",
+    "J2-D1",
+    "J2-D2",
+    "J3-D1",
+    "J3-D2"
+  ],
+  "types": [
+    "binary",
+    "binary",
+    "binary",
+    "binary",
+    "binary",
+    "binary"
+  ],
+  "baseline": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+  ],
+  "objectives": [
+    {
+      "name": "retard pondéré",
+      "coeff": [
+        0,
+        8,
+        0,
+        4,
+        0,
+        2
+      ],
+      "lower": 0,
+      "upper": 14,
+      "sense": "min"
+    }
+  ],
+  "A": [
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1
+    ]
+  ],
+  "rhs": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "resources": [
+    {
+      "name": "techniciens jour 1",
+      "coeff": [
+        3,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "limit": 3,
+      "reference_limit": 4
+    },
+    {
+      "name": "techniciens jour 2",
+      "coeff": [
+        0,
+        3,
+        0,
+        2,
+        0,
+        1
+      ],
+      "limit": 3,
+      "reference_limit": 4
+    }
+  ]
+}

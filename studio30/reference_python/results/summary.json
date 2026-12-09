@@ -1,0 +1,208 @@
+{
+  "01_rh": {
+    "backend": "LP/HiGHS",
+    "Q": 0.2,
+    "V0": 0.3,
+    "V_current": 0.38,
+    "V_reference": 0.48,
+    "MOEI": 0.6666666666666667,
+    "lp_calls": 23,
+    "evaluations": null,
+    "max_reported_mip_gap": null,
+    "R90_expansion_grid": [
+      {
+        "limits": [
+          "50",
+          "40"
+        ],
+        "potential": 0.48,
+        "fractions": [
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  },
+  "02_sante": {
+    "backend": "LP/HiGHS",
+    "Q": 0.25,
+    "V0": 0.5,
+    "V_current": 0.5,
+    "V_reference": 0.625,
+    "MOEI": 0.5,
+    "lp_calls": 30,
+    "evaluations": null,
+    "max_reported_mip_gap": null,
+    "R90_expansion_grid": [
+      {
+        "limits": [
+          "50",
+          "40",
+          "10"
+        ],
+        "potential": 0.625,
+        "fractions": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "03_maintenance": {
+    "backend": "LP/HiGHS",
+    "Q": 0.31999999999999995,
+    "V0": 0.43999999999999995,
+    "V_current": 0.43999999999999995,
+    "V_reference": 0.62,
+    "MOEI": 0.7272727272727273,
+    "lp_calls": 12,
+    "evaluations": null,
+    "max_reported_mip_gap": null,
+    "R90_expansion_grid": [
+      {
+        "limits": [
+          "19.0",
+          "7"
+        ],
+        "potential": 0.62,
+        "fractions": [
+          0.5,
+          1.0
+        ]
+      }
+    ]
+  },
+  "04_economie": {
+    "backend": "LP/HiGHS",
+    "Q": 0.48125,
+    "V0": 0.625,
+    "V_current": 0.625,
+    "V_reference": 0.65625,
+    "MOEI": 0.77,
+    "lp_calls": 12,
+    "evaluations": null,
+    "max_reported_mip_gap": null,
+    "R90_expansion_grid": [
+      {
+        "limits": [
+          "50",
+          "40"
+        ],
+        "potential": 0.65625,
+        "fractions": [
+          1.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "05_management": {
+    "backend": "LP/HiGHS",
+    "Q": 0.23333333333333334,
+    "V0": 0.6166666666666667,
+    "V_current": 0.6166666666666667,
+    "V_reference": 0.7166666666666667,
+    "MOEI": 0.37837837837837834,
+    "lp_calls": 46,
+    "evaluations": null,
+    "max_reported_mip_gap": null,
+    "R90_expansion_grid": [
+      {
+        "limits": [
+          "35.0",
+          "12"
+        ],
+        "potential": 0.7166666666666667,
+        "fractions": [
+          0.5,
+          1.0
+        ]
+      }
+    ]
+  },
+  "06_assignment": {
+    "backend": "MILP/HiGHS",
+    "Q": 0.4117647058823529,
+    "V0": 0.4117647058823529,
+    "V_current": 0.4117647058823529,
+    "V_reference": 1.0,
+    "MOEI": 1.0,
+    "lp_calls": 6,
+    "evaluations": null,
+    "max_reported_mip_gap": 0.0,
+    "R90_expansion_grid": [
+      {
+        "limits": [
+          "4"
+        ],
+        "potential": 1.0,
+        "fractions": [
+          1.0
+        ]
+      }
+    ]
+  },
+  "07_scheduling": {
+    "backend": "MILP/HiGHS",
+    "Q": 0.4285714285714286,
+    "V0": 0.5714285714285714,
+    "V_current": 0.5714285714285714,
+    "V_reference": 0.7142857142857143,
+    "MOEI": 0.7500000000000001,
+    "lp_calls": 12,
+    "evaluations": null,
+    "max_reported_mip_gap": 0.0,
+    "R90_expansion_grid": [
+      {
+        "limits": [
+          "4",
+          "3"
+        ],
+        "potential": 0.7142857142857143,
+        "fractions": [
+          1.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "08_health_integer": {
+    "backend": "MILP/HiGHS",
+    "Q": 0.25,
+    "V0": 0.5,
+    "V_current": 0.5,
+    "V_reference": 0.625,
+    "MOEI": 0.5,
+    "lp_calls": 30,
+    "evaluations": null,
+    "max_reported_mip_gap": 0.0,
+    "R90_expansion_grid": [
+      {
+        "limits": [
+          "50",
+          "40",
+          "10"
+        ],
+        "potential": 0.625,
+        "fractions": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "09_queue_nonlinear": {
+    "backend": "finite enumeration",
+    "Q": 0.11666666666666667,
+    "V0": 0.6666666666666667,
+    "V_current": 0.6666666666666667,
+    "V_reference": 0.7023809523809524,
+    "MOEI": 0.175,
+    "lp_calls": null,
+    "evaluations": 16,
+    "max_reported_mip_gap": null,
+    "R90_expansion_grid": null
+  }
+}

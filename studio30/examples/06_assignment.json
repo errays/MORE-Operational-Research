@@ -1,0 +1,95 @@
+{
+  "name": "Affectation du personnel",
+  "variables": [
+    "A-service1",
+    "A-service2",
+    "B-service1",
+    "B-service2"
+  ],
+  "types": [
+    "binary",
+    "binary",
+    "binary",
+    "binary"
+  ],
+  "baseline": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "objectives": [
+    {
+      "name": "service",
+      "coeff": [
+        8,
+        3,
+        4,
+        9
+      ],
+      "lower": 0,
+      "upper": 17,
+      "sense": "max"
+    }
+  ],
+  "A": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      -1,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      -1,
+      -1
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      -1,
+      0,
+      -1,
+      0
+    ]
+  ],
+  "rhs": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "resources": [
+    {
+      "name": "heures spécialistes",
+      "coeff": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "limit": 3,
+      "reference_limit": 4
+    }
+  ],
+  "resource_grid": true
+}

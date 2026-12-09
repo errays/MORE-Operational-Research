@@ -1,0 +1,316 @@
+{
+  "resource_names": [
+    "heures techniciens",
+    "kits préventifs"
+  ],
+  "grid": [
+    {
+      "limits": [
+        "16",
+        "4"
+      ],
+      "potential": 0.43999999999999995,
+      "fractions": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "16",
+        "5.5"
+      ],
+      "potential": 0.53,
+      "fractions": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "16",
+        "7"
+      ],
+      "potential": 0.56,
+      "fractions": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "19.0",
+        "4"
+      ],
+      "potential": 0.43999999999999995,
+      "fractions": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "19.0",
+        "5.5"
+      ],
+      "potential": 0.53,
+      "fractions": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "19.0",
+        "7"
+      ],
+      "potential": 0.62,
+      "fractions": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "22",
+        "4"
+      ],
+      "potential": 0.43999999999999995,
+      "fractions": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "22",
+        "5.5"
+      ],
+      "potential": 0.53,
+      "fractions": [
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "22",
+        "7"
+      ],
+      "potential": 0.62,
+      "fractions": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "R90_expansion_grid": [
+    {
+      "limits": [
+        "19.0",
+        "7"
+      ],
+      "potential": 0.62,
+      "fractions": [
+        0.5,
+        1.0
+      ]
+    }
+  ],
+  "resource_interactions": [
+    {
+      "resources": [
+        "heures techniciens",
+        "kits préventifs"
+      ],
+      "interaction": 0.05999999999999994
+    }
+  ],
+  "model": "Maintenance",
+  "backend": "LP/HiGHS",
+  "max_reported_mip_gap": null,
+  "recourse": "adaptive",
+  "Q": 0.31999999999999995,
+  "V0": 0.43999999999999995,
+  "V_current": 0.43999999999999995,
+  "V_reference": 0.62,
+  "MOEI": 0.7272727272727273,
+  "internal_gain": 0.12,
+  "action_gain_current": 0.0,
+  "resource_expansion_gain": 0.18000000000000005,
+  "total_gain": 0.30000000000000004,
+  "conservation_residual": 0.0,
+  "RCI_current": 0.0,
+  "initial": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.43999999999999995,
+    "action_use": {
+      "heures techniciens": "0",
+      "kits préventifs": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "préventif": 4.0,
+          "correctif": 6.0
+        },
+        "objectives": {
+          "Temps arrêt": 28.0
+        },
+        "resource_use": {
+          "heures techniciens": 14.0,
+          "kits préventifs": 4.0
+        },
+        "utility": 0.43999999999999995
+      }
+    ]
+  },
+  "current": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.43999999999999995,
+    "action_use": {
+      "heures techniciens": "0",
+      "kits préventifs": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "préventif": 4.0,
+          "correctif": 6.0
+        },
+        "objectives": {
+          "Temps arrêt": 28.0
+        },
+        "resource_use": {
+          "heures techniciens": 14.0,
+          "kits préventifs": 4.0
+        },
+        "utility": 0.43999999999999995
+      }
+    ]
+  },
+  "reference": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.62,
+    "action_use": {
+      "heures techniciens": "0",
+      "kits préventifs": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "préventif": 7.0,
+          "correctif": 3.0
+        },
+        "objectives": {
+          "Temps arrêt": 19.0
+        },
+        "resource_use": {
+          "heures techniciens": 17.0,
+          "kits préventifs": 7.0
+        },
+        "utility": 0.62
+      }
+    ]
+  },
+  "coalitions_current": [
+    {
+      "mask": 0,
+      "actions": [],
+      "potential": 0.43999999999999995,
+      "action_use": {
+        "heures techniciens": "0",
+        "kits préventifs": "0"
+      },
+      "targets": [
+        {
+          "scenario": "nominal",
+          "decision": {
+            "préventif": 4.0,
+            "correctif": 6.0
+          },
+          "objectives": {
+            "Temps arrêt": 28.0
+          },
+          "resource_use": {
+            "heures techniciens": 14.0,
+            "kits préventifs": 4.0
+          },
+          "utility": 0.43999999999999995
+        }
+      ]
+    }
+  ],
+  "path_samples": [
+    {
+      "fraction": 0.0,
+      "limits": {
+        "heures techniciens": "16",
+        "kits préventifs": "4"
+      },
+      "potential": 0.43999999999999995,
+      "RCI": 0.0,
+      "actions": []
+    },
+    {
+      "fraction": 0.25,
+      "limits": {
+        "heures techniciens": "17.50",
+        "kits préventifs": "4.75"
+      },
+      "potential": 0.485,
+      "RCI": 0.25000000000000017,
+      "actions": []
+    },
+    {
+      "fraction": 0.5,
+      "limits": {
+        "heures techniciens": "19.0",
+        "kits préventifs": "5.5"
+      },
+      "potential": 0.53,
+      "RCI": 0.5000000000000003,
+      "actions": []
+    },
+    {
+      "fraction": 0.75,
+      "limits": {
+        "heures techniciens": "20.50",
+        "kits préventifs": "6.25"
+      },
+      "potential": 0.575,
+      "RCI": 0.7499999999999999,
+      "actions": []
+    },
+    {
+      "fraction": 1.0,
+      "limits": {
+        "heures techniciens": "22",
+        "kits préventifs": "7"
+      },
+      "potential": 0.62,
+      "RCI": 1.0,
+      "actions": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "resource": "heures techniciens",
+      "gain": 0.0,
+      "potential": 0.43999999999999995
+    },
+    {
+      "resource": "kits préventifs",
+      "gain": 0.1200000000000001,
+      "potential": 0.56
+    }
+  ],
+  "lp_calls": 12,
+  "max_primal_residual": 0.0
+}

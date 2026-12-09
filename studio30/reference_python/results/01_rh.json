@@ -1,0 +1,358 @@
+{
+  "resource_names": [
+    "heures agents",
+    "heures spécialistes"
+  ],
+  "grid": [
+    {
+      "limits": [
+        "40",
+        "20"
+      ],
+      "potential": 0.38,
+      "fractions": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "30.0"
+      ],
+      "potential": 0.4,
+      "fractions": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "40"
+      ],
+      "potential": 0.4,
+      "fractions": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "20"
+      ],
+      "potential": 0.38,
+      "fractions": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "30.0"
+      ],
+      "potential": 0.43,
+      "fractions": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "40"
+      ],
+      "potential": 0.45,
+      "fractions": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "20"
+      ],
+      "potential": 0.38,
+      "fractions": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "30.0"
+      ],
+      "potential": 0.43,
+      "fractions": [
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "40"
+      ],
+      "potential": 0.48,
+      "fractions": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "R90_expansion_grid": [
+    {
+      "limits": [
+        "50",
+        "40"
+      ],
+      "potential": 0.48,
+      "fractions": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "resource_interactions": [
+    {
+      "resources": [
+        "heures agents",
+        "heures spécialistes"
+      ],
+      "interaction": 0.07999999999999996
+    }
+  ],
+  "model": "Ressources humaines",
+  "backend": "LP/HiGHS",
+  "max_reported_mip_gap": null,
+  "recourse": "adaptive",
+  "Q": 0.2,
+  "V0": 0.3,
+  "V_current": 0.38,
+  "V_reference": 0.48,
+  "MOEI": 0.6666666666666667,
+  "internal_gain": 0.09999999999999998,
+  "action_gain_current": 0.08000000000000002,
+  "resource_expansion_gain": 0.09999999999999998,
+  "total_gain": 0.27999999999999997,
+  "conservation_residual": 0.0,
+  "RCI_current": 0.44444444444444453,
+  "initial": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.3,
+    "action_use": {
+      "heures agents": "0",
+      "heures spécialistes": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "dossiers_A": 20.0,
+          "dossiers_B": 10.0
+        },
+        "objectives": {
+          "Dossiers traités": 30.0
+        },
+        "resource_use": {
+          "heures agents": 30.0,
+          "heures spécialistes": 20.0
+        },
+        "utility": 0.3
+      }
+    ]
+  },
+  "current": {
+    "mask": 1,
+    "actions": [
+      "Polyvalence"
+    ],
+    "potential": 0.38,
+    "action_use": {
+      "heures agents": "0",
+      "heures spécialistes": "4"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "dossiers_A": 30.0,
+          "dossiers_B": 8.0
+        },
+        "objectives": {
+          "Dossiers traités": 38.0
+        },
+        "resource_use": {
+          "heures agents": 38.0,
+          "heures spécialistes": 20.0
+        },
+        "utility": 0.38
+      }
+    ]
+  },
+  "reference": {
+    "mask": 1,
+    "actions": [
+      "Polyvalence"
+    ],
+    "potential": 0.48,
+    "action_use": {
+      "heures agents": "0",
+      "heures spécialistes": "4"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "dossiers_A": 30.0,
+          "dossiers_B": 18.0
+        },
+        "objectives": {
+          "Dossiers traités": 48.0
+        },
+        "resource_use": {
+          "heures agents": 48.0,
+          "heures spécialistes": 40.0
+        },
+        "utility": 0.48
+      }
+    ]
+  },
+  "coalitions_current": [
+    {
+      "mask": 0,
+      "actions": [],
+      "potential": 0.3,
+      "action_use": {
+        "heures agents": "0",
+        "heures spécialistes": "0"
+      },
+      "targets": [
+        {
+          "scenario": "nominal",
+          "decision": {
+            "dossiers_A": 20.0,
+            "dossiers_B": 10.0
+          },
+          "objectives": {
+            "Dossiers traités": 30.0
+          },
+          "resource_use": {
+            "heures agents": 30.0,
+            "heures spécialistes": 20.0
+          },
+          "utility": 0.3
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "actions": [
+        "Polyvalence"
+      ],
+      "potential": 0.38,
+      "action_use": {
+        "heures agents": "0",
+        "heures spécialistes": "4"
+      },
+      "targets": [
+        {
+          "scenario": "nominal",
+          "decision": {
+            "dossiers_A": 30.0,
+            "dossiers_B": 8.0
+          },
+          "objectives": {
+            "Dossiers traités": 38.0
+          },
+          "resource_use": {
+            "heures agents": 38.0,
+            "heures spécialistes": 20.0
+          },
+          "utility": 0.38
+        }
+      ]
+    }
+  ],
+  "path_samples": [
+    {
+      "fraction": 0.0,
+      "limits": {
+        "heures agents": "40",
+        "heures spécialistes": "20"
+      },
+      "potential": 0.38,
+      "RCI": 0.44444444444444453,
+      "actions": [
+        "Polyvalence"
+      ]
+    },
+    {
+      "fraction": 0.25,
+      "limits": {
+        "heures agents": "42.50",
+        "heures spécialistes": "25.00"
+      },
+      "potential": 0.40499999999999997,
+      "RCI": 0.5833333333333333,
+      "actions": [
+        "Polyvalence"
+      ]
+    },
+    {
+      "fraction": 0.5,
+      "limits": {
+        "heures agents": "45.0",
+        "heures spécialistes": "30.0"
+      },
+      "potential": 0.43,
+      "RCI": 0.7222222222222223,
+      "actions": [
+        "Polyvalence"
+      ]
+    },
+    {
+      "fraction": 0.75,
+      "limits": {
+        "heures agents": "47.50",
+        "heures spécialistes": "35.00"
+      },
+      "potential": 0.455,
+      "RCI": 0.8611111111111113,
+      "actions": [
+        "Polyvalence"
+      ]
+    },
+    {
+      "fraction": 1.0,
+      "limits": {
+        "heures agents": "50",
+        "heures spécialistes": "40"
+      },
+      "potential": 0.48,
+      "RCI": 1.0,
+      "actions": [
+        "Polyvalence"
+      ]
+    }
+  ],
+  "diagnostic": [
+    {
+      "resource": "heures agents",
+      "gain": 0.0,
+      "potential": 0.38
+    },
+    {
+      "resource": "heures spécialistes",
+      "gain": 0.020000000000000018,
+      "potential": 0.4
+    }
+  ],
+  "lp_calls": 23,
+  "max_primal_residual": 0.0
+}

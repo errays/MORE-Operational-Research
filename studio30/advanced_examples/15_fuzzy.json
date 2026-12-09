@@ -1,0 +1,54 @@
+{
+  "mode": "fuzzy",
+  "name": "Production — ressources et objectifs flous",
+  "variables": [
+    "production_A",
+    "production_B"
+  ],
+  "baseline": [
+    2,
+    2
+  ],
+  "constraints": [
+    {
+      "coef": [
+        1,
+        1
+      ],
+      "rhs": [
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "coef": [
+        2,
+        1
+      ],
+      "rhs": 14
+    }
+  ],
+  "goals": [
+    {
+      "coef": [
+        3,
+        2
+      ],
+      "sense": "max",
+      "bad": 0,
+      "good": 28
+    },
+    {
+      "coef": [
+        2,
+        4
+      ],
+      "sense": "min",
+      "bad": 40,
+      "good": 0
+    }
+  ],
+  "alpha": 0.5,
+  "alpha_side": "pessimistic"
+}

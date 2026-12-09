@@ -1,0 +1,419 @@
+{
+  "resource_names": [
+    "heures équipe",
+    "heures coordination"
+  ],
+  "grid": [
+    {
+      "limits": [
+        "30",
+        "10"
+      ],
+      "potential": 0.6166666666666667,
+      "fractions": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "30",
+        "11.0"
+      ],
+      "potential": 0.6666666666666666,
+      "fractions": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "30",
+        "12"
+      ],
+      "potential": 0.7,
+      "fractions": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "35.0",
+        "10"
+      ],
+      "potential": 0.6166666666666667,
+      "fractions": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "35.0",
+        "11.0"
+      ],
+      "potential": 0.6666666666666666,
+      "fractions": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "35.0",
+        "12"
+      ],
+      "potential": 0.7166666666666667,
+      "fractions": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "10"
+      ],
+      "potential": 0.6166666666666667,
+      "fractions": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "11.0"
+      ],
+      "potential": 0.6666666666666666,
+      "fractions": [
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "12"
+      ],
+      "potential": 0.7166666666666667,
+      "fractions": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "R90_expansion_grid": [
+    {
+      "limits": [
+        "35.0",
+        "12"
+      ],
+      "potential": 0.7166666666666667,
+      "fractions": [
+        0.5,
+        1.0
+      ]
+    }
+  ],
+  "resource_interactions": [
+    {
+      "resources": [
+        "heures équipe",
+        "heures coordination"
+      ],
+      "interaction": 0.01666666666666672
+    }
+  ],
+  "model": "Management robuste",
+  "backend": "LP/HiGHS",
+  "max_reported_mip_gap": null,
+  "recourse": "adaptive",
+  "Q": 0.23333333333333334,
+  "V0": 0.6166666666666667,
+  "V_current": 0.6166666666666667,
+  "V_reference": 0.7166666666666667,
+  "MOEI": 0.37837837837837834,
+  "internal_gain": 0.38333333333333336,
+  "action_gain_current": 0.0,
+  "resource_expansion_gain": 0.09999999999999998,
+  "total_gain": 0.48333333333333334,
+  "conservation_residual": 0.0,
+  "RCI_current": 0.0,
+  "initial": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.6166666666666667,
+    "action_use": {
+      "heures équipe": "0",
+      "heures coordination": "0"
+    },
+    "targets": [
+      {
+        "scenario": "normal",
+        "decision": {
+          "projets A": 2.0,
+          "projets B": 8.0
+        },
+        "objectives": {
+          "Valeur projets": 38.0
+        },
+        "resource_use": {
+          "heures équipe": 28.0,
+          "heures coordination": 10.0
+        },
+        "utility": 0.6333333333333333
+      },
+      {
+        "scenario": "stress",
+        "decision": {
+          "projets A": 3.0,
+          "projets B": 7.0
+        },
+        "objectives": {
+          "Valeur projets": 37.0
+        },
+        "resource_use": {
+          "heures équipe": 27.0,
+          "heures coordination": 10.0
+        },
+        "utility": 0.6166666666666667
+      }
+    ]
+  },
+  "current": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.6166666666666667,
+    "action_use": {
+      "heures équipe": "0",
+      "heures coordination": "0"
+    },
+    "targets": [
+      {
+        "scenario": "normal",
+        "decision": {
+          "projets A": 2.0,
+          "projets B": 8.0
+        },
+        "objectives": {
+          "Valeur projets": 38.0
+        },
+        "resource_use": {
+          "heures équipe": 28.0,
+          "heures coordination": 10.0
+        },
+        "utility": 0.6333333333333333
+      },
+      {
+        "scenario": "stress",
+        "decision": {
+          "projets A": 3.0,
+          "projets B": 7.0
+        },
+        "objectives": {
+          "Valeur projets": 37.0
+        },
+        "resource_use": {
+          "heures équipe": 27.0,
+          "heures coordination": 10.0
+        },
+        "utility": 0.6166666666666667
+      }
+    ]
+  },
+  "reference": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.7166666666666667,
+    "action_use": {
+      "heures équipe": "0",
+      "heures coordination": "0"
+    },
+    "targets": [
+      {
+        "scenario": "normal",
+        "decision": {
+          "projets A": 4.0,
+          "projets B": 8.0
+        },
+        "objectives": {
+          "Valeur projets": 44.0
+        },
+        "resource_use": {
+          "heures équipe": 32.0,
+          "heures coordination": 12.0
+        },
+        "utility": 0.7333333333333334
+      },
+      {
+        "scenario": "stress",
+        "decision": {
+          "projets A": 5.0,
+          "projets B": 7.0
+        },
+        "objectives": {
+          "Valeur projets": 43.0
+        },
+        "resource_use": {
+          "heures équipe": 31.0,
+          "heures coordination": 12.0
+        },
+        "utility": 0.7166666666666667
+      }
+    ]
+  },
+  "coalitions_current": [
+    {
+      "mask": 0,
+      "actions": [],
+      "potential": 0.6166666666666667,
+      "action_use": {
+        "heures équipe": "0",
+        "heures coordination": "0"
+      },
+      "targets": [
+        {
+          "scenario": "normal",
+          "decision": {
+            "projets A": 2.0,
+            "projets B": 8.0
+          },
+          "objectives": {
+            "Valeur projets": 38.0
+          },
+          "resource_use": {
+            "heures équipe": 28.0,
+            "heures coordination": 10.0
+          },
+          "utility": 0.6333333333333333
+        },
+        {
+          "scenario": "stress",
+          "decision": {
+            "projets A": 3.0,
+            "projets B": 7.0
+          },
+          "objectives": {
+            "Valeur projets": 37.0
+          },
+          "resource_use": {
+            "heures équipe": 27.0,
+            "heures coordination": 10.0
+          },
+          "utility": 0.6166666666666667
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "actions": [
+        "Simplifier validation"
+      ],
+      "potential": 0.5666666666666667,
+      "action_use": {
+        "heures équipe": "0",
+        "heures coordination": "1"
+      },
+      "targets": [
+        {
+          "scenario": "normal",
+          "decision": {
+            "projets A": 1.0,
+            "projets B": 8.0
+          },
+          "objectives": {
+            "Valeur projets": 35.0
+          },
+          "resource_use": {
+            "heures équipe": 26.0,
+            "heures coordination": 10.0
+          },
+          "utility": 0.5833333333333334
+        },
+        {
+          "scenario": "stress",
+          "decision": {
+            "projets A": 2.0,
+            "projets B": 7.0
+          },
+          "objectives": {
+            "Valeur projets": 34.0
+          },
+          "resource_use": {
+            "heures équipe": 25.0,
+            "heures coordination": 10.0
+          },
+          "utility": 0.5666666666666667
+        }
+      ]
+    }
+  ],
+  "path_samples": [
+    {
+      "fraction": 0.0,
+      "limits": {
+        "heures équipe": "30",
+        "heures coordination": "10"
+      },
+      "potential": 0.6166666666666667,
+      "RCI": 0.0,
+      "actions": []
+    },
+    {
+      "fraction": 0.25,
+      "limits": {
+        "heures équipe": "32.50",
+        "heures coordination": "10.50"
+      },
+      "potential": 0.6416666666666667,
+      "RCI": 0.2500000000000003,
+      "actions": []
+    },
+    {
+      "fraction": 0.5,
+      "limits": {
+        "heures équipe": "35.0",
+        "heures coordination": "11.0"
+      },
+      "potential": 0.6666666666666666,
+      "RCI": 0.49999999999999944,
+      "actions": []
+    },
+    {
+      "fraction": 0.75,
+      "limits": {
+        "heures équipe": "37.50",
+        "heures coordination": "11.50"
+      },
+      "potential": 0.6916666666666667,
+      "RCI": 0.7499999999999997,
+      "actions": []
+    },
+    {
+      "fraction": 1.0,
+      "limits": {
+        "heures équipe": "40",
+        "heures coordination": "12"
+      },
+      "potential": 0.7166666666666667,
+      "RCI": 1.0,
+      "actions": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "resource": "heures équipe",
+      "gain": 0.0,
+      "potential": 0.6166666666666667
+    },
+    {
+      "resource": "heures coordination",
+      "gain": 0.08333333333333326,
+      "potential": 0.7
+    }
+  ],
+  "lp_calls": 46,
+  "max_primal_residual": 0.0
+}

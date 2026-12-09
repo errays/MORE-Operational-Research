@@ -1,0 +1,60 @@
+{
+  "checks": [
+    "10_nlp: Go and JS executed, checked",
+    "11_pareto: Go and JS executed, checked",
+    "12_pareto_lp: Go and JS executed, checked",
+    "13_stochastic: Go and JS executed, checked",
+    "14_dynamic: Go and JS executed, checked",
+    "15_fuzzy: Go and JS executed, checked",
+    "16_simulation: Go and JS executed, checked",
+    "17_arena: Go and JS executed, checked",
+    "18_certificate: Go and JS executed, checked",
+    "13_stochastic: exhaustive policy enumeration",
+    "14_dynamic: exhaustive policy enumeration",
+    "Nested worst-case DP independently enumerated",
+    "Unsupported finite Pareto point B retained",
+    "Continuous Pareto vertices checked by independent enumeration",
+    "Five fuzzy alpha cuts checked against independently formulated HiGHS LP",
+    "30 independently generated exact rational certificates, 60 HiGHS solves",
+    "Invalid dual rejected",
+    "Simulated waits checked against Erlang-C steady-state approximation",
+    "NLP equality constraint checked against analytic solution",
+    "4 malformed/infeasible models rejected in each engine"
+  ],
+  "examples": 9,
+  "cross_engine_comparison_max_abs": 2.498001805406602e-16,
+  "comparison_numeric_values": 778,
+  "independently_enumerated_policies": 192,
+  "exact_certificates": 30,
+  "HiGHS_calls": 65,
+  "invalid_cases_each_engine": 4,
+  "nlp_scipy": [
+    2.015350898069213e-11
+  ],
+  "simulation_analytic": [
+    {
+      "servers": 3,
+      "analytic_wait": 0.03911382734912148,
+      "simulation_wait": 0.03644468709649568,
+      "abs_error": 0.0026691402526257957
+    },
+    {
+      "servers": 4,
+      "analytic_wait": 0.007558311189843521,
+      "simulation_wait": 0.0068608578017648756,
+      "abs_error": 0.0006974533880786454
+    },
+    {
+      "servers": 5,
+      "analytic_wait": 0.001522679410184778,
+      "simulation_wait": 0.0012951379615513989,
+      "abs_error": 0.00022754144863337909
+    },
+    {
+      "servers": 2,
+      "analytic_wait": 0.35555555555555557,
+      "simulation_wait": 0.34284114753554407,
+      "abs_error": 0.012714408020011503
+    }
+  ]
+}

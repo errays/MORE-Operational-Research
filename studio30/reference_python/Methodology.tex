@@ -1,0 +1,14 @@
+% Replacement methodological note; not a standalone article.
+\subsection{Technology-independent operational efficiency}
+Let $\theta$ encode operational resources, technological rules and organizational constraints, and let $s\in S$ denote a finite set of scenarios. For a first-stage action $a\in\mathcal A$, let $X(a,\theta,s)$ be the feasible operational decision set. Each criterion $f_k$ is converted to a dimensionless utility $z_k$ using fixed, justified anchors and its direction of preference; positive weights sum to one. The scalar utility is $F=\sum_k w_k z_k$. Define
+\[
+V(\theta)=\sup_{a\in\mathcal A}\inf_{s\in S}\sup_{x\in X(a,\theta,s)}F(x,s).
+\]
+This is an adjustable robust value; static decisions require one common $x$ across scenarios. Nonanticipativity must reflect the actual information structure. Assume the null action is available, the baseline is feasible, and all relevant values are attained and finite. With comparable baseline utility $Q$, null-action value $V_0$, current optimum $V_c$ and expanded-reference optimum $V_r$, nested resource sets imply $Q\le V_0\le V_c\le V_r$. Thus $E=Q/V_0$ for $0\le Q$ and $V_0>0$, and
+\[
+V_r-Q=(V_0-Q)+(V_c-V_0)+(V_r-V_c).
+\]
+The decomposition is a telescoping identity, not a causal decomposition. For coordinatewise resource expansion, $V$ is nondecreasing when other assumptions and preferences remain fixed. Define $R_{\rm exp}(r)=V(r)-V_c$ and the minimal resource set as the Pareto-minimal vectors in $[r_0,r_1]$ satisfying $R_{\rm exp}(r)\ge .9(V_r-V_c)$ when the denominator is positive. The software computes this set only on a declared finite grid. Pairwise resource interaction is the second finite difference of $V$ at specified reference changes. The scalar weighted objective does not characterize all nondominated solutions in nonconvex problems.
+
+\subsection{Solver independence and validation scope}
+The mathematical framework does not require a single optimizer. The implementation uses linear or mixed-integer linear programming for affine models and exhaustive evaluation of supplied finite candidates for an external nonlinear oracle. Solver status and feasibility are checked. A reported MIP gap is not an independently verified certificate. Continuous nonlinear, stochastic and dynamic adapters require separate validation. For an approximate optimum bounded by $0<L\le V_0\le U$ and $Q\ge0$, the efficiency satisfies $Q/U\le E\le Q/L$. Unbounded or infeasible reference models must not receive an artificial efficiency score. The proposed framework does not establish superiority over all existing methods.

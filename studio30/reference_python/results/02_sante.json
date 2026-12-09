@@ -1,0 +1,607 @@
+{
+  "resource_names": [
+    "heures médecins",
+    "heures infirmiers",
+    "heures bloc"
+  ],
+  "grid": [
+    {
+      "limits": [
+        "40",
+        "40",
+        "10"
+      ],
+      "potential": 0.5,
+      "fractions": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "40",
+        "12.5"
+      ],
+      "potential": 0.5,
+      "fractions": [
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "40",
+        "15"
+      ],
+      "potential": 0.5,
+      "fractions": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "50.0",
+        "10"
+      ],
+      "potential": 0.5,
+      "fractions": [
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "50.0",
+        "12.5"
+      ],
+      "potential": 0.5,
+      "fractions": [
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "50.0",
+        "15"
+      ],
+      "potential": 0.5,
+      "fractions": [
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "60",
+        "10"
+      ],
+      "potential": 0.5,
+      "fractions": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "60",
+        "12.5"
+      ],
+      "potential": 0.5,
+      "fractions": [
+        0.0,
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "60",
+        "15"
+      ],
+      "potential": 0.5,
+      "fractions": [
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "40",
+        "10"
+      ],
+      "potential": 0.5625,
+      "fractions": [
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "40",
+        "12.5"
+      ],
+      "potential": 0.5625,
+      "fractions": [
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "40",
+        "15"
+      ],
+      "potential": 0.5625,
+      "fractions": [
+        0.5,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "50.0",
+        "10"
+      ],
+      "potential": 0.5625,
+      "fractions": [
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "50.0",
+        "12.5"
+      ],
+      "potential": 0.5625,
+      "fractions": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "50.0",
+        "15"
+      ],
+      "potential": 0.5625,
+      "fractions": [
+        0.5,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "60",
+        "10"
+      ],
+      "potential": 0.5625,
+      "fractions": [
+        0.5,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "60",
+        "12.5"
+      ],
+      "potential": 0.5625,
+      "fractions": [
+        0.5,
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "60",
+        "15"
+      ],
+      "potential": 0.5625,
+      "fractions": [
+        0.5,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "40",
+        "10"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "40",
+        "12.5"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "40",
+        "15"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "50.0",
+        "10"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "50.0",
+        "12.5"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "50.0",
+        "15"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "60",
+        "10"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "60",
+        "12.5"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "60",
+        "15"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "R90_expansion_grid": [
+    {
+      "limits": [
+        "50",
+        "40",
+        "10"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "resource_interactions": [
+    {
+      "resources": [
+        "heures médecins",
+        "heures infirmiers"
+      ],
+      "interaction": 0.0
+    },
+    {
+      "resources": [
+        "heures médecins",
+        "heures bloc"
+      ],
+      "interaction": 0.0
+    },
+    {
+      "resources": [
+        "heures infirmiers",
+        "heures bloc"
+      ],
+      "interaction": 0.0
+    }
+  ],
+  "model": "Activité hospitalière",
+  "backend": "LP/HiGHS",
+  "max_reported_mip_gap": null,
+  "recourse": "adaptive",
+  "Q": 0.25,
+  "V0": 0.5,
+  "V_current": 0.5,
+  "V_reference": 0.625,
+  "MOEI": 0.5,
+  "internal_gain": 0.25,
+  "action_gain_current": 0.0,
+  "resource_expansion_gain": 0.125,
+  "total_gain": 0.375,
+  "conservation_residual": 0.0,
+  "RCI_current": 0.0,
+  "initial": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.5,
+    "action_use": {
+      "heures médecins": "0",
+      "heures infirmiers": "0",
+      "heures bloc": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "consultations": 60.0,
+          "interventions": 5.0
+        },
+        "objectives": {
+          "Consultations": 60.0,
+          "Interventions": 5.0
+        },
+        "resource_use": {
+          "heures médecins": 40.0,
+          "heures infirmiers": 30.0,
+          "heures bloc": 5.0
+        },
+        "utility": 0.5
+      }
+    ]
+  },
+  "current": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.5,
+    "action_use": {
+      "heures médecins": "0",
+      "heures infirmiers": "0",
+      "heures bloc": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "consultations": 60.0,
+          "interventions": 5.0
+        },
+        "objectives": {
+          "Consultations": 60.0,
+          "Interventions": 5.0
+        },
+        "resource_use": {
+          "heures médecins": 40.0,
+          "heures infirmiers": 30.0,
+          "heures bloc": 5.0
+        },
+        "utility": 0.5
+      }
+    ]
+  },
+  "reference": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.625,
+    "action_use": {
+      "heures médecins": "0",
+      "heures infirmiers": "0",
+      "heures bloc": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "consultations": 80.0,
+          "interventions": 5.0
+        },
+        "objectives": {
+          "Consultations": 80.0,
+          "Interventions": 5.0
+        },
+        "resource_use": {
+          "heures médecins": 50.0,
+          "heures infirmiers": 35.0,
+          "heures bloc": 5.0
+        },
+        "utility": 0.625
+      }
+    ]
+  },
+  "coalitions_current": [
+    {
+      "mask": 0,
+      "actions": [],
+      "potential": 0.5,
+      "action_use": {
+        "heures médecins": "0",
+        "heures infirmiers": "0",
+        "heures bloc": "0"
+      },
+      "targets": [
+        {
+          "scenario": "nominal",
+          "decision": {
+            "consultations": 60.0,
+            "interventions": 5.0
+          },
+          "objectives": {
+            "Consultations": 60.0,
+            "Interventions": 5.0
+          },
+          "resource_use": {
+            "heures médecins": 40.0,
+            "heures infirmiers": 30.0,
+            "heures bloc": 5.0
+          },
+          "utility": 0.5
+        }
+      ]
+    }
+  ],
+  "path_samples": [
+    {
+      "fraction": 0.0,
+      "limits": {
+        "heures médecins": "40",
+        "heures infirmiers": "40",
+        "heures bloc": "10"
+      },
+      "potential": 0.5,
+      "RCI": 0.0,
+      "actions": []
+    },
+    {
+      "fraction": 0.25,
+      "limits": {
+        "heures médecins": "42.50",
+        "heures infirmiers": "45.00",
+        "heures bloc": "11.25"
+      },
+      "potential": 0.53125,
+      "RCI": 0.25,
+      "actions": []
+    },
+    {
+      "fraction": 0.5,
+      "limits": {
+        "heures médecins": "45.0",
+        "heures infirmiers": "50.0",
+        "heures bloc": "12.5"
+      },
+      "potential": 0.5625,
+      "RCI": 0.5,
+      "actions": []
+    },
+    {
+      "fraction": 0.75,
+      "limits": {
+        "heures médecins": "47.50",
+        "heures infirmiers": "55.00",
+        "heures bloc": "13.75"
+      },
+      "potential": 0.59375,
+      "RCI": 0.75,
+      "actions": []
+    },
+    {
+      "fraction": 1.0,
+      "limits": {
+        "heures médecins": "50",
+        "heures infirmiers": "60",
+        "heures bloc": "15"
+      },
+      "potential": 0.625,
+      "RCI": 1.0,
+      "actions": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "resource": "heures médecins",
+      "gain": 0.125,
+      "potential": 0.625
+    },
+    {
+      "resource": "heures infirmiers",
+      "gain": 0.0,
+      "potential": 0.5
+    },
+    {
+      "resource": "heures bloc",
+      "gain": 0.0,
+      "potential": 0.5
+    }
+  ],
+  "lp_calls": 30,
+  "max_primal_residual": 0.0
+}

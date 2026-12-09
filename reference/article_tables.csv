@@ -1,0 +1,118 @@
+section,metric,value,source
+certification,milp_instances,25,certification.json
+certification,milp_certified_optimal,24,certification.json
+certification,milp_certified_infeasible,1,certification.json
+certification,binary_leaves,296,certification.json
+certification,lp_optimal_certificates,153,certification.json
+certification,farkas_certificates,143,certification.json
+certification,highs_lp_calls,592,certification.json
+certification,highs_milp_calls,25,certification.json
+certification,convex_qp_certificates,24,certification.json
+certification,qp_slsqp_success,24,certification.json
+certification,qp_max_abs_difference,6.59e-12,certification.json
+certification,tampered_certificates_rejected,4,certification.json
+certification,v30_native_exact_lp_checks,26,certification.json
+bounds,synthetic_cases,1000,bounds_validation.json
+bounds,interval_containment_checks,5622,bounds_validation.json
+bounds,undefined_ratio_intervals,378,bounds_validation.json
+bounds,inconsistent_input_rejected,True,bounds_validation.json
+STAR98 ±5,n,303,empirical.json
+STAR98 ±5,train_support,271,empirical.json
+STAR98 ±5,train_support_ge5,189,empirical.json
+STAR98 ±5,test_support_both,216,empirical.json
+STAR98 ±5,above_train,49,empirical.json
+STAR98 ±5,above_train_ge5,17,empirical.json
+STAR98 ±5,valid_score,222,empirical.json
+STAR98 ±5,mean_score,0.724477,empirical.json
+STAR98 ±5,mean_gain,0.072591,empirical.json
+STAR98 ±5,positive_gain,169,empirical.json
+STAR98 ±5,mean_staff_only_gain,0.038058,empirical.json
+STAR98 ±5,mean_spending_only_gain,0.027949,empirical.json
+STAR98 ±5,MII_positive,70,empirical.json
+STAR98 ±5,MII_negative,33,empirical.json
+STAR98 ±5,MII_zero,168,empirical.json
+STAR98 ±5,rho_score_gain,0.274522,empirical.json
+STAR98 ±5,rho_train_test_gain,0.189016,empirical.json
+STAR98 ±5,mean_test_gain_paired,0.068434,empirical.json
+STAR98 ±5,mean_train_gain_paired,0.055939,empirical.json
+STAR98 ±5,mae_gain,0.073767,empirical.json
+STAR98 ±5,mean_train_optimism_baseline,0.085423,empirical.json
+STAR98 ±10,n,303,empirical.json
+STAR98 ±10,train_support,284,empirical.json
+STAR98 ±10,train_support_ge5,237,empirical.json
+STAR98 ±10,test_support_both,247,empirical.json
+STAR98 ±10,above_train,36,empirical.json
+STAR98 ±10,above_train_ge5,21,empirical.json
+STAR98 ±10,valid_score,248,empirical.json
+STAR98 ±10,mean_score,0.704420,empirical.json
+STAR98 ±10,mean_gain,0.078562,empirical.json
+STAR98 ±10,positive_gain,190,empirical.json
+STAR98 ±10,mean_staff_only_gain,0.044035,empirical.json
+STAR98 ±10,mean_spending_only_gain,0.037286,empirical.json
+STAR98 ±10,MII_positive,77,empirical.json
+STAR98 ±10,MII_negative,53,empirical.json
+STAR98 ±10,MII_zero,154,empirical.json
+STAR98 ±10,rho_score_gain,0.305108,empirical.json
+STAR98 ±10,rho_train_test_gain,0.418933,empirical.json
+STAR98 ±10,mean_test_gain_paired,0.069177,empirical.json
+STAR98 ±10,mean_train_gain_paired,0.060649,empirical.json
+STAR98 ±10,mae_gain,0.064786,empirical.json
+STAR98 ±10,mean_train_optimism_baseline,0.069108,empirical.json
+STAR98 ±20,n,303,empirical.json
+STAR98 ±20,train_support,292,empirical.json
+STAR98 ±20,train_support_ge5,263,empirical.json
+STAR98 ±20,test_support_both,271,empirical.json
+STAR98 ±20,above_train,28,empirical.json
+STAR98 ±20,above_train_ge5,14,empirical.json
+STAR98 ±20,valid_score,264,empirical.json
+STAR98 ±20,mean_score,0.651550,empirical.json
+STAR98 ±20,mean_gain,0.093576,empirical.json
+STAR98 ±20,positive_gain,209,empirical.json
+STAR98 ±20,mean_staff_only_gain,0.053509,empirical.json
+STAR98 ±20,mean_spending_only_gain,0.046470,empirical.json
+STAR98 ±20,MII_positive,72,empirical.json
+STAR98 ±20,MII_negative,67,empirical.json
+STAR98 ±20,MII_zero,153,empirical.json
+STAR98 ±20,rho_score_gain,0.243647,empirical.json
+STAR98 ±20,rho_train_test_gain,0.502053,empirical.json
+STAR98 ±20,mean_test_gain_paired,0.095584,empirical.json
+STAR98 ±20,mean_train_gain_paired,0.080947,empirical.json
+STAR98 ±20,mae_gain,0.074112,empirical.json
+STAR98 ±20,mean_train_optimism_baseline,0.065835,empirical.json
+STAR98 balanced,support_both median,83.500000,star98_balanced_summary.json
+STAR98 balanced,support_both min,75.000000,star98_balanced_summary.json
+STAR98 balanced,support_both max,90.000000,star98_balanced_summary.json
+STAR98 balanced,valid_score median,68.000000,star98_balanced_summary.json
+STAR98 balanced,valid_score min,52.000000,star98_balanced_summary.json
+STAR98 balanced,valid_score max,74.000000,star98_balanced_summary.json
+STAR98 balanced,rho_recovery median,0.401840,star98_balanced_summary.json
+STAR98 balanced,rho_recovery min,0.202990,star98_balanced_summary.json
+STAR98 balanced,rho_recovery max,0.633964,star98_balanced_summary.json
+STAR98 balanced,rho_score_test_gain median,0.072147,star98_balanced_summary.json
+STAR98 balanced,rho_score_test_gain min,-0.136214,star98_balanced_summary.json
+STAR98 balanced,rho_score_test_gain max,0.349716,star98_balanced_summary.json
+STAR98 balanced,rho_recovery_valid median,0.343359,star98_balanced_summary.json
+STAR98 balanced,rho_recovery_valid min,0.205070,star98_balanced_summary.json
+STAR98 balanced,rho_recovery_valid max,0.567057,star98_balanced_summary.json
+STAR98 balanced,mae median,0.065831,star98_balanced_summary.json
+STAR98 balanced,mae min,0.051269,star98_balanced_summary.json
+STAR98 balanced,mae max,0.082183,star98_balanced_summary.json
+STAR98 balanced,baseline_diff median,0.005558,star98_balanced_summary.json
+STAR98 balanced,baseline_diff min,-0.068420,star98_balanced_summary.json
+STAR98 balanced,baseline_diff max,0.044966,star98_balanced_summary.json
+Stackloss leave_one_out,n,21,empirical.json
+Stackloss leave_one_out,support,19,empirical.json
+Stackloss leave_one_out,observed_better_than_reference,14,empirical.json
+Stackloss leave_one_out,valid_score,5,empirical.json
+Stackloss leave_one_out,positive_gain,8,empirical.json
+Stackloss leave_one_out,mean_gain,3.000000,empirical.json
+Stackloss leave_one_out,mean_score,0.901241,empirical.json
+Stackloss leave_one_out,median_peer_count,2.000000,empirical.json
+Stackloss chronological,n,7,empirical.json
+Stackloss chronological,support,3,empirical.json
+Stackloss chronological,observed_better_than_reference,3,empirical.json
+Stackloss chronological,valid_score,0,empirical.json
+Stackloss chronological,positive_gain,2,empirical.json
+Stackloss chronological,mean_gain,2.000000,empirical.json
+Stackloss chronological,mean_score,,empirical.json
+Stackloss chronological,median_peer_count,5.000000,empirical.json

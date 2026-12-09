@@ -1,0 +1,45 @@
+{
+  "mode": "finite",
+  "kind": "mm1",
+  "name": "File d’attente M/M/1",
+  "decisions": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "scenarios": [
+    3,
+    4
+  ],
+  "baseline_index": 0,
+  "recourse": "static",
+  "nonDegradation": false,
+  "objectives": [
+    {
+      "name": "delay",
+      "sense": "min",
+      "lower": 0,
+      "upper": 1,
+      "weight": 4
+    },
+    {
+      "name": "speed",
+      "sense": "min",
+      "lower": 0,
+      "upper": 12,
+      "weight": 1
+    }
+  ],
+  "resources": [
+    {
+      "name": "service rate",
+      "limit": 8,
+      "reference_limit": 12
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "resource_names": [
+    "heures spécialistes"
+  ],
+  "grid": [
+    {
+      "limits": [
+        "3"
+      ],
+      "potential": 0.4117647058823529,
+      "fractions": [
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "3.5"
+      ],
+      "potential": 0.4117647058823529,
+      "fractions": [
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "4"
+      ],
+      "potential": 1.0,
+      "fractions": [
+        1.0
+      ]
+    }
+  ],
+  "R90_expansion_grid": [
+    {
+      "limits": [
+        "4"
+      ],
+      "potential": 1.0,
+      "fractions": [
+        1.0
+      ]
+    }
+  ],
+  "resource_interactions": [],
+  "model": "Affectation du personnel",
+  "backend": "MILP/HiGHS",
+  "max_reported_mip_gap": 0.0,
+  "recourse": "adaptive",
+  "Q": 0.4117647058823529,
+  "V0": 0.4117647058823529,
+  "V_current": 0.4117647058823529,
+  "V_reference": 1.0,
+  "MOEI": 1.0,
+  "internal_gain": 0.0,
+  "action_gain_current": 0.0,
+  "resource_expansion_gain": 0.5882352941176471,
+  "total_gain": 0.5882352941176471,
+  "conservation_residual": 0.0,
+  "RCI_current": 0.0,
+  "initial": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.4117647058823529,
+    "action_use": {
+      "heures spécialistes": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "A-service1": 0.0,
+          "A-service2": 1.0,
+          "B-service1": 1.0,
+          "B-service2": 0.0
+        },
+        "objectives": {
+          "service": 7.0
+        },
+        "resource_use": {
+          "heures spécialistes": 2.0
+        },
+        "utility": 0.4117647058823529
+      }
+    ]
+  },
+  "current": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.4117647058823529,
+    "action_use": {
+      "heures spécialistes": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "A-service1": 0.0,
+          "A-service2": 1.0,
+          "B-service1": 1.0,
+          "B-service2": 0.0
+        },
+        "objectives": {
+          "service": 7.0
+        },
+        "resource_use": {
+          "heures spécialistes": 2.0
+        },
+        "utility": 0.4117647058823529
+      }
+    ]
+  },
+  "reference": {
+    "mask": 0,
+    "actions": [],
+    "potential": 1.0,
+    "action_use": {
+      "heures spécialistes": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "A-service1": 1.0,
+          "A-service2": 0.0,
+          "B-service1": 0.0,
+          "B-service2": 1.0
+        },
+        "objectives": {
+          "service": 17.0
+        },
+        "resource_use": {
+          "heures spécialistes": 4.0
+        },
+        "utility": 1.0
+      }
+    ]
+  },
+  "coalitions_current": [
+    {
+      "mask": 0,
+      "actions": [],
+      "potential": 0.4117647058823529,
+      "action_use": {
+        "heures spécialistes": "0"
+      },
+      "targets": [
+        {
+          "scenario": "nominal",
+          "decision": {
+            "A-service1": 0.0,
+            "A-service2": 1.0,
+            "B-service1": 1.0,
+            "B-service2": 0.0
+          },
+          "objectives": {
+            "service": 7.0
+          },
+          "resource_use": {
+            "heures spécialistes": 2.0
+          },
+          "utility": 0.4117647058823529
+        }
+      ]
+    }
+  ],
+  "path_samples": [
+    {
+      "fraction": 0.0,
+      "limits": {
+        "heures spécialistes": "3"
+      },
+      "potential": 0.4117647058823529,
+      "RCI": 0.0,
+      "actions": []
+    },
+    {
+      "fraction": 0.25,
+      "limits": {
+        "heures spécialistes": "3.25"
+      },
+      "potential": 0.4117647058823529,
+      "RCI": 0.0,
+      "actions": []
+    },
+    {
+      "fraction": 0.5,
+      "limits": {
+        "heures spécialistes": "3.5"
+      },
+      "potential": 0.4117647058823529,
+      "RCI": 0.0,
+      "actions": []
+    },
+    {
+      "fraction": 0.75,
+      "limits": {
+        "heures spécialistes": "3.75"
+      },
+      "potential": 0.4117647058823529,
+      "RCI": 0.0,
+      "actions": []
+    },
+    {
+      "fraction": 1.0,
+      "limits": {
+        "heures spécialistes": "4"
+      },
+      "potential": 1.0,
+      "RCI": 1.0,
+      "actions": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "resource": "heures spécialistes",
+      "gain": 0.5882352941176471,
+      "potential": 1.0
+    }
+  ],
+  "lp_calls": 6,
+  "max_primal_residual": 0.0
+}

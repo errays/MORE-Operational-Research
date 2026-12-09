@@ -1,0 +1,176 @@
+{
+  "mode": "stochastic",
+  "name": "Management — politique à trois étapes",
+  "risk": "expected",
+  "discount": 1,
+  "initial": "start",
+  "stages": [
+    {
+      "start": {
+        "baseline": "basic",
+        "actions": [
+          {
+            "id": "basic",
+            "reward": 1,
+            "next": [
+              {
+                "state": "low_b",
+                "p": 0.4
+              },
+              {
+                "state": "high_b",
+                "p": 0.6
+              }
+            ]
+          },
+          {
+            "id": "flex",
+            "reward": 0.5,
+            "next": [
+              {
+                "state": "low_f",
+                "p": 0.4
+              },
+              {
+                "state": "high_f",
+                "p": 0.6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "low_b": {
+        "baseline": "normal",
+        "actions": [
+          {
+            "id": "normal",
+            "reward": 2,
+            "next": [
+              {
+                "state": "end",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "adapt",
+            "reward": 1.5,
+            "next": [
+              {
+                "state": "end",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      },
+      "high_b": {
+        "baseline": "normal",
+        "actions": [
+          {
+            "id": "normal",
+            "reward": 1,
+            "next": [
+              {
+                "state": "end",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "adapt",
+            "reward": 2,
+            "next": [
+              {
+                "state": "end",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      },
+      "low_f": {
+        "baseline": "normal",
+        "actions": [
+          {
+            "id": "normal",
+            "reward": 2,
+            "next": [
+              {
+                "state": "end",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "adapt",
+            "reward": 2.5,
+            "next": [
+              {
+                "state": "end",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      },
+      "high_f": {
+        "baseline": "normal",
+        "actions": [
+          {
+            "id": "normal",
+            "reward": 2,
+            "next": [
+              {
+                "state": "end",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "adapt",
+            "reward": 5,
+            "next": [
+              {
+                "state": "end",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "end": {
+        "baseline": "standard",
+        "actions": [
+          {
+            "id": "standard",
+            "reward": 1,
+            "next": [
+              {
+                "state": "done",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "improve",
+            "reward": 1.5,
+            "next": [
+              {
+                "state": "done",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "terminal": {
+    "done": 0
+  }
+}

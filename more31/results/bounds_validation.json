@@ -1,0 +1,46 @@
+{
+  "synthetic_cases": 1000,
+  "interval_containment_checks": 5622,
+  "undefined_ratio_intervals": 378,
+  "inconsistent_input_rejected": true,
+  "example": {
+    "MOEI": [
+      "2/3",
+      "4/5"
+    ],
+    "internal_gain": [
+      "1/10",
+      "1/5"
+    ],
+    "recovered_gain": [
+      "1/10",
+      "3/10"
+    ],
+    "residual_gain": [
+      "1/10",
+      "3/10"
+    ],
+    "total_gain": [
+      "1/2",
+      "3/5"
+    ],
+    "RCI": [
+      "1/5",
+      "1"
+    ],
+    "potential_intervals": [
+      [
+        "1/2",
+        "3/5"
+      ],
+      [
+        "7/10",
+        "4/5"
+      ],
+      [
+        "9/10",
+        "1"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "milp_instances": 25,
+  "milp_certified_optimal": 24,
+  "milp_certified_infeasible": 1,
+  "binary_leaves": 296,
+  "lp_optimal_certificates": 153,
+  "farkas_certificates": 143,
+  "highs_lp_calls": 592,
+  "highs_milp_calls": 25,
+  "convex_qp_certificates": 24,
+  "qp_slsqp_success": 24,
+  "qp_max_abs_difference": 6.59383658785373e-12,
+  "tampered_certificates_rejected": 4,
+  "v30_native_exact_lp_checks": 26,
+  "milp": [
+    {
+      "id": 0,
+      "status": "certified_optimal",
+      "value": "18",
+      "binary": [
+        0,
+        1,
+        0
+      ],
+      "leaves": 8,
+      "feasible_leaves": 4,
+      "highs": 18.0
+    },
+    {
+      "id": 1,
+      "status": "certified_optimal",
+      "value": "35/2",
+      "binary": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "leaves": 16,
+      "feasible_leaves": 5,
+      "highs": 17.5
+    },
+    {
+      "id": 2,
+      "status": "certified_optimal",
+      "value": "33/2",
+      "binary": [
+        0,
+        0,
+        1
+      ],
+      "leaves": 8,
+      "feasible_leaves": 4,
+      "highs": 16.5
+    },
+    {
+      "id": 3,
+      "status": "certified_optimal",
+      "value": "17",
+      "binary": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "leaves": 16,
+      "feasible_leaves": 9,
+      "highs": 17.0
+    },
+    {
+      "id": 4,
+      "status": "certified_optimal",
+      "value": "16",
+      "binary": [
+        0,
+        1,
+        0
+      ],
+      "leaves": 8,
+      "feasible_leaves": 7,
+      "highs": 16.0
+    },
+    {
+      "id": 5,
+      "status": "certified_optimal",
+      "value": "18",
+      "binary": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "leaves": 16,
+      "feasible_leaves": 8,
+      "highs": 18.0
+    },
+    {
+      "id": 6,
+      "status": "certified_optimal",
+      "value": "33/2",
+      "binary": [
+        1,
+        0,
+        1
+      ],
+      "leaves": 8,
+      "feasible_leaves": 7,
+      "highs": 16.5
+    },
+    {
+      "id": 7,
+      "status": "certified_optimal",
+      "value": "31/2",
+      "binary": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "leaves": 16,
+      "feasible_leaves": 5,
+      "highs": 15.5
+    },
+    {
+      "id": 8,
+      "status": "certified_optimal",
+      "value": "18",
+      "binary": [
+        1,
+        0,
+        0
+      ],
+      "leaves": 8,
+      "feasible_leaves": 5,
+      "highs": 18.0
+    },
+    {
+      "id": 9,
+      "status": "certified_optimal",
+      "value": "18",
+      "binary": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "leaves": 16,
+      "feasible_leaves": 10,
+      "highs": 18.0
+    },
+    {
+      "id": 10,
+      "status": "certified_optimal",
+      "value": "33/2",
+      "binary": [
+        1,
+        0,
+        0
+      ],
+      "leaves": 8,
+      "feasible_leaves": 4,
+      "highs": 16.5
+    },
+    {
+      "id": 11,
+      "status": "certified_optimal",
+      "value": "35/2",
+      "binary": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "leaves": 16,
+      "feasible_leaves": 10,
+      "highs": 17.5
+    },
+    {
+      "id": 12,
+      "status": "certified_optimal",
+      "value": "17",
+      "binary": [
+        0,
+        0,
+        1
+      ],
+      "leaves": 8,
+      "feasible_leaves": 4,
+      "highs": 17.0
+    },
+    {
+      "id": 13,
+      "status": "certified_optimal",
+      "value": "33/2",
+      "binary": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "leaves": 16,
+      "feasible_leaves": 7,
+      "highs": 16.5
+    },
+    {
+      "id": 14,
+      "status": "certified_optimal",
+      "value": "35/2",
+      "binary": [
+        0,
+        1,
+        0
+      ],
+      "leaves": 8,
+      "feasible_leaves": 4,
+      "highs": 17.5
+    },
+    {
+      "id": 15,
+      "status": "certified_optimal",
+      "value": "17",
+      "binary": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "leaves": 16,
+      "feasible_leaves": 9,
+      "highs": 17.0
+    },
+    {
+      "id": 16,
+      "status": "certified_optimal",
+      "value": "33/2",
+      "binary": [
+        1,
+        0,
+        1
+      ],
+      "leaves": 8,
+      "feasible_leaves": 6,
+      "highs": 16.500000000000004
+    },
+    {
+      "id": 17,
+      "status": "certified_optimal",
+      "value": "17",
+      "binary": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "leaves": 16,
+      "feasible_leaves": 10,
+      "highs": 17.0
+    },
+    {
+      "id": 18,
+      "status": "certified_optimal",
+      "value": "16",
+      "binary": [
+        0,
+        0,
+        1
+      ],
+      "leaves": 8,
+      "feasible_leaves": 5,
+      "highs": 16.0
+    },
+    {
+      "id": 19,
+      "status": "certified_optimal",
+      "value": "18",
+      "binary": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "leaves": 16,
+      "feasible_leaves": 8,
+      "highs": 18.0
+    },
+    {
+      "id": 20,
+      "status": "certified_optimal",
+      "value": "37/2",
+      "binary": [
+        0,
+        0,
+        1
+      ],
+      "leaves": 8,
+      "feasible_leaves": 4,
+      "highs": 18.5
+    },
+    {
+      "id": 21,
+      "status": "certified_optimal",
+      "value": "35/2",
+      "binary": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "leaves": 16,
+      "feasible_leaves": 6,
+      "highs": 17.5
+    },
+    {
+      "id": 22,
+      "status": "certified_optimal",
+      "value": "33/2",
+      "binary": [
+        1,
+        1,
+        0
+      ],
+      "leaves": 8,
+      "feasible_leaves": 6,
+      "highs": 16.5
+    },
+    {
+      "id": 23,
+      "status": "certified_optimal",
+      "value": "33/2",
+      "binary": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "leaves": 16,
+      "feasible_leaves": 6,
+      "highs": 16.5
+    },
+    {
+      "id": 24,
+      "status": "certified_infeasible",
+      "leaves": 8,
+      "highs": null
+    }
+  ],
+  "qp": [
+    {
+      "id": 0,
+      "status": "certified_global_optimum",
+      "value": "-73/2",
+      "slsqp": -36.5000000000001,
+      "slsqp_success": true,
+      "difference": 9.947598300641403e-14
+    },
+    {
+      "id": 1,
+      "status": "certified_global_optimum",
+      "value": "-207/2",
+      "slsqp": -103.49999999999996,
+      "slsqp_success": true,
+      "difference": 4.263256414560601e-14
+    },
+    {
+      "id": 2,
+      "status": "certified_global_optimum",
+      "value": "-220",
+      "slsqp": -220.00000000000003,
+      "slsqp_success": true,
+      "difference": 2.842170943040401e-14
+    },
+    {
+      "id": 3,
+      "status": "certified_global_optimum",
+      "value": "-103/2",
+      "slsqp": -51.499999999999865,
+      "slsqp_success": true,
+      "difference": 1.3500311979441904e-13
+    },
+    {
+      "id": 4,
+      "status": "certified_global_optimum",
+      "value": "-303/2",
+      "slsqp": -151.49999999999426,
+      "slsqp_success": true,
+      "difference": 5.7411853049416095e-12
+    },
+    {
+      "id": 5,
+      "status": "certified_global_optimum",
+      "value": "-115/2",
+      "slsqp": -57.499999999999986,
+      "slsqp_success": true,
+      "difference": 1.4210854715202004e-14
+    },
+    {
+      "id": 6,
+      "status": "certified_global_optimum",
+      "value": "-36",
+      "slsqp": -36.0000000000001,
+      "slsqp_success": true,
+      "difference": 9.947598300641403e-14
+    },
+    {
+      "id": 7,
+      "status": "certified_global_optimum",
+      "value": "-335/2",
+      "slsqp": -167.49999999999994,
+      "slsqp_success": true,
+      "difference": 5.684341886080802e-14
+    },
+    {
+      "id": 8,
+      "status": "certified_global_optimum",
+      "value": "17/2",
+      "slsqp": 8.499999999999975,
+      "slsqp_success": true,
+      "difference": 2.4868995751603507e-14
+    },
+    {
+      "id": 9,
+      "status": "certified_global_optimum",
+      "value": "-255/2",
+      "slsqp": -127.49999999999999,
+      "slsqp_success": true,
+      "difference": 1.4210854715202004e-14
+    },
+    {
+      "id": 10,
+      "status": "certified_global_optimum",
+      "value": "-497/2",
+      "slsqp": -248.50000000000006,
+      "slsqp_success": true,
+      "difference": 5.684341886080802e-14
+    },
+    {
+      "id": 11,
+      "status": "certified_global_optimum",
+      "value": "-149/2",
+      "slsqp": -74.49999999999997,
+      "slsqp_success": true,
+      "difference": 2.842170943040401e-14
+    },
+    {
+      "id": 12,
+      "status": "certified_global_optimum",
+      "value": "-37",
+      "slsqp": -36.99999999999997,
+      "slsqp_success": true,
+      "difference": 2.842170943040401e-14
+    },
+    {
+      "id": 13,
+      "status": "certified_global_optimum",
+      "value": "-117/2",
+      "slsqp": -58.499999999999574,
+      "slsqp_success": true,
+      "difference": 4.263256414560601e-13
+    },
+    {
+      "id": 14,
+      "status": "certified_global_optimum",
+      "value": "-65",
+      "slsqp": -65.00000000000051,
+      "slsqp_success": true,
+      "difference": 5.115907697472721e-13
+    },
+    {
+      "id": 15,
+      "status": "certified_global_optimum",
+      "value": "-53",
+      "slsqp": -53.000000000000156,
+      "slsqp_success": true,
+      "difference": 1.5631940186722204e-13
+    },
+    {
+      "id": 16,
+      "status": "certified_global_optimum",
+      "value": "-105/2",
+      "slsqp": -52.50000000000023,
+      "slsqp_success": true,
+      "difference": 2.2737367544323206e-13
+    },
+    {
+      "id": 17,
+      "status": "certified_global_optimum",
+      "value": "-45/2",
+      "slsqp": -22.50000000000071,
+      "slsqp_success": true,
+      "difference": 7.105427357601002e-13
+    },
+    {
+      "id": 18,
+      "status": "certified_global_optimum",
+      "value": "-91/2",
+      "slsqp": -45.499999999993406,
+      "slsqp_success": true,
+      "difference": 6.59383658785373e-12
+    },
+    {
+      "id": 19,
+      "status": "certified_global_optimum",
+      "value": "-159",
+      "slsqp": -159.00000000000006,
+      "slsqp_success": true,
+      "difference": 5.684341886080802e-14
+    },
+    {
+      "id": 20,
+      "status": "certified_global_optimum",
+      "value": "-347/2",
+      "slsqp": -173.5000000000065,
+      "slsqp_success": true,
+      "difference": 6.508571459562518e-12
+    },
+    {
+      "id": 21,
+      "status": "certified_global_optimum",
+      "value": "-23",
+      "slsqp": -23.0,
+      "slsqp_success": true,
+      "difference": 0.0
+    },
+    {
+      "id": 22,
+      "status": "certified_global_optimum",
+      "value": "-183/2",
+      "slsqp": -91.50000000000014,
+      "slsqp_success": true,
+      "difference": 1.4210854715202004e-13
+    },
+    {
+      "id": 23,
+      "status": "certified_global_optimum",
+      "value": "-79",
+      "slsqp": -78.99999999999638,
+      "slsqp_success": true,
+      "difference": 3.623767952376511e-12
+    }
+  ]
+}

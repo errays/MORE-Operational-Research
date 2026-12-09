@@ -1,0 +1,15 @@
+{
+  "milp_instances": 25,
+  "milp_certified_optimal": 24,
+  "milp_certified_infeasible": 1,
+  "binary_leaves": 296,
+  "lp_optimal_certificates": 153,
+  "farkas_certificates": 143,
+  "highs_lp_calls": 592,
+  "highs_milp_calls": 25,
+  "convex_qp_certificates": 24,
+  "qp_slsqp_success": 24,
+  "qp_max_abs_difference": 6.59383658785373e-12,
+  "tampered_certificates_rejected": 4,
+  "v30_native_exact_lp_checks": 26
+}

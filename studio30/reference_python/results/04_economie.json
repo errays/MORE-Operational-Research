@@ -1,0 +1,320 @@
+{
+  "resource_names": [
+    "heures travail",
+    "énergie"
+  ],
+  "grid": [
+    {
+      "limits": [
+        "40",
+        "40"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "42.5"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "40",
+        "45"
+      ],
+      "potential": 0.625,
+      "fractions": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "40"
+      ],
+      "potential": 0.640625,
+      "fractions": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "42.5"
+      ],
+      "potential": 0.640625,
+      "fractions": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "45.0",
+        "45"
+      ],
+      "potential": 0.640625,
+      "fractions": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "40"
+      ],
+      "potential": 0.65625,
+      "fractions": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "42.5"
+      ],
+      "potential": 0.65625,
+      "fractions": [
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "limits": [
+        "50",
+        "45"
+      ],
+      "potential": 0.65625,
+      "fractions": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "R90_expansion_grid": [
+    {
+      "limits": [
+        "50",
+        "40"
+      ],
+      "potential": 0.65625,
+      "fractions": [
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "resource_interactions": [
+    {
+      "resources": [
+        "heures travail",
+        "énergie"
+      ],
+      "interaction": 0.0
+    }
+  ],
+  "model": "Économie",
+  "backend": "LP/HiGHS",
+  "max_reported_mip_gap": null,
+  "recourse": "adaptive",
+  "Q": 0.48125,
+  "V0": 0.625,
+  "V_current": 0.625,
+  "V_reference": 0.65625,
+  "MOEI": 0.77,
+  "internal_gain": 0.14375,
+  "action_gain_current": 0.0,
+  "resource_expansion_gain": 0.03125,
+  "total_gain": 0.175,
+  "conservation_residual": 0.0,
+  "RCI_current": 0.0,
+  "initial": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.625,
+    "action_use": {
+      "heures travail": "0",
+      "énergie": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "activité A": 0.0,
+          "activité B": 20.0
+        },
+        "objectives": {
+          "Valeur ajoutée": 100.0,
+          "Émissions": 20.0
+        },
+        "resource_use": {
+          "heures travail": 40.0,
+          "énergie": 20.0
+        },
+        "utility": 0.625
+      }
+    ]
+  },
+  "current": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.625,
+    "action_use": {
+      "heures travail": "0",
+      "énergie": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "activité A": 0.0,
+          "activité B": 20.0
+        },
+        "objectives": {
+          "Valeur ajoutée": 100.0,
+          "Émissions": 20.0
+        },
+        "resource_use": {
+          "heures travail": 40.0,
+          "énergie": 20.0
+        },
+        "utility": 0.625
+      }
+    ]
+  },
+  "reference": {
+    "mask": 0,
+    "actions": [],
+    "potential": 0.65625,
+    "action_use": {
+      "heures travail": "0",
+      "énergie": "0"
+    },
+    "targets": [
+      {
+        "scenario": "nominal",
+        "decision": {
+          "activité A": 0.0,
+          "activité B": 25.0
+        },
+        "objectives": {
+          "Valeur ajoutée": 125.0,
+          "Émissions": 25.0
+        },
+        "resource_use": {
+          "heures travail": 50.0,
+          "énergie": 25.0
+        },
+        "utility": 0.65625
+      }
+    ]
+  },
+  "coalitions_current": [
+    {
+      "mask": 0,
+      "actions": [],
+      "potential": 0.625,
+      "action_use": {
+        "heures travail": "0",
+        "énergie": "0"
+      },
+      "targets": [
+        {
+          "scenario": "nominal",
+          "decision": {
+            "activité A": 0.0,
+            "activité B": 20.0
+          },
+          "objectives": {
+            "Valeur ajoutée": 100.0,
+            "Émissions": 20.0
+          },
+          "resource_use": {
+            "heures travail": 40.0,
+            "énergie": 20.0
+          },
+          "utility": 0.625
+        }
+      ]
+    }
+  ],
+  "path_samples": [
+    {
+      "fraction": 0.0,
+      "limits": {
+        "heures travail": "40",
+        "énergie": "40"
+      },
+      "potential": 0.625,
+      "RCI": 0.0,
+      "actions": []
+    },
+    {
+      "fraction": 0.25,
+      "limits": {
+        "heures travail": "42.50",
+        "énergie": "41.25"
+      },
+      "potential": 0.6328125,
+      "RCI": 0.25,
+      "actions": []
+    },
+    {
+      "fraction": 0.5,
+      "limits": {
+        "heures travail": "45.0",
+        "énergie": "42.5"
+      },
+      "potential": 0.640625,
+      "RCI": 0.5,
+      "actions": []
+    },
+    {
+      "fraction": 0.75,
+      "limits": {
+        "heures travail": "47.50",
+        "énergie": "43.75"
+      },
+      "potential": 0.6484375,
+      "RCI": 0.75,
+      "actions": []
+    },
+    {
+      "fraction": 1.0,
+      "limits": {
+        "heures travail": "50",
+        "énergie": "45"
+      },
+      "potential": 0.65625,
+      "RCI": 1.0,
+      "actions": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "resource": "heures travail",
+      "gain": 0.03125,
+      "potential": 0.65625
+    },
+    {
+      "resource": "énergie",
+      "gain": 0.0,
+      "potential": 0.625
+    }
+  ],
+  "lp_calls": 12,
+  "max_primal_residual": 0.0
+}
