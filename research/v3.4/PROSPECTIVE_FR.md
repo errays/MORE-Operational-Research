@@ -1,0 +1,16 @@
+# Protocole prospectif proposé — non exécuté, à enregistrer avant recrutement
+
+## Question
+À ressources identiques, l'utilisation du cadre MORE améliore-t-elle les décisions par rapport à une règle métier et à une optimisation conventionnelle utilisant le même modèle et les mêmes informations ? La comparaison doit isoler la valeur de la caractérisation de la récupérabilité, et non attribuer à MORE les avantages génériques de l'optimisation.
+
+## Dessin d'étude
+Choisir un domaine initial (maintenance, par exemple), et définir les unités opérationnelles, les actions réellement réalisables, la capacité des techniciens, les pièces et créneaux. Enregistrer le modèle, les paramètres, les seuils de sécurité et le critère principal avant l'affectation. Randomiser, si faisable, des unités ou périodes indépendantes entre pratique habituelle, optimisation conventionnelle et MORE (mêmes informations, ressources et objectifs). Randomisation par grappes si interférence; étude en crossover uniquement si effets résiduels maîtrisés. Si randomisation impossible, plan quasi expérimental avec justification des hypothèses, analyse des tendances pré-intervention et limites causales. Aucun effectif cible ne peut être fixé sans variance, effet minimal pertinent, structure de corrélation et taux d'attrition; réaliser un pilote et un calcul de puissance. Pas de changement de métrique après observation des résultats.
+
+## Critères
+Critère principal proposé : heures d'arrêt non planifié par 100 heures-machine planifiées (minimisation). Secondaires : disponibilité, MTTR, interventions préventives, temps et ressources effectivement utilisés, défauts et sécurité. En santé, remplacer par critère clinique ou opérationnel validé, sans confondre activité et qualité. Mesurer les effets par comparaison entre groupes/périodes, rapporter valeurs brutes, différences, IC95%, effets indésirables, violations et taux de données manquantes. Utiliser l'intention de traiter et un modèle adapté à la randomisation; documenter adhésion et écarts de protocole. Ne jamais dégrader les règles de sécurité pour obtenir un gain.
+
+## Regret et robustesse
+Le regret causal individuel n'est pas observable puisque les contre-factuels manquent. Estimer la valeur des politiques sur un essai randomisé avec probabilités d'affectation connues et support suffisant (IPS ou AIPW avec estimation hors échantillon). Comparer à des politiques admissibles apprises sur un échantillon de développement et figées avant évaluation. Ne pas utiliser comme référence un optimum appris et évalué sur les mêmes résultats. La robustesse est évaluée sur sous-groupes préspécifiés, périodes de stress et contraintes réelles, avec incertitude statistique. Utiliser des bornes de regret conditionnelles aux hypothèses lorsque l'oracle n'est pas identifiable.
+
+## Réplication
+Publier code, dictionnaire de données, plan d'analyse, résultats négatifs, versions, empreintes et tableaux générés; partager les données uniquement selon autorisations et éthique. Un chercheur extérieur devra réimplémenter les métriques et vérifier le protocole, sans intervention de l'auteur sur les conclusions. Aucun essai ni recrutement ni revue officielle n'a été réalisé ici.

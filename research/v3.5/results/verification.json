@@ -1,0 +1,8 @@
+{
+  "instances": 320,
+  "decisions_checked": 2240,
+  "selection_checks": 2240,
+  "feasible": true,
+  "maximum_absolute_metric_error": 4.999378688808065e-11,
+  "status": "PASS"
+}

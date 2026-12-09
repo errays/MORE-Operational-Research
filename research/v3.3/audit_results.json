@@ -1,0 +1,2930 @@
+{
+  "certificates": {
+    "count": 49,
+    "milp_optimal": 24,
+    "milp_infeasible": 1,
+    "qp_optimal": 24,
+    "leaves": 296,
+    "farkas": 143,
+    "tamper_rejected": 49,
+    "tamper_attempts": 49,
+    "details": {
+      "milp_00.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "18",
+        "leaves": 8,
+        "farkas": 4
+      },
+      "milp_01.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "35/2",
+        "leaves": 16,
+        "farkas": 11
+      },
+      "milp_02.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "33/2",
+        "leaves": 8,
+        "farkas": 4
+      },
+      "milp_03.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "17",
+        "leaves": 16,
+        "farkas": 7
+      },
+      "milp_04.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "16",
+        "leaves": 8,
+        "farkas": 1
+      },
+      "milp_05.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "18",
+        "leaves": 16,
+        "farkas": 8
+      },
+      "milp_06.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "33/2",
+        "leaves": 8,
+        "farkas": 1
+      },
+      "milp_07.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "31/2",
+        "leaves": 16,
+        "farkas": 11
+      },
+      "milp_08.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "18",
+        "leaves": 8,
+        "farkas": 3
+      },
+      "milp_09.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "18",
+        "leaves": 16,
+        "farkas": 6
+      },
+      "milp_10.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "33/2",
+        "leaves": 8,
+        "farkas": 4
+      },
+      "milp_11.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "35/2",
+        "leaves": 16,
+        "farkas": 6
+      },
+      "milp_12.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "17",
+        "leaves": 8,
+        "farkas": 4
+      },
+      "milp_13.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "33/2",
+        "leaves": 16,
+        "farkas": 9
+      },
+      "milp_14.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "35/2",
+        "leaves": 8,
+        "farkas": 4
+      },
+      "milp_15.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "17",
+        "leaves": 16,
+        "farkas": 7
+      },
+      "milp_16.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "33/2",
+        "leaves": 8,
+        "farkas": 2
+      },
+      "milp_17.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "17",
+        "leaves": 16,
+        "farkas": 6
+      },
+      "milp_18.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "16",
+        "leaves": 8,
+        "farkas": 3
+      },
+      "milp_19.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "18",
+        "leaves": 16,
+        "farkas": 8
+      },
+      "milp_20.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "37/2",
+        "leaves": 8,
+        "farkas": 4
+      },
+      "milp_21.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "35/2",
+        "leaves": 16,
+        "farkas": 10
+      },
+      "milp_22.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "33/2",
+        "leaves": 8,
+        "farkas": 2
+      },
+      "milp_23.json": {
+        "kind": "milp",
+        "status": "optimal",
+        "value": "33/2",
+        "leaves": 16,
+        "farkas": 10
+      },
+      "milp_24.json": {
+        "kind": "milp",
+        "status": "infeasible",
+        "value": null,
+        "leaves": 8,
+        "farkas": 8
+      },
+      "qp_00.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-73/2"
+      },
+      "qp_01.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-207/2"
+      },
+      "qp_02.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-220"
+      },
+      "qp_03.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-103/2"
+      },
+      "qp_04.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-303/2"
+      },
+      "qp_05.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-115/2"
+      },
+      "qp_06.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-36"
+      },
+      "qp_07.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-335/2"
+      },
+      "qp_08.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "17/2"
+      },
+      "qp_09.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-255/2"
+      },
+      "qp_10.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-497/2"
+      },
+      "qp_11.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-149/2"
+      },
+      "qp_12.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-37"
+      },
+      "qp_13.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-117/2"
+      },
+      "qp_14.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-65"
+      },
+      "qp_15.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-53"
+      },
+      "qp_16.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-105/2"
+      },
+      "qp_17.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-45/2"
+      },
+      "qp_18.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-91/2"
+      },
+      "qp_19.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-159"
+      },
+      "qp_20.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-347/2"
+      },
+      "qp_21.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-23"
+      },
+      "qp_22.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-183/2"
+      },
+      "qp_23.json": {
+        "kind": "qp",
+        "status": "optimal",
+        "value": "-79"
+      }
+    }
+  },
+  "bounds": {
+    "cases": 1000,
+    "strictly_tighter": 290,
+    "old_mean_width": 0.4006043650793651,
+    "new_mean_width": 0.3282988095238095
+  },
+  "empirical": {
+    "star98": {
+      "3201": {
+        "summary": {
+          "FDH": {
+            "median_n": 69.5,
+            "methods": {
+              "FDH": {
+                "gain_rho": 0.29731792481011765,
+                "score_rho": 0.06355342636442045,
+                "initial_potential_rho": -0.27568191668253,
+                "observed_output_rho": -0.15732181984055613,
+                "mae": 0.060786203136993934
+              },
+              "BCC": {
+                "gain_rho": 0.32220971622832173,
+                "score_rho": -0.03836724057430907,
+                "initial_potential_rho": -0.2580373016958522,
+                "observed_output_rho": -0.15732181984055613,
+                "mae": 0.05029384864224551
+              },
+              "CCR": {
+                "gain_rho": -0.2263034771114999,
+                "score_rho": 0.0594290958692594,
+                "initial_potential_rho": -0.2263034771114999,
+                "observed_output_rho": -0.15732181984055613,
+                "mae": 0.09505528726458497
+              }
+            }
+          },
+          "BCC": {
+            "median_n": 70.0,
+            "methods": {
+              "FDH": {
+                "gain_rho": 0.3028825687170521,
+                "score_rho": 0.06407640352225613,
+                "initial_potential_rho": -0.2839800124062342,
+                "observed_output_rho": -0.14868793348281265,
+                "mae": 0.05421656470731366
+              },
+              "BCC": {
+                "gain_rho": 0.36841740225018504,
+                "score_rho": -0.08514587673479586,
+                "initial_potential_rho": -0.2566439384366368,
+                "observed_output_rho": -0.14868793348281265,
+                "mae": 0.036054288841774765
+              },
+              "CCR": {
+                "gain_rho": -0.2657317776691772,
+                "score_rho": -0.00344722840542876,
+                "initial_potential_rho": -0.2657317776691772,
+                "observed_output_rho": -0.14868793348281265,
+                "mae": 0.10050380799319723
+              }
+            }
+          },
+          "CCR": {
+            "median_n": 70.5,
+            "methods": {
+              "FDH": {
+                "gain_rho": -0.21016106496577636,
+                "score_rho": 0.3505184341560091,
+                "initial_potential_rho": 0.8458806897881553,
+                "observed_output_rho": 0.8302365474900686,
+                "mae": 0.090748238545896
+              },
+              "BCC": {
+                "gain_rho": -0.32199158747692846,
+                "score_rho": 0.5255597970556269,
+                "initial_potential_rho": 0.8748405037294449,
+                "observed_output_rho": 0.8302365474900686,
+                "mae": 0.09420576650851094
+              },
+              "CCR": {
+                "gain_rho": 0.8829807992033174,
+                "score_rho": 0.4915024335447379,
+                "initial_potential_rho": 0.8829807992033174,
+                "observed_output_rho": 0.8302365474900686,
+                "mae": 0.012486474903577741
+              }
+            }
+          }
+        },
+        "runs": [
+          {
+            "targets": {
+              "FDH": {
+                "n": 54,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.27475404494386135,
+                    "score_rho": 0.02512222006218526,
+                    "initial_potential_rho": -0.3594311431300207,
+                    "observed_output_rho": -0.24554071393086607,
+                    "mae": 0.0613510519805396
+                  },
+                  "BCC": {
+                    "gain_rho": 0.48078512948520147,
+                    "score_rho": -0.05167447418944875,
+                    "initial_potential_rho": -0.33545836664330936,
+                    "observed_output_rho": -0.24554071393086607,
+                    "mae": 0.05375140076759853
+                  },
+                  "CCR": {
+                    "gain_rho": -0.3944961541149615,
+                    "score_rho": 0.11277944329454859,
+                    "initial_potential_rho": -0.3944961541149615,
+                    "observed_output_rho": -0.24554071393086607,
+                    "mae": 0.08504856755948415
+                  }
+                }
+              },
+              "BCC": {
+                "n": 54,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.19871187739870683,
+                    "score_rho": -0.11636453938800423,
+                    "initial_potential_rho": -0.5522435719620911,
+                    "observed_output_rho": -0.4247131893959119,
+                    "mae": 0.04821435979563265
+                  },
+                  "BCC": {
+                    "gain_rho": 0.3159939873258748,
+                    "score_rho": -0.19267928543204552,
+                    "initial_potential_rho": -0.48924462606653346,
+                    "observed_output_rho": -0.4247131893959119,
+                    "mae": 0.038367633657969386
+                  },
+                  "CCR": {
+                    "gain_rho": -0.5421591118250261,
+                    "score_rho": -0.05221535255644929,
+                    "initial_potential_rho": -0.5421591118250261,
+                    "observed_output_rho": -0.4247131893959119,
+                    "mae": 0.08947955134798101
+                  }
+                }
+              },
+              "CCR": {
+                "n": 57,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.1033772701976484,
+                    "score_rho": 0.471869328493648,
+                    "initial_potential_rho": 0.9456299862063142,
+                    "observed_output_rho": 0.8929219600725954,
+                    "mae": 0.10283110736780166
+                  },
+                  "BCC": {
+                    "gain_rho": -0.29595617783241596,
+                    "score_rho": 0.5649468498833291,
+                    "initial_potential_rho": 0.9585413471403109,
+                    "observed_output_rho": 0.8929219600725954,
+                    "mae": 0.09665822382274349
+                  },
+                  "CCR": {
+                    "gain_rho": 0.9581280788177341,
+                    "score_rho": 0.4922219341457092,
+                    "initial_potential_rho": 0.9581280788177341,
+                    "observed_output_rho": 0.8929219600725954,
+                    "mae": 0.011144936896088574
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 54,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.27475404494386135,
+                  "BCC": 0.19871187739870683,
+                  "CCR": 0.00398086305851518
+                },
+                "BCC": {
+                  "FDH": 0.48078512948520147,
+                  "BCC": 0.3159939873258748,
+                  "CCR": -0.22535382720259056
+                },
+                "CCR": {
+                  "FDH": -0.3944961541149615,
+                  "BCC": -0.5421591118250261,
+                  "CCR": 0.9579188107489993
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                3,
+                8
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 70,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.29900010393918475,
+                    "score_rho": -0.054994907923498836,
+                    "initial_potential_rho": -0.34127077725034183,
+                    "observed_output_rho": -0.32187366090312064,
+                    "mae": 0.061270485636535844
+                  },
+                  "BCC": {
+                    "gain_rho": 0.32468520949543905,
+                    "score_rho": -0.258500760271584,
+                    "initial_potential_rho": -0.34901872380022575,
+                    "observed_output_rho": -0.32187366090312064,
+                    "mae": 0.04178839919721927
+                  },
+                  "CCR": {
+                    "gain_rho": -0.3798670083221278,
+                    "score_rho": -0.20493452057829792,
+                    "initial_potential_rho": -0.3798670083221278,
+                    "observed_output_rho": -0.32187366090312064,
+                    "mae": 0.09439342894800959
+                  }
+                }
+              },
+              "BCC": {
+                "n": 71,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.347057156470108,
+                    "score_rho": -0.03836488018117471,
+                    "initial_potential_rho": -0.25693138436179364,
+                    "observed_output_rho": -0.17932841136114805,
+                    "mae": 0.05924668684977874
+                  },
+                  "BCC": {
+                    "gain_rho": 0.3796511619562156,
+                    "score_rho": -0.21216200332279517,
+                    "initial_potential_rho": -0.2407370286915581,
+                    "observed_output_rho": -0.17932841136114805,
+                    "mae": 0.034842204175677564
+                  },
+                  "CCR": {
+                    "gain_rho": -0.28251729128581093,
+                    "score_rho": -0.17089656956308769,
+                    "initial_potential_rho": -0.28251729128581093,
+                    "observed_output_rho": -0.17932841136114805,
+                    "mae": 0.10190648026948487
+                  }
+                }
+              },
+              "CCR": {
+                "n": 71,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.27130569127980875,
+                    "score_rho": 0.233869885982562,
+                    "initial_potential_rho": 0.9153418896696642,
+                    "observed_output_rho": 0.860731052984574,
+                    "mae": 0.08681701639599694
+                  },
+                  "BCC": {
+                    "gain_rho": -0.3826525049942064,
+                    "score_rho": 0.48054996646545933,
+                    "initial_potential_rho": 0.9600422921843677,
+                    "observed_output_rho": 0.860731052984574,
+                    "mae": 0.08287687239191342
+                  },
+                  "CCR": {
+                    "gain_rho": 0.9339369550637154,
+                    "score_rho": 0.4479543930248155,
+                    "initial_potential_rho": 0.9339369550637154,
+                    "observed_output_rho": 0.860731052984574,
+                    "mae": 0.015085896321564093
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 70,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.29900010393918475,
+                  "BCC": 0.35867930369455464,
+                  "CCR": -0.2853622014170661
+                },
+                "BCC": {
+                  "FDH": 0.32468520949543905,
+                  "BCC": 0.36416399742647393,
+                  "CCR": -0.3685495211816989
+                },
+                "CCR": {
+                  "FDH": -0.3798670083221278,
+                  "BCC": -0.2572430116196305,
+                  "CCR": 0.9312396115825387
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                0,
+                14
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 75,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.2956357456810506,
+                    "score_rho": 0.03952058403355727,
+                    "initial_potential_rho": -0.2625166354970578,
+                    "observed_output_rho": -0.13682732785559498,
+                    "mae": 0.06848654733204737
+                  },
+                  "BCC": {
+                    "gain_rho": 0.25614001592519464,
+                    "score_rho": -0.06771279218778868,
+                    "initial_potential_rho": -0.25046556980432266,
+                    "observed_output_rho": -0.13682732785559498,
+                    "mae": 0.06906037096910507
+                  },
+                  "CCR": {
+                    "gain_rho": -0.19478512970285303,
+                    "score_rho": -0.014332111907934994,
+                    "initial_potential_rho": -0.19478512970285303,
+                    "observed_output_rho": -0.13682732785559498,
+                    "mae": 0.08445619824843807
+                  }
+                }
+              },
+              "BCC": {
+                "n": 75,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.27934274212343546,
+                    "score_rho": -0.06482412861510492,
+                    "initial_potential_rho": -0.2932676030401026,
+                    "observed_output_rho": -0.21729617794232534,
+                    "mae": 0.054147477628914135
+                  },
+                  "BCC": {
+                    "gain_rho": 0.20793375953098867,
+                    "score_rho": -0.1508193902240661,
+                    "initial_potential_rho": -0.2832447311499338,
+                    "observed_output_rho": -0.21729617794232534,
+                    "mae": 0.04796081422100681
+                  },
+                  "CCR": {
+                    "gain_rho": -0.20769365867054934,
+                    "score_rho": -0.10477288831549046,
+                    "initial_potential_rho": -0.20769365867054934,
+                    "observed_output_rho": -0.21729617794232534,
+                    "mae": 0.07906638870652263
+                  }
+                }
+              },
+              "CCR": {
+                "n": 77,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.11583013649955616,
+                    "score_rho": 0.4810452705189547,
+                    "initial_potential_rho": 0.8203991718609872,
+                    "observed_output_rho": 0.8547768021452231,
+                    "mae": 0.09219621512422181
+                  },
+                  "BCC": {
+                    "gain_rho": -0.3607815162734626,
+                    "score_rho": 0.5822335559177664,
+                    "initial_potential_rho": 0.8581036868022197,
+                    "observed_output_rho": 0.8547768021452231,
+                    "mae": 0.09387233603088911
+                  },
+                  "CCR": {
+                    "gain_rho": 0.8256480361743518,
+                    "score_rho": 0.4911404385088595,
+                    "initial_potential_rho": 0.8256480361743518,
+                    "observed_output_rho": 0.8547768021452231,
+                    "mae": 0.01605241136743369
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 75,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.2956357456810506,
+                  "BCC": 0.27934274212343546,
+                  "CCR": -0.08866743945195828
+                },
+                "BCC": {
+                  "FDH": 0.25614001592519464,
+                  "BCC": 0.20793375953098867,
+                  "CCR": -0.3287613318696941
+                },
+                "CCR": {
+                  "FDH": -0.19478512970285303,
+                  "BCC": -0.20769365867054934,
+                  "CCR": 0.8208250355618777
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                0,
+                9
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 59,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.3458677590768334,
+                    "score_rho": 0.11055971795018761,
+                    "initial_potential_rho": 0.11745752982446858,
+                    "observed_output_rho": 0.07118773206145174,
+                    "mae": 0.05337716969853512
+                  },
+                  "BCC": {
+                    "gain_rho": 0.3660282331846717,
+                    "score_rho": 0.028572987428189048,
+                    "initial_potential_rho": 0.1596947352858649,
+                    "observed_output_rho": 0.07118773206145174,
+                    "mae": 0.03867325236134226
+                  },
+                  "CCR": {
+                    "gain_rho": 0.09055250833772976,
+                    "score_rho": 0.06044991772816013,
+                    "initial_potential_rho": 0.09055250833772976,
+                    "observed_output_rho": 0.07118773206145174,
+                    "mae": 0.10253846198967904
+                  }
+                }
+              },
+              "BCC": {
+                "n": 59,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.4189691857959109,
+                    "score_rho": 0.12078999025603558,
+                    "initial_potential_rho": 0.12899626116438995,
+                    "observed_output_rho": 0.08316200608670954,
+                    "mae": 0.054285651785713186
+                  },
+                  "BCC": {
+                    "gain_rho": 0.37722079443260575,
+                    "score_rho": 0.02383700102985742,
+                    "initial_potential_rho": 0.1571150565593466,
+                    "observed_output_rho": 0.08316200608670954,
+                    "mae": 0.03297038911735536
+                  },
+                  "CCR": {
+                    "gain_rho": 0.14218979167934898,
+                    "score_rho": 0.0652099504482633,
+                    "initial_potential_rho": 0.14218979167934898,
+                    "observed_output_rho": 0.08316200608670954,
+                    "mae": 0.10569463573873032
+                  }
+                }
+              },
+              "CCR": {
+                "n": 64,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.03931038822665095,
+                    "score_rho": 0.48585164835164835,
+                    "initial_potential_rho": 0.8488485038019978,
+                    "observed_output_rho": 0.8294871794871794,
+                    "mae": 0.0840867277380396
+                  },
+                  "BCC": {
+                    "gain_rho": -0.1521222161433026,
+                    "score_rho": 0.6021978021978022,
+                    "initial_potential_rho": 0.8916319791393257,
+                    "observed_output_rho": 0.8294871794871794,
+                    "mae": 0.08628927526011064
+                  },
+                  "CCR": {
+                    "gain_rho": 0.8046245421245419,
+                    "score_rho": 0.6065018315018315,
+                    "initial_potential_rho": 0.8046245421245419,
+                    "observed_output_rho": 0.8294871794871794,
+                    "mae": 0.01401842853506453
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 59,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.3458677590768334,
+                  "BCC": 0.4189691857959109,
+                  "CCR": 0.11595217501287172
+                },
+                "BCC": {
+                  "FDH": 0.3660282331846717,
+                  "BCC": 0.37722079443260575,
+                  "CCR": -0.0851971717413462
+                },
+                "CCR": {
+                  "FDH": 0.09055250833772976,
+                  "BCC": 0.14218979167934898,
+                  "CCR": 0.7606078316773818
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                0,
+                4
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 65,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.2620434052816905,
+                    "score_rho": 0.2971733704759601,
+                    "initial_potential_rho": 0.05741472675005379,
+                    "observed_output_rho": 0.1522145979348734,
+                    "mae": 0.06365941567061559
+                  },
+                  "BCC": {
+                    "gain_rho": 0.3124000225251938,
+                    "score_rho": 0.25014570713175865,
+                    "initial_potential_rho": 0.07326320054000975,
+                    "observed_output_rho": 0.1522145979348734,
+                    "mae": 0.04786926900698434
+                  },
+                  "CCR": {
+                    "gain_rho": -0.04777127277896841,
+                    "score_rho": 0.33602133003772494,
+                    "initial_potential_rho": -0.04777127277896841,
+                    "observed_output_rho": 0.1522145979348734,
+                    "mae": 0.08644168726638789
+                  }
+                }
+              },
+              "BCC": {
+                "n": 66,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.2691375867292009,
+                    "score_rho": 0.301842417970936,
+                    "initial_potential_rho": 0.06294551133885153,
+                    "observed_output_rho": 0.15393941986405518,
+                    "mae": 0.05650153067039429
+                  },
+                  "BCC": {
+                    "gain_rho": 0.3969602883057041,
+                    "score_rho": 0.21903892234778752,
+                    "initial_potential_rho": 0.08108252709308088,
+                    "observed_output_rho": 0.15393941986405518,
+                    "mae": 0.03704201471265666
+                  },
+                  "CCR": {
+                    "gain_rho": -0.012563436095320561,
+                    "score_rho": 0.2576464254590443,
+                    "initial_potential_rho": -0.012563436095320561,
+                    "observed_output_rho": 0.15393941986405518,
+                    "mae": 0.09925956559224144
+                  }
+                }
+              },
+              "CCR": {
+                "n": 66,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.29838029033071123,
+                    "score_rho": 0.5649723410917442,
+                    "initial_potential_rho": 0.8429128757743128,
+                    "observed_output_rho": 0.8365097588978188,
+                    "mae": 0.08490307362695265
+                  },
+                  "BCC": {
+                    "gain_rho": -0.3259930636873879,
+                    "score_rho": 0.6956893852416242,
+                    "initial_potential_rho": 0.8568297142669276,
+                    "observed_output_rho": 0.8365097588978188,
+                    "mae": 0.08497838130318798
+                  },
+                  "CCR": {
+                    "gain_rho": 0.930320425842814,
+                    "score_rho": 0.6170337125561007,
+                    "initial_potential_rho": 0.930320425842814,
+                    "observed_output_rho": 0.8365097588978188,
+                    "mae": 0.011853030952701134
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 65,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.2620434052816905,
+                  "BCC": 0.23522606193713652,
+                  "CCR": -0.31718870070428584
+                },
+                "BCC": {
+                  "FDH": 0.3124000225251938,
+                  "BCC": 0.36802382773626235,
+                  "CCR": -0.34874681149850295
+                },
+                "CCR": {
+                  "FDH": -0.04777127277896841,
+                  "BCC": 0.0009835357220956905,
+                  "CCR": 0.9376748251748251
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                1,
+                9
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 69,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.17122657214633244,
+                    "score_rho": 0.18231375464644292,
+                    "initial_potential_rho": 0.14771525393714602,
+                    "observed_output_rho": 0.24368838194752596,
+                    "mae": 0.05989577039497367
+                  },
+                  "BCC": {
+                    "gain_rho": 0.16177593960352346,
+                    "score_rho": 0.17933458686961617,
+                    "initial_potential_rho": 0.24073905423988393,
+                    "observed_output_rho": 0.24368838194752596,
+                    "mae": 0.045941603464396366
+                  },
+                  "CCR": {
+                    "gain_rho": 0.20880572126949104,
+                    "score_rho": 0.2499672608695722,
+                    "initial_potential_rho": 0.20880572126949104,
+                    "observed_output_rho": 0.24368838194752596,
+                    "mae": 0.09205369714477257
+                  }
+                }
+              },
+              "BCC": {
+                "n": 70,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.2898698852446296,
+                    "score_rho": 0.31899755681515607,
+                    "initial_potential_rho": -0.06116347016708811,
+                    "observed_output_rho": 0.09515829259456837,
+                    "mae": 0.062264615884909134
+                  },
+                  "BCC": {
+                    "gain_rho": 0.31050216684803006,
+                    "score_rho": 0.1888444252105069,
+                    "initial_potential_rho": -0.009672094030100055,
+                    "observed_output_rho": 0.09515829259456837,
+                    "mae": 0.035066562970892876
+                  },
+                  "CCR": {
+                    "gain_rho": 0.01722249806324807,
+                    "score_rho": 0.23864954834294824,
+                    "initial_potential_rho": 0.01722249806324807,
+                    "observed_output_rho": 0.09515829259456837,
+                    "mae": 0.09303909910217581
+                  }
+                }
+              },
+              "CCR": {
+                "n": 70,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.2234732770008822,
+                    "score_rho": 0.280272941999825,
+                    "initial_potential_rho": 0.8086926068926692,
+                    "observed_output_rho": 0.8309859154929579,
+                    "mae": 0.1001446277428468
+                  },
+                  "BCC": {
+                    "gain_rho": -0.31799011126646903,
+                    "score_rho": 0.567911818738518,
+                    "initial_potential_rho": 0.8631976538260462,
+                    "observed_output_rho": 0.8309859154929579,
+                    "mae": 0.09790621650334057
+                  },
+                  "CCR": {
+                    "gain_rho": 0.8489021083019858,
+                    "score_rho": 0.5217566267168227,
+                    "initial_potential_rho": 0.8489021083019858,
+                    "observed_output_rho": 0.8309859154929579,
+                    "mae": 0.012256982433277054
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 69,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.17122657214633244,
+                  "BCC": 0.25862457824497564,
+                  "CCR": -0.20798717827460694
+                },
+                "BCC": {
+                  "FDH": 0.16177593960352346,
+                  "BCC": 0.28056601861244945,
+                  "CCR": -0.304626425099803
+                },
+                "CCR": {
+                  "FDH": 0.20880572126949104,
+                  "BCC": 0.007264033766865326,
+                  "CCR": 0.8586773839970773
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                1,
+                13
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 71,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.38044792818251877,
+                    "score_rho": 0.08758626869528362,
+                    "initial_potential_rho": -0.3213192544665918,
+                    "observed_output_rho": -0.17781631182551727,
+                    "mae": 0.05871080914097791
+                  },
+                  "BCC": {
+                    "gain_rho": 0.399376422622035,
+                    "score_rho": 0.016348237832446162,
+                    "initial_potential_rho": -0.3088350231055136,
+                    "observed_output_rho": -0.17781631182551727,
+                    "mae": 0.05271842827750667
+                  },
+                  "CCR": {
+                    "gain_rho": -0.3610280816815448,
+                    "score_rho": 0.08492450940023187,
+                    "initial_potential_rho": -0.3610280816815448,
+                    "observed_output_rho": -0.17781631182551727,
+                    "mae": 0.10154786479106272
+                  }
+                }
+              },
+              "BCC": {
+                "n": 74,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.28085626755001125,
+                    "score_rho": 0.10737253717687766,
+                    "initial_potential_rho": -0.27469242177236586,
+                    "observed_output_rho": -0.11804745560447724,
+                    "mae": 0.05520321095506982
+                  },
+                  "BCC": {
+                    "gain_rho": 0.38219174722458876,
+                    "score_rho": 0.08173714912811658,
+                    "initial_potential_rho": -0.27255084818171554,
+                    "observed_output_rho": -0.11804745560447724,
+                    "mae": 0.041565188536942424
+                  },
+                  "CCR": {
+                    "gain_rho": -0.32038780723068616,
+                    "score_rho": 0.15203577252505346,
+                    "initial_potential_rho": -0.32038780723068616,
+                    "observed_output_rho": -0.11804745560447724,
+                    "mae": 0.10174805039415302
+                  }
+                }
+              },
+              "CCR": {
+                "n": 75,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.4195083777399601,
+                    "score_rho": 0.3182930298719772,
+                    "initial_potential_rho": 0.8313516813386994,
+                    "observed_output_rho": 0.6897866287339971,
+                    "mae": 0.08930026196757018
+                  },
+                  "BCC": {
+                    "gain_rho": -0.5579133772072349,
+                    "score_rho": 0.3838122332859174,
+                    "initial_potential_rho": 0.8384903449400883,
+                    "observed_output_rho": 0.6897866287339971,
+                    "mae": 0.09574088027472089
+                  },
+                  "CCR": {
+                    "gain_rho": 0.8556187766714082,
+                    "score_rho": 0.27246088193456613,
+                    "initial_potential_rho": 0.8556187766714082,
+                    "observed_output_rho": 0.6897866287339971,
+                    "mae": 0.012715967373878428
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 71,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.38044792818251877,
+                  "BCC": 0.277751866623352,
+                  "CCR": -0.4755364952237815
+                },
+                "BCC": {
+                  "FDH": 0.399376422622035,
+                  "BCC": 0.3518623898175492,
+                  "CCR": -0.5402316868176326
+                },
+                "CCR": {
+                  "FDH": -0.3610280816815448,
+                  "BCC": -0.3371811334962001,
+                  "CCR": 0.858115358819584
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                2,
+                14
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 77,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.45672567280166565,
+                    "score_rho": 0.016689960273412973,
+                    "initial_potential_rho": -0.48723818097183763,
+                    "observed_output_rho": -0.2757019267513344,
+                    "mae": 0.06142367093538658
+                  },
+                  "BCC": {
+                    "gain_rho": 0.31973422296120435,
+                    "score_rho": -0.13633062286493122,
+                    "initial_potential_rho": -0.3492430924268456,
+                    "observed_output_rho": -0.2757019267513344,
+                    "mae": 0.06648083674300849
+                  },
+                  "CCR": {
+                    "gain_rho": -0.41281636961291174,
+                    "score_rho": -0.10935640367000628,
+                    "initial_potential_rho": -0.41281636961291174,
+                    "observed_output_rho": -0.2757019267513344,
+                    "mae": 0.09908768936259818
+                  }
+                }
+              },
+              "BCC": {
+                "n": 77,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.34908738588204863,
+                    "score_rho": 0.020780269867634614,
+                    "initial_potential_rho": -0.579500642783627,
+                    "observed_output_rho": -0.3238512893666272,
+                    "mae": 0.05145909447172017
+                  },
+                  "BCC": {
+                    "gain_rho": 0.25278845434254554,
+                    "score_rho": -0.13771735965244764,
+                    "initial_potential_rho": -0.4516951135007482,
+                    "observed_output_rho": -0.3238512893666272,
+                    "mae": 0.03957194772746217
+                  },
+                  "CCR": {
+                    "gain_rho": -0.5127833281695566,
+                    "score_rho": -0.10407374468487327,
+                    "initial_potential_rho": -0.5127833281695566,
+                    "observed_output_rho": -0.3238512893666272,
+                    "mae": 0.09164645909225567
+                  }
+                }
+              },
+              "CCR": {
+                "n": 78,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.1198996791497555,
+                    "score_rho": 0.38274383844004095,
+                    "initial_potential_rho": 0.8783863795073881,
+                    "observed_output_rho": 0.770862049343062,
+                    "mae": 0.08164321369922774
+                  },
+                  "BCC": {
+                    "gain_rho": -0.15648774537658242,
+                    "score_rho": 0.4858053339065997,
+                    "initial_potential_rho": 0.8795203863566733,
+                    "observed_output_rho": 0.770862049343062,
+                    "mae": 0.08489066841049328
+                  },
+                  "CCR": {
+                    "gain_rho": 0.9103428217352267,
+                    "score_rho": 0.4546466192035812,
+                    "initial_potential_rho": 0.9103428217352267,
+                    "observed_output_rho": 0.770862049343062,
+                    "mae": 0.011161863816864124
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 77,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.45672567280166565,
+                  "BCC": 0.34908738588204863,
+                  "CCR": -0.10341865002635581
+                },
+                "BCC": {
+                  "FDH": 0.31973422296120435,
+                  "BCC": 0.25278845434254554,
+                  "CCR": -0.13890009810909032
+                },
+                "CCR": {
+                  "FDH": -0.41281636961291174,
+                  "BCC": -0.5127833281695566,
+                  "CCR": 0.90845996109154
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                1,
+                4
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 70,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.3287652615072955,
+                    "score_rho": 0.1121133597458024,
+                    "initial_potential_rho": -0.17757539139352413,
+                    "observed_output_rho": -0.026746055586025684,
+                    "mae": 0.060301920637452024
+                  },
+                  "BCC": {
+                    "gain_rho": 0.2438928049246715,
+                    "score_rho": -0.025060006959169386,
+                    "initial_potential_rho": -0.09617742416244103,
+                    "observed_output_rho": -0.026746055586025684,
+                    "mae": 0.055877674800428906
+                  },
+                  "CCR": {
+                    "gain_rho": -0.16972297914343967,
+                    "score_rho": 0.05840827401035868,
+                    "initial_potential_rho": -0.16972297914343967,
+                    "observed_output_rho": -0.026746055586025684,
+                    "mae": 0.09571714558116035
+                  }
+                }
+              },
+              "BCC": {
+                "n": 70,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.42482839274185424,
+                    "score_rho": 0.14523930808470112,
+                    "initial_potential_rho": -0.29654160959983505,
+                    "observed_output_rho": -0.054650627018219454,
+                    "mae": 0.04435626128831374
+                  },
+                  "BCC": {
+                    "gain_rho": 0.3596140100677643,
+                    "score_rho": -0.03257439381714408,
+                    "initial_potential_rho": -0.1879740653477271,
+                    "observed_output_rho": -0.054650627018219454,
+                    "mae": 0.02630029147998054
+                  },
+                  "CCR": {
+                    "gain_rho": -0.24894626405254355,
+                    "score_rho": 0.04532089574559177,
+                    "initial_potential_rho": -0.24894626405254355,
+                    "observed_output_rho": -0.054650627018219454,
+                    "mae": 0.10415751406598661
+                  }
+                }
+              },
+              "CCR": {
+                "n": 72,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.2266698276934286,
+                    "score_rho": 0.25512894719917684,
+                    "initial_potential_rho": 0.8196152198808923,
+                    "observed_output_rho": 0.7216219692584733,
+                    "mae": 0.1014468203620656
+                  },
+                  "BCC": {
+                    "gain_rho": -0.30376432336555126,
+                    "score_rho": 0.48617274422792467,
+                    "initial_potential_rho": 0.8701606211022164,
+                    "observed_output_rho": 0.7216219692584733,
+                    "mae": 0.09453919698613276
+                  },
+                  "CCR": {
+                    "gain_rho": 0.8207601775033766,
+                    "score_rho": 0.4918644285806162,
+                    "initial_potential_rho": 0.8207601775033766,
+                    "observed_output_rho": 0.7216219692584733,
+                    "mae": 0.019555581816844803
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 70,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.3287652615072955,
+                  "BCC": 0.42482839274185424,
+                  "CCR": -0.21391240666687358
+                },
+                "BCC": {
+                  "FDH": 0.2438928049246715,
+                  "BCC": 0.3596140100677643,
+                  "CCR": -0.29182831598153913
+                },
+                "CCR": {
+                  "FDH": -0.16972297914343967,
+                  "BCC": -0.24894626405254355,
+                  "CCR": 0.8248622167789345
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                1,
+                11
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 65,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.2902814792350662,
+                    "score_rho": -0.004469961564174301,
+                    "initial_potential_rho": -0.2888471978680022,
+                    "observed_output_rho": -0.21122536220623386,
+                    "mae": 0.046646141127957313
+                  },
+                  "BCC": {
+                    "gain_rho": 0.34508100530525965,
+                    "score_rho": -0.13650753087690845,
+                    "initial_potential_rho": -0.26560903358738175,
+                    "observed_output_rho": -0.21122536220623386,
+                    "mae": 0.04340521902534965
+                  },
+                  "CCR": {
+                    "gain_rho": -0.25782182452014674,
+                    "score_rho": -0.09125206509247018,
+                    "initial_potential_rho": -0.25782182452014674,
+                    "observed_output_rho": -0.21122536220623386,
+                    "mae": 0.11116566868281713
+                  }
+                }
+              },
+              "BCC": {
+                "n": 65,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.31589525218947456,
+                    "score_rho": -0.03365721623786491,
+                    "initial_potential_rho": -0.44363837504562925,
+                    "observed_output_rho": -0.33925211691440355,
+                    "mae": 0.0430686630115046
+                  },
+                  "BCC": {
+                    "gain_rho": 0.4767520975218683,
+                    "score_rho": -0.1882898983873009,
+                    "initial_potential_rho": -0.43380344823349604,
+                    "observed_output_rho": -0.33925211691440355,
+                    "mae": 0.026010182008492387
+                  },
+                  "CCR": {
+                    "gain_rho": -0.4320552353984681,
+                    "score_rho": -0.1460142575063169,
+                    "initial_potential_rho": -0.4320552353984681,
+                    "observed_output_rho": -0.33925211691440355,
+                    "mae": 0.1095202014364635
+                  }
+                }
+              },
+              "CCR": {
+                "n": 66,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.19684885293067048,
+                    "score_rho": 0.187057718401002,
+                    "initial_potential_rho": 0.8803896598327953,
+                    "observed_output_rho": 0.7146718993385766,
+                    "mae": 0.10419946326095975
+                  },
+                  "BCC": {
+                    "gain_rho": -0.5830272368282978,
+                    "score_rho": 0.3768500156559858,
+                    "initial_potential_rho": 0.9266542385710733,
+                    "observed_output_rho": 0.7146718993385766,
+                    "mae": 0.09894906967948727
+                  },
+                  "CCR": {
+                    "gain_rho": 0.9271892286817662,
+                    "score_rho": 0.38236092265943017,
+                    "initial_potential_rho": 0.9271892286817662,
+                    "observed_output_rho": 0.7146718993385766,
+                    "mae": 0.01143989255350235
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 65,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.2902814792350662,
+                  "BCC": 0.31589525218947456,
+                  "CCR": -0.1575269010245533
+                },
+                "BCC": {
+                  "FDH": 0.34508100530525965,
+                  "BCC": 0.4767520975218683,
+                  "CCR": -0.5637146224716147
+                },
+                "CCR": {
+                  "FDH": -0.25782182452014674,
+                  "BCC": -0.4320552353984681,
+                  "CCR": 0.9237762237762238
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                2,
+                9
+              ]
+            }
+          }
+        ],
+        "CCR_above_1_current": 11,
+        "CCR_above_1_expanded": 95
+      },
+      "887133": {
+        "summary": {
+          "FDH": {
+            "median_n": 67.5,
+            "methods": {
+              "FDH": {
+                "gain_rho": 0.3418228520577923,
+                "score_rho": 0.16725734478416635,
+                "initial_potential_rho": -0.1872603137955275,
+                "observed_output_rho": 0.0005588919201821689,
+                "mae": 0.05782832073975159
+              },
+              "BCC": {
+                "gain_rho": 0.2966000316849097,
+                "score_rho": 0.04699127592227137,
+                "initial_potential_rho": -0.11781458934019995,
+                "observed_output_rho": 0.0005588919201821689,
+                "mae": 0.057936413692935174
+              },
+              "CCR": {
+                "gain_rho": -0.16560465089997153,
+                "score_rho": 0.17412056527640213,
+                "initial_potential_rho": -0.16560465089997153,
+                "observed_output_rho": 0.0005588919201821689,
+                "mae": 0.10378181097396377
+              }
+            }
+          },
+          "BCC": {
+            "median_n": 67.5,
+            "methods": {
+              "FDH": {
+                "gain_rho": 0.37246887629794423,
+                "score_rho": 0.14601139771897037,
+                "initial_potential_rho": -0.26116186730091495,
+                "observed_output_rho": -0.06167200189575843,
+                "mae": 0.04633292890596585
+              },
+              "BCC": {
+                "gain_rho": 0.32640197176672914,
+                "score_rho": 0.058118571420814155,
+                "initial_potential_rho": -0.1708343346336311,
+                "observed_output_rho": -0.06167200189575843,
+                "mae": 0.033815419633113714
+              },
+              "CCR": {
+                "gain_rho": -0.28246493706647363,
+                "score_rho": 0.11052595805435439,
+                "initial_potential_rho": -0.28246493706647363,
+                "observed_output_rho": -0.06167200189575843,
+                "mae": 0.0960839620331121
+              }
+            }
+          },
+          "CCR": {
+            "median_n": 68.0,
+            "methods": {
+              "FDH": {
+                "gain_rho": -0.25106274417580365,
+                "score_rho": 0.3346138367689292,
+                "initial_potential_rho": 0.8461163951977598,
+                "observed_output_rho": 0.7884193910336394,
+                "mae": 0.09602380952523085
+              },
+              "BCC": {
+                "gain_rho": -0.4198772315786839,
+                "score_rho": 0.5058231858609765,
+                "initial_potential_rho": 0.8775305168483263,
+                "observed_output_rho": 0.7884193910336394,
+                "mae": 0.09533210638074055
+              },
+              "CCR": {
+                "gain_rho": 0.9130541169356958,
+                "score_rho": 0.48092955113367764,
+                "initial_potential_rho": 0.9130541169356958,
+                "observed_output_rho": 0.7884193910336394,
+                "mae": 0.011291772729836867
+              }
+            }
+          }
+        },
+        "runs": [
+          {
+            "targets": {
+              "FDH": {
+                "n": 69,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.3747675980510179,
+                    "score_rho": 0.3685681583528516,
+                    "initial_potential_rho": -0.08797445234713129,
+                    "observed_output_rho": 0.12245974293659263,
+                    "mae": 0.07611695745961068
+                  },
+                  "BCC": {
+                    "gain_rho": 0.3884432929896631,
+                    "score_rho": 0.23130252720016914,
+                    "initial_potential_rho": -0.014467896881550053,
+                    "observed_output_rho": 0.12245974293659263,
+                    "mae": 0.07993547435571378
+                  },
+                  "CCR": {
+                    "gain_rho": -0.14174269396331945,
+                    "score_rho": 0.3333275436151823,
+                    "initial_potential_rho": -0.14174269396331945,
+                    "observed_output_rho": 0.12245974293659263,
+                    "mae": 0.10538799236470994
+                  }
+                }
+              },
+              "BCC": {
+                "n": 70,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.1995946000737625,
+                    "score_rho": 0.2471274983984012,
+                    "initial_potential_rho": -0.10223005036421254,
+                    "observed_output_rho": 0.06816639929361606,
+                    "mae": 0.047958362654702026
+                  },
+                  "BCC": {
+                    "gain_rho": 0.2739087744354191,
+                    "score_rho": 0.15639213568815363,
+                    "initial_potential_rho": -0.07788073797575205,
+                    "observed_output_rho": 0.06816639929361606,
+                    "mae": 0.037236501738925905
+                  },
+                  "CCR": {
+                    "gain_rho": -0.19329424658394576,
+                    "score_rho": 0.2414720024756744,
+                    "initial_potential_rho": -0.19329424658394576,
+                    "observed_output_rho": 0.06816639929361606,
+                    "mae": 0.08625694452286886
+                  }
+                }
+              },
+              "CCR": {
+                "n": 71,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.27197210953921197,
+                    "score_rho": 0.4301475519785378,
+                    "initial_potential_rho": 0.8513621380116305,
+                    "observed_output_rho": 0.8006706908115357,
+                    "mae": 0.09569079408857363
+                  },
+                  "BCC": {
+                    "gain_rho": -0.4496569602593646,
+                    "score_rho": 0.5914486921529174,
+                    "initial_potential_rho": 0.8610750578789822,
+                    "observed_output_rho": 0.8006706908115357,
+                    "mae": 0.09644674884111389
+                  },
+                  "CCR": {
+                    "gain_rho": 0.872937625754527,
+                    "score_rho": 0.5100603621730382,
+                    "initial_potential_rho": 0.872937625754527,
+                    "observed_output_rho": 0.8006706908115357,
+                    "mae": 0.014413304104861458
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 69,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.3747675980510179,
+                  "BCC": 0.17038590568328169,
+                  "CCR": -0.26523916212847093
+                },
+                "BCC": {
+                  "FDH": 0.3884432929896631,
+                  "BCC": 0.24429104477611938,
+                  "CCR": -0.4598740843836439
+                },
+                "CCR": {
+                  "FDH": -0.14174269396331945,
+                  "BCC": -0.20580796036567092,
+                  "CCR": 0.8694190719766167
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                1,
+                8
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 61,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.3000251185475557,
+                    "score_rho": 0.06620079498099843,
+                    "initial_potential_rho": -0.24088382383901646,
+                    "observed_output_rho": -0.1469823410575951,
+                    "mae": 0.05942036015422816
+                  },
+                  "BCC": {
+                    "gain_rho": 0.32745949064248636,
+                    "score_rho": -0.0669324451915948,
+                    "initial_potential_rho": -0.22137762897144422,
+                    "observed_output_rho": -0.1469823410575951,
+                    "mae": 0.06049074083927817
+                  },
+                  "CCR": {
+                    "gain_rho": -0.24496732977004737,
+                    "score_rho": -0.0217327210703073,
+                    "initial_potential_rho": -0.24496732977004737,
+                    "observed_output_rho": -0.1469823410575951,
+                    "mae": 0.09849940180190148
+                  }
+                }
+              },
+              "BCC": {
+                "n": 61,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.31589970004108203,
+                    "score_rho": -0.022768453061913992,
+                    "initial_potential_rho": -0.4072661630749503,
+                    "observed_output_rho": -0.3244279588510089,
+                    "mae": 0.044363414165616316
+                  },
+                  "BCC": {
+                    "gain_rho": 0.3071437216354384,
+                    "score_rho": -0.18485305244737468,
+                    "initial_potential_rho": -0.39246768554018424,
+                    "observed_output_rho": -0.3244279588510089,
+                    "mae": 0.032322424093897205
+                  },
+                  "CCR": {
+                    "gain_rho": -0.40937678605321365,
+                    "score_rho": -0.13403922249625605,
+                    "initial_potential_rho": -0.40937678605321365,
+                    "observed_output_rho": -0.3244279588510089,
+                    "mae": 0.09362419135508913
+                  }
+                }
+              },
+              "CCR": {
+                "n": 63,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.43035964646034314,
+                    "score_rho": 0.3240687403993856,
+                    "initial_potential_rho": 0.9420820476432854,
+                    "observed_output_rho": 0.8593853133456947,
+                    "mae": 0.0984474921588475
+                  },
+                  "BCC": {
+                    "gain_rho": -0.35818232225282215,
+                    "score_rho": 0.5747407834101382,
+                    "initial_potential_rho": 0.9517397047807231,
+                    "observed_output_rho": 0.8593853133456947,
+                    "mae": 0.10344386950375359
+                  },
+                  "CCR": {
+                    "gain_rho": 0.950268817204301,
+                    "score_rho": 0.5488191244239632,
+                    "initial_potential_rho": 0.950268817204301,
+                    "observed_output_rho": 0.8593853133456947,
+                    "mae": 0.009419262319263063
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 61,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.3000251185475557,
+                  "BCC": 0.31589970004108203,
+                  "CCR": -0.45752435530957025
+                },
+                "BCC": {
+                  "FDH": 0.32745949064248636,
+                  "BCC": 0.3071437216354384,
+                  "CCR": -0.384886283461229
+                },
+                "CCR": {
+                  "FDH": -0.24496732977004737,
+                  "BCC": -0.40937678605321365,
+                  "CCR": 0.9482284505552618
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                2,
+                9
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 65,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.1602616833935798,
+                    "score_rho": 0.08638790125866452,
+                    "initial_potential_rho": -0.18284932357764547,
+                    "observed_output_rho": -0.07823558548989769,
+                    "mae": 0.06084336914400202
+                  },
+                  "BCC": {
+                    "gain_rho": 0.25184476807763734,
+                    "score_rho": 0.02347160943539356,
+                    "initial_potential_rho": -0.1299431087465135,
+                    "observed_output_rho": -0.07823558548989769,
+                    "mae": 0.056316601587579264
+                  },
+                  "CCR": {
+                    "gain_rho": -0.16625326602108378,
+                    "score_rho": 0.04575297498461097,
+                    "initial_potential_rho": -0.16625326602108378,
+                    "observed_output_rho": -0.07823558548989769,
+                    "mae": 0.10334429540121122
+                  }
+                }
+              },
+              "BCC": {
+                "n": 65,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.17365400066784784,
+                    "score_rho": 0.11218885424046235,
+                    "initial_potential_rho": -0.1174752392433472,
+                    "observed_output_rho": -0.017778564997215612,
+                    "mae": 0.05126826101924956
+                  },
+                  "BCC": {
+                    "gain_rho": 0.22131095112799115,
+                    "score_rho": 0.06554828241737268,
+                    "initial_potential_rho": -0.07199240796710876,
+                    "observed_output_rho": -0.017778564997215612,
+                    "mae": 0.04117572203375273
+                  },
+                  "CCR": {
+                    "gain_rho": -0.10492382258354574,
+                    "score_rho": 0.07667868348149492,
+                    "initial_potential_rho": -0.10492382258354574,
+                    "observed_output_rho": -0.017778564997215612,
+                    "mae": 0.10551236034375877
+                  }
+                }
+              },
+              "CCR": {
+                "n": 65,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.09433796723005963,
+                    "score_rho": 0.2624562937062937,
+                    "initial_potential_rho": 0.864351472955238,
+                    "observed_output_rho": 0.7962718124580721,
+                    "mae": 0.09002470600597329
+                  },
+                  "BCC": {
+                    "gain_rho": -0.46666092836241896,
+                    "score_rho": 0.38006993006993006,
+                    "initial_potential_rho": 0.90539330324426,
+                    "observed_output_rho": 0.7962718124580721,
+                    "mae": 0.09766386540811531
+                  },
+                  "CCR": {
+                    "gain_rho": 0.9179195804195803,
+                    "score_rho": 0.473951048951049,
+                    "initial_potential_rho": 0.9179195804195803,
+                    "observed_output_rho": 0.7962718124580721,
+                    "mae": 0.011077427111843207
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 65,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.1602616833935798,
+                  "BCC": 0.17365400066784784,
+                  "CCR": -0.09433796723005963
+                },
+                "BCC": {
+                  "FDH": 0.25184476807763734,
+                  "BCC": 0.22131095112799115,
+                  "CCR": -0.46666092836241896
+                },
+                "CCR": {
+                  "FDH": -0.16625326602108378,
+                  "BCC": -0.10492382258354574,
+                  "CCR": 0.9179195804195803
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                2,
+                10
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 72,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.30091431919345835,
+                    "score_rho": -0.06691816905867728,
+                    "initial_potential_rho": -0.353150448790731,
+                    "observed_output_rho": -0.2497220399161148,
+                    "mae": 0.050392265980094976
+                  },
+                  "BCC": {
+                    "gain_rho": 0.2430523598745309,
+                    "score_rho": -0.2652181808144652,
+                    "initial_potential_rho": -0.26416492189154117,
+                    "observed_output_rho": -0.2497220399161148,
+                    "mae": 0.04451434877018076
+                  },
+                  "CCR": {
+                    "gain_rho": -0.2473899201606664,
+                    "score_rho": -0.24102149961084435,
+                    "initial_potential_rho": -0.2473899201606664,
+                    "observed_output_rho": -0.2497220399161148,
+                    "mae": 0.09814622210255762
+                  }
+                }
+              },
+              "BCC": {
+                "n": 74,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.3881743092030526,
+                    "score_rho": -0.11028967635632504,
+                    "initial_potential_rho": -0.593551653035498,
+                    "observed_output_rho": -0.45209497306930024,
+                    "mae": 0.04892658589806376
+                  },
+                  "BCC": {
+                    "gain_rho": 0.3456602218980198,
+                    "score_rho": -0.30976856846794193,
+                    "initial_potential_rho": -0.6076195952840387,
+                    "observed_output_rho": -0.45209497306930024,
+                    "mae": 0.03163339598355301
+                  },
+                  "CCR": {
+                    "gain_rho": -0.5569711196914262,
+                    "score_rho": -0.2990682637677024,
+                    "initial_potential_rho": -0.5569711196914262,
+                    "observed_output_rho": -0.45209497306930024,
+                    "mae": 0.09962912639768381
+                  }
+                }
+              },
+              "CCR": {
+                "n": 76,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.12762341590529844,
+                    "score_rho": 0.508298017771702,
+                    "initial_potential_rho": 0.7904925313088194,
+                    "observed_output_rho": 0.8415505232631538,
+                    "mae": 0.09547333759905297
+                  },
+                  "BCC": {
+                    "gain_rho": -0.3900975028980032,
+                    "score_rho": 0.6137525632262474,
+                    "initial_potential_rho": 0.910497407501684,
+                    "observed_output_rho": 0.8415505232631538,
+                    "mae": 0.09342633405994089
+                  },
+                  "CCR": {
+                    "gain_rho": 0.9081886534518113,
+                    "score_rho": 0.5863021189336979,
+                    "initial_potential_rho": 0.9081886534518113,
+                    "observed_output_rho": 0.8415505232631538,
+                    "mae": 0.015642221052168854
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 72,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.30091431919345835,
+                  "BCC": 0.3602967122554439,
+                  "CCR": -0.05462467392393491
+                },
+                "BCC": {
+                  "FDH": 0.2430523598745309,
+                  "BCC": 0.2948081254222649,
+                  "CCR": -0.3326284727556084
+                },
+                "CCR": {
+                  "FDH": -0.2473899201606664,
+                  "BCC": -0.530013446181586,
+                  "CCR": 0.9032413660042447
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                2,
+                9
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 71,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.5059054642977222,
+                    "score_rho": 0.09145705092323166,
+                    "initial_potential_rho": -0.39195866839044474,
+                    "observed_output_rho": -0.21394633010839398,
+                    "mae": 0.05645969958981603
+                  },
+                  "BCC": {
+                    "gain_rho": 0.4100047911221794,
+                    "score_rho": -0.07947909407463327,
+                    "initial_potential_rho": -0.30395381415040534,
+                    "observed_output_rho": -0.21394633010839398,
+                    "mae": 0.05380275929896641
+                  },
+                  "CCR": {
+                    "gain_rho": -0.3512613512718646,
+                    "score_rho": -0.015239965269902539,
+                    "initial_potential_rho": -0.3512613512718646,
+                    "observed_output_rho": -0.21394633010839398,
+                    "mae": 0.11197747640699053
+                  }
+                }
+              },
+              "BCC": {
+                "n": 71,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.4304693489936023,
+                    "score_rho": 0.17143171609888272,
+                    "initial_potential_rho": -0.2460461042679289,
+                    "observed_output_rho": -0.032776200115291025,
+                    "mae": 0.04470749515722968
+                  },
+                  "BCC": {
+                    "gain_rho": 0.2816219311780411,
+                    "score_rho": 0.02448057095387956,
+                    "initial_potential_rho": -0.11363428820052822,
+                    "observed_output_rho": -0.032776200115291025,
+                    "mae": 0.03530841517233023
+                  },
+                  "CCR": {
+                    "gain_rho": -0.1558562491019469,
+                    "score_rho": 0.08078927011888883,
+                    "initial_potential_rho": -0.1558562491019469,
+                    "observed_output_rho": -0.032776200115291025,
+                    "mae": 0.09892695077294116
+                  }
+                }
+              },
+              "CCR": {
+                "n": 72,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.19618231132280048,
+                    "score_rho": 0.16795292301755743,
+                    "initial_potential_rho": 0.8484422391783939,
+                    "observed_output_rho": 0.7818830792977041,
+                    "mae": 0.10301803174436085
+                  },
+                  "BCC": {
+                    "gain_rho": -0.525934359534137,
+                    "score_rho": 0.40034728921474055,
+                    "initial_potential_rho": 0.9047456351117749,
+                    "observed_output_rho": 0.7818830792977041,
+                    "mae": 0.09162720790706148
+                  },
+                  "CCR": {
+                    "gain_rho": 0.9455591999485498,
+                    "score_rho": 0.31680493922438746,
+                    "initial_potential_rho": 0.9455591999485498,
+                    "observed_output_rho": 0.7818830792977041,
+                    "mae": 0.008384589426609293
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 71,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.5059054642977222,
+                  "BCC": 0.4304693489936023,
+                  "CCR": -0.1735995025857088
+                },
+                "BCC": {
+                  "FDH": 0.4100047911221794,
+                  "BCC": 0.2816219311780411,
+                  "CCR": -0.510376984028195
+                },
+                "CCR": {
+                  "FDH": -0.3512613512718646,
+                  "BCC": -0.1558562491019469,
+                  "CCR": 0.9432930918846412
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                2,
+                12
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 61,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.348401657438374,
+                    "score_rho": 0.2432497272817335,
+                    "initial_potential_rho": 0.05005439139380468,
+                    "observed_output_rho": 0.16387379191675172,
+                    "mae": 0.046958732251700046
+                  },
+                  "BCC": {
+                    "gain_rho": 0.24319470215368444,
+                    "score_rho": 0.1671684331125776,
+                    "initial_potential_rho": 0.18588030649794848,
+                    "observed_output_rho": 0.16387379191675172,
+                    "mae": 0.04571851736731259
+                  },
+                  "CCR": {
+                    "gain_rho": 0.04418695250872372,
+                    "score_rho": 0.20855909351391966,
+                    "initial_potential_rho": 0.04418695250872372,
+                    "observed_output_rho": 0.16387379191675172,
+                    "mae": 0.10501917527692015
+                  }
+                }
+              },
+              "BCC": {
+                "n": 62,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.709627627165136,
+                    "score_rho": 0.14964992814969716,
+                    "initial_potential_rho": -0.43710789013340107,
+                    "observed_output_rho": -0.14798771083938414,
+                    "mae": 0.03874530949674685
+                  },
+                  "BCC": {
+                    "gain_rho": 0.6187899162644616,
+                    "score_rho": -0.023447338119718622,
+                    "initial_potential_rho": -0.22470463433403245,
+                    "observed_output_rho": -0.14798771083938414,
+                    "mae": 0.028426911757750375
+                  },
+                  "CCR": {
+                    "gain_rho": -0.4799274706867434,
+                    "score_rho": 0.06190500225377914,
+                    "initial_potential_rho": -0.4799274706867434,
+                    "observed_output_rho": -0.14798771083938414,
+                    "mae": 0.09996904746625232
+                  }
+                }
+              },
+              "CCR": {
+                "n": 67,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.32293584165442313,
+                    "score_rho": 0.40869183494293243,
+                    "initial_potential_rho": 0.8390992450948382,
+                    "observed_output_rho": 0.7949557027695747,
+                    "mae": 0.0939621186248323
+                  },
+                  "BCC": {
+                    "gain_rho": -0.3307526060769613,
+                    "score_rho": 0.571953068880198,
+                    "initial_potential_rho": 0.8624532444642071,
+                    "observed_output_rho": 0.7949557027695747,
+                    "mae": 0.08772398601704134
+                  },
+                  "CCR": {
+                    "gain_rho": 0.9476015643706603,
+                    "score_rho": 0.5318860244233379,
+                    "initial_potential_rho": 0.9476015643706603,
+                    "observed_output_rho": 0.7949557027695747,
+                    "mae": 0.01230613526823085
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 61,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.348401657438374,
+                  "BCC": 0.6975424989634538,
+                  "CCR": -0.31262581030201714
+                },
+                "BCC": {
+                  "FDH": 0.24319470215368444,
+                  "BCC": 0.6008407267897814,
+                  "CCR": -0.2972081659953803
+                },
+                "CCR": {
+                  "FDH": 0.04418695250872372,
+                  "BCC": -0.48533651091977303,
+                  "CCR": 0.9481226864093072
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                0,
+                7
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 71,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.3352440466772106,
+                    "score_rho": 0.24305763864510105,
+                    "initial_potential_rho": -0.11072783244809141,
+                    "observed_output_rho": 0.005057805926404169,
+                    "mae": 0.05490488864022918
+                  },
+                  "BCC": {
+                    "gain_rho": 0.25850817883815036,
+                    "score_rho": 0.1996595416402205,
+                    "initial_potential_rho": -0.08477889934591319,
+                    "observed_output_rho": 0.005057805926404169,
+                    "mae": 0.05955622579829108
+                  },
+                  "CCR": {
+                    "gain_rho": -0.14971812927600592,
+                    "score_rho": 0.2391670187017132,
+                    "initial_potential_rho": -0.14971812927600592,
+                    "observed_output_rho": 0.005057805926404169,
+                    "mae": 0.10421932654671634
+                  }
+                }
+              },
+              "BCC": {
+                "n": 72,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.32131351593298324,
+                    "score_rho": 0.20781036994824056,
+                    "initial_potential_rho": -0.2247400619879866,
+                    "observed_output_rho": -0.09056780367622584,
+                    "mae": 0.044088697743930205
+                  },
+                  "BCC": {
+                    "gain_rho": 0.1719266816167805,
+                    "score_rho": 0.16646781395501667,
+                    "initial_potential_rho": -0.20077015273411297,
+                    "observed_output_rho": -0.09056780367622584,
+                    "mae": 0.043588390341893574
+                  },
+                  "CCR": {
+                    "gain_rho": -0.2686102028972457,
+                    "score_rho": 0.19453950925532315,
+                    "initial_potential_rho": -0.2686102028972457,
+                    "observed_output_rho": -0.09056780367622584,
+                    "mae": 0.09724125837385267
+                  }
+                }
+              },
+              "CCR": {
+                "n": 77,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.10180792138879277,
+                    "score_rho": 0.20051001629948997,
+                    "initial_potential_rho": 0.8437905512171258,
+                    "observed_output_rho": 0.6923865608076134,
+                    "mae": 0.09683041037065594
+                  },
+                  "BCC": {
+                    "gain_rho": -0.293262169665377,
+                    "score_rho": 0.30096219569903776,
+                    "initial_potential_rho": 0.8469468680283029,
+                    "observed_output_rho": 0.6923865608076134,
+                    "mae": 0.09421746392036721
+                  },
+                  "CCR": {
+                    "gain_rho": 0.8678163941321836,
+                    "score_rho": 0.2887901572112098,
+                    "initial_potential_rho": 0.8678163941321836,
+                    "observed_output_rho": 0.6923865608076134,
+                    "mae": 0.014141872708297674
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 71,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.3352440466772106,
+                  "BCC": 0.29170467642058384,
+                  "CCR": 0.018468314439558247
+                },
+                "BCC": {
+                  "FDH": 0.25850817883815036,
+                  "BCC": 0.13658255498794053,
+                  "CCR": -0.22514875372328552
+                },
+                "CCR": {
+                  "FDH": -0.14971812927600592,
+                  "BCC": -0.2763042045699813,
+                  "CCR": 0.8722334004024144
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                0,
+                10
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 68,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.394877161001652,
+                    "score_rho": 0.03870492284521481,
+                    "initial_potential_rho": -0.1916713040134095,
+                    "observed_output_rho": -0.003940022086039831,
+                    "mae": 0.059196941889687146
+                  },
+                  "BCC": {
+                    "gain_rho": 0.2657405727273331,
+                    "score_rho": 0.014176353976241353,
+                    "initial_potential_rho": -0.10568606993388642,
+                    "observed_output_rho": -0.003940022086039831,
+                    "mae": 0.06336175311115776
+                  },
+                  "CCR": {
+                    "gain_rho": -0.25073218980867196,
+                    "score_rho": 0.16080697984493939,
+                    "initial_potential_rho": -0.25073218980867196,
+                    "observed_output_rho": -0.003940022086039831,
+                    "mae": 0.07966437714238894
+                  }
+                }
+              },
+              "BCC": {
+                "n": 68,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.5298979957003078,
+                    "score_rho": 0.10737836956879292,
+                    "initial_potential_rho": -0.27627763033390107,
+                    "observed_output_rho": 0.02543070665889363,
+                    "mae": 0.03296697189920597
+                  },
+                  "BCC": {
+                    "gain_rho": 0.40914629696974963,
+                    "score_rho": 0.06059510285591145,
+                    "initial_potential_rho": -0.14089851653314922,
+                    "observed_output_rho": 0.02543070665889363,
+                    "mae": 0.030468426733939798
+                  },
+                  "CCR": {
+                    "gain_rho": -0.2963196712357016,
+                    "score_rho": 0.21479521221876421,
+                    "initial_potential_rho": -0.2963196712357016,
+                    "observed_output_rho": 0.02543070665889363,
+                    "mae": 0.09476812977849677
+                  }
+                }
+              },
+              "CCR": {
+                "n": 69,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.23015337881239528,
+                    "score_rho": 0.34515893313847285,
+                    "initial_potential_rho": 0.7913890171136032,
+                    "observed_output_rho": 0.6723054439166972,
+                    "mae": 0.10138663316258067
+                  },
+                  "BCC": {
+                    "gain_rho": -0.3258888439659732,
+                    "score_rho": 0.4892583120204605,
+                    "initial_potential_rho": 0.7918010320708927,
+                    "observed_output_rho": 0.6723054439166972,
+                    "mae": 0.10215627398186998
+                  },
+                  "CCR": {
+                    "gain_rho": 0.8503836317135551,
+                    "score_rho": 0.43116550968213374,
+                    "initial_potential_rho": 0.8503836317135551,
+                    "observed_output_rho": 0.6723054439166972,
+                    "mae": 0.00963657617553729
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 68,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.394877161001652,
+                  "BCC": 0.5298979957003078,
+                  "CCR": -0.2098108399821131
+                },
+                "BCC": {
+                  "FDH": 0.2657405727273331,
+                  "BCC": 0.40914629696974963,
+                  "CCR": -0.3066558111858469
+                },
+                "CCR": {
+                  "FDH": -0.25073218980867196,
+                  "BCC": -0.2963196712357016,
+                  "CCR": 0.8507462686567164
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                0,
+                11
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 65,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.3046571413596191,
+                    "score_rho": 0.25456260610299725,
+                    "initial_potential_rho": -0.19383535641196914,
+                    "observed_output_rho": 0.09922234354603436,
+                    "mae": 0.07441792155364063
+                  },
+                  "BCC": {
+                    "gain_rho": 0.44944628832329403,
+                    "score_rho": 0.2842315969215966,
+                    "initial_potential_rho": -0.1905807454033441,
+                    "observed_output_rho": 0.09922234354603436,
+                    "mae": 0.05979893688909346
+                  },
+                  "CCR": {
+                    "gain_rho": -0.16495603577885928,
+                    "score_rho": 0.2873850375624956,
+                    "initial_potential_rho": -0.16495603577885928,
+                    "observed_output_rho": 0.09922234354603436,
+                    "mae": 0.11298026918383988
+                  }
+                }
+              },
+              "BCC": {
+                "n": 65,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.3567634433928359,
+                    "score_rho": 0.14237286728824358,
+                    "initial_potential_rho": -0.37855432066397277,
+                    "observed_output_rho": -0.09810144565797703,
+                    "mae": 0.05751809195958795
+                  },
+                  "BCC": {
+                    "gain_rho": 0.5063376038360602,
+                    "score_rho": 0.17579516583125115,
+                    "initial_potential_rho": -0.3933934110652354,
+                    "observed_output_rho": -0.09810144565797703,
+                    "mae": 0.04106421035284062
+                  },
+                  "CCR": {
+                    "gain_rho": -0.38100982874388,
+                    "score_rho": 0.18646930306226403,
+                    "initial_potential_rho": -0.38100982874388,
+                    "observed_output_rho": -0.09810144565797703,
+                    "mae": 0.08948005792932606
+                  }
+                }
+              },
+              "CCR": {
+                "n": 65,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.3768700861103097,
+                    "score_rho": 0.13623251748251747,
+                    "initial_potential_rho": 0.8184679511936716,
+                    "observed_output_rho": 0.5500874125874126,
+                    "mae": 0.09033148782094023
+                  },
+                  "BCC": {
+                    "gain_rho": -0.5192621550973384,
+                    "score_rho": 0.17408216783216782,
+                    "initial_potential_rho": 0.827727998338922,
+                    "observed_output_rho": 0.5500874125874126,
+                    "mae": 0.09372512225483992
+                  },
+                  "CCR": {
+                    "gain_rho": 0.8551136363636365,
+                    "score_rho": 0.161756993006993,
+                    "initial_potential_rho": 0.8551136363636365,
+                    "observed_output_rho": 0.5500874125874126,
+                    "mae": 0.008481014722851211
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 65,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.3046571413596191,
+                  "BCC": 0.3567634433928359,
+                  "CCR": -0.3768700861103097
+                },
+                "BCC": {
+                  "FDH": 0.44944628832329403,
+                  "BCC": 0.5063376038360602,
+                  "CCR": -0.5192621550973384
+                },
+                "CCR": {
+                  "FDH": -0.16495603577885928,
+                  "BCC": -0.38100982874388,
+                  "CCR": 0.8551136363636365
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                1,
+                6
+              ]
+            }
+          },
+          {
+            "targets": {
+              "FDH": {
+                "n": 67,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.5697199355608116,
+                    "score_rho": 0.2867296234042933,
+                    "initial_potential_rho": -0.07526224111352384,
+                    "observed_output_rho": 0.09801751257796572,
+                    "mae": 0.04425696500125943
+                  },
+                  "BCC": {
+                    "gain_rho": 0.5181648015708308,
+                    "score_rho": 0.07051094240914918,
+                    "initial_potential_rho": 0.07491892047745825,
+                    "observed_output_rho": 0.09801751257796572,
+                    "mae": 0.0465589425770332
+                  },
+                  "CCR": {
+                    "gain_rho": 0.009574558347847643,
+                    "score_rho": 0.1874341507078649,
+                    "initial_potential_rho": 0.009574558347847643,
+                    "observed_output_rho": 0.09801751257796572,
+                    "mae": 0.08641928581555727
+                  }
+                }
+              },
+              "BCC": {
+                "n": 67,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": 0.40840153479407865,
+                    "score_rho": 0.22803656702898167,
+                    "initial_potential_rho": -0.15515011036360404,
+                    "observed_output_rho": 0.05516305542342949,
+                    "mae": 0.04871923915920326
+                  },
+                  "BCC": {
+                    "gain_rho": 0.4185904727372391,
+                    "score_rho": 0.05564203998571687,
+                    "initial_potential_rho": -0.04372054690228452,
+                    "observed_output_rho": 0.05516305542342949,
+                    "mae": 0.031046832120188078
+                  },
+                  "CCR": {
+                    "gain_rho": -0.10805093417599393,
+                    "score_rho": 0.14026264598981997,
+                    "initial_potential_rho": -0.10805093417599393,
+                    "observed_output_rho": 0.05516305542342949,
+                    "mae": 0.09492666569237154
+                  }
+                }
+              },
+              "CCR": {
+                "n": 67,
+                "methods": {
+                  "FDH": {
+                    "gain_rho": -0.3697081153452356,
+                    "score_rho": 0.3783621996967037,
+                    "initial_potential_rho": 0.8785061174990345,
+                    "observed_output_rho": 0.7608348631175673,
+                    "mae": 0.09635682496188808
+                  },
+                  "BCC": {
+                    "gain_rho": -0.475052022614969,
+                    "score_rho": 0.5223880597014926,
+                    "initial_potential_rho": 0.8926077892324455,
+                    "observed_output_rho": 0.7608348631175673,
+                    "mae": 0.09768576214502567
+                  },
+                  "CCR": {
+                    "gain_rho": 0.9483997126666135,
+                    "score_rho": 0.48790805331630627,
+                    "initial_potential_rho": 0.9483997126666135,
+                    "observed_output_rho": 0.7608348631175673,
+                    "mae": 0.011506118347830524
+                  }
+                }
+              }
+            },
+            "same_sample_targets": {
+              "n": 67,
+              "matrix": {
+                "FDH": {
+                  "FDH": 0.5697199355608116,
+                  "BCC": 0.40840153479407865,
+                  "CCR": -0.3697081153452356
+                },
+                "BCC": {
+                  "FDH": 0.5181648015708308,
+                  "BCC": 0.4185904727372391,
+                  "CCR": -0.475052022614969
+                },
+                "CCR": {
+                  "FDH": 0.009574558347847643,
+                  "BCC": -0.10805093417599393,
+                  "CCR": 0.9483997126666135
+                }
+              }
+            },
+            "train_values_above_one": {
+              "FDH": [
+                0,
+                0
+              ],
+              "BCC": [
+                0,
+                0
+              ],
+              "CCR": [
+                0,
+                9
+              ]
+            }
+          }
+        ],
+        "CCR_above_1_current": 10,
+        "CCR_above_1_expanded": 91
+      }
+    },
+    "original_partitions_max_abs_difference": 0.023234101526838635,
+    "original_partition_metrics_compared": 90,
+    "healthcare": {
+      "targets": {
+        "FDH": {
+          "n": 13,
+          "methods": {
+            "FDH": {
+              "gain_rho": 0.18648005718994112,
+              "score_rho": 0.3712851255189087,
+              "initial_potential_rho": 0.1659895824575447,
+              "observed_output_rho": 0.23524172074862154,
+              "mae": 0.16815681327938717
+            },
+            "BCC": {
+              "gain_rho": -0.37619206243122316,
+              "score_rho": 0.3344400367269559,
+              "initial_potential_rho": 0.24691807759881024,
+              "observed_output_rho": 0.23524172074862154,
+              "mae": 0.19480072931600506
+            },
+            "CCR": {
+              "gain_rho": 0.24374443354676448,
+              "score_rho": 0.6065268462675303,
+              "initial_potential_rho": 0.24374443354676448,
+              "observed_output_rho": 0.23524172074862154,
+              "mae": 0.21193015898680326
+            }
+          }
+        },
+        "BCC": {
+          "n": 13,
+          "methods": {
+            "FDH": {
+              "gain_rho": 0.11316950361446207,
+              "score_rho": -0.21428571428571427,
+              "initial_potential_rho": 0.09154384297700134,
+              "observed_output_rho": 0.09890109890109891,
+              "mae": 0.16682230734872552
+            },
+            "BCC": {
+              "gain_rho": 0.850841714969138,
+              "score_rho": -0.38461538461538464,
+              "initial_potential_rho": 0.049518616309265656,
+              "observed_output_rho": 0.09890109890109891,
+              "mae": 0.08117923564636527
+            },
+            "CCR": {
+              "gain_rho": 0.03296703296703297,
+              "score_rho": -0.1043956043956044,
+              "initial_potential_rho": 0.03296703296703297,
+              "observed_output_rho": 0.09890109890109891,
+              "mae": 0.21495590990428476
+            }
+          }
+        },
+        "CCR": {
+          "n": 15,
+          "methods": {
+            "FDH": {
+              "gain_rho": -0.378487400685143,
+              "score_rho": -0.23928571428571427,
+              "initial_potential_rho": 0.9937303457175896,
+              "observed_output_rho": 0.9678571428571429,
+              "mae": 0.23193484271388246
+            },
+            "BCC": {
+              "gain_rho": 0.17204411585583695,
+              "score_rho": 0.04285714285714285,
+              "initial_potential_rho": 0.9848082574079745,
+              "observed_output_rho": 0.9678571428571429,
+              "mae": 0.10106336823149104
+            },
+            "CCR": {
+              "gain_rho": 0.982142857142857,
+              "score_rho": -0.007142857142857141,
+              "initial_potential_rho": 0.982142857142857,
+              "observed_output_rho": 0.9678571428571429,
+              "mae": 0.05158353208768326
+            }
+          }
+        }
+      },
+      "same_sample_targets": {
+        "n": 13,
+        "matrix": {
+          "FDH": {
+            "FDH": 0.18648005718994112,
+            "BCC": 0.11316950361446207,
+            "CCR": -0.36151369210175377
+          },
+          "BCC": {
+            "FDH": -0.37619206243122316,
+            "BCC": 0.850841714969138,
+            "CCR": 0.03314967720658979
+          },
+          "CCR": {
+            "FDH": 0.24374443354676448,
+            "BCC": 0.03296703296703297,
+            "CCR": 0.9725274725274725
+          }
+        }
+      },
+      "train_values_above_one": {
+        "FDH": [
+          18,
+          18
+        ],
+        "BCC": [
+          19,
+          22
+        ],
+        "CCR": [
+          19,
+          23
+        ]
+      }
+    },
+    "healthcare_sha256": "c1875816112dc6c97ce3c63380eac2b8bcfca5f02d43a62856b16852e23a5a0f"
+  }
+}

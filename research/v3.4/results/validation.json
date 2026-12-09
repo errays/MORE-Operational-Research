@@ -1,0 +1,114 @@
+{
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "seed": 34001,
+  "instances": 160,
+  "training_scenarios": 24,
+  "test_scenarios": 128,
+  "policies": 6,
+  "portfolio_candidates": 256,
+  "all_feasible": true,
+  "milp_checks": [
+    {
+      "regime": "additive",
+      "instance": 0,
+      "abs_difference": 0.0
+    },
+    {
+      "regime": "additive",
+      "instance": 1,
+      "abs_difference": 1.7763568394002505e-15
+    },
+    {
+      "regime": "additive",
+      "instance": 2,
+      "abs_difference": 0.0
+    },
+    {
+      "regime": "additive",
+      "instance": 3,
+      "abs_difference": 0.0
+    },
+    {
+      "regime": "complements",
+      "instance": 0,
+      "abs_difference": 8.526512829121202e-14
+    },
+    {
+      "regime": "complements",
+      "instance": 1,
+      "abs_difference": 1.0658141036401503e-14
+    },
+    {
+      "regime": "complements",
+      "instance": 2,
+      "abs_difference": 0.0
+    },
+    {
+      "regime": "complements",
+      "instance": 3,
+      "abs_difference": 0.0
+    },
+    {
+      "regime": "substitutes",
+      "instance": 0,
+      "abs_difference": 0.0
+    },
+    {
+      "regime": "substitutes",
+      "instance": 1,
+      "abs_difference": 0.0
+    },
+    {
+      "regime": "substitutes",
+      "instance": 2,
+      "abs_difference": 0.0
+    },
+    {
+      "regime": "substitutes",
+      "instance": 3,
+      "abs_difference": 1.7763568394002505e-15
+    },
+    {
+      "regime": "shift",
+      "instance": 0,
+      "abs_difference": 1.7763568394002505e-15
+    },
+    {
+      "regime": "shift",
+      "instance": 1,
+      "abs_difference": 2.4868995751603507e-14
+    },
+    {
+      "regime": "shift",
+      "instance": 2,
+      "abs_difference": 2.6645352591003757e-15
+    },
+    {
+      "regime": "shift",
+      "instance": 3,
+      "abs_difference": 3.552713678800501e-15
+    }
+  ],
+  "max_milp_difference": 8.526512829121202e-14,
+  "health_input_sha256": "c1875816112dc6c97ce3c63380eac2b8bcfca5f02d43a62856b16852e23a5a0f",
+  "health_rows": 96,
+  "health_target_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "limitations": [
+    "Synthetic gains are simulated, not observed intervention effects",
+    "Retrospective monitoring captures observed declines, not effects of interventions",
+    "No independent human replication",
+    "Exploratory intervals, no multiplicity adjustment",
+    "Health data provenance not independently audited here; repeated regions and years",
+    "MORE maximin equals conventional maximin on same model"
+  ]
+}

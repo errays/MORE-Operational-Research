@@ -38,3 +38,7 @@ Suggested tag `v3.1.0`, subject to the authors' approval. See `PUBLISH_FR.md` fo
 ### Exact versus portable verification
 
 The strict reference run uses the local environment with default thread settings (no explicit OpenBLAS/OMP/MKL overrides). GitHub Actions demands strict byte identity and will report any difference; it has not yet been run on GitHub. A separate single-thread strict run reproduced the 117 table rows and 49 certificates but failed strict byte comparison of two numerical reports because of SLSQP last-digit differences (see `reference/single_thread_strict_report.json`). An optional non-strict mode allows only pre-specified numerical diagnostics within absolute 1e-8 while still demanding exact tables, exact certificate files and other outputs. Its full single-thread re-execution did not finish within the execution limit, so that mode is not claimed validated end-to-end. No guarantee of strict identity across platforms is made.
+
+## Research consolidation: MORE 3.1-3.5
+
+See [CONSOLIDATION.md](CONSOLIDATION.md) for the versioned research archive, verification scope and limitations. Versions 3.2-3.5 are standalone supplements; the native 3.1 workflow is preserved.

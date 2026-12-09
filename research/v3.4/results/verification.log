@@ -1,0 +1,1 @@
+{'verified_decisions': 960, 'independent_feasibility_checks': 960, 'maximum_saved_metric_difference': np.float64(4.994404889657744e-11), 'note': 'CSV rounded to 12 significant digits; independent recomputation, same underlying generated scenarios; not human replication.'}

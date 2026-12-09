@@ -1,0 +1,10 @@
+{
+  "n": 75,
+  "max_potential_difference": 2.0539125955565396e-15,
+  "max_gain_difference": 6.661338147750939e-16,
+  "raw_primal_rho": 0.2793741174520333,
+  "raw_dual_rho": 0.25614001592519464,
+  "round_10_primal_rho": 0.25614001592519464,
+  "round_10_dual_rho": 0.25614001592519464,
+  "rounded_gains_identical": true
+}

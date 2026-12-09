@@ -1,0 +1,204 @@
+experiment,technology,metric,value
+STAR98 median,FDH,train_support,90.5
+STAR98 median,FDH,valid_scores,70.5
+STAR98 median,FDH,own_paired_n,87.5
+STAR98 median,FDH,own_gain_rho,0.443512317433976
+STAR98 median,FDH,common_gain_rho,0.29731792481011765
+STAR98 median,FDH,common_score_rho,0.06355342636442045
+STAR98 median,FDH,common_gain_mae,0.060786203136993934
+STAR98 median,BCC,train_support,92.5
+STAR98 median,BCC,valid_scores,84.0
+STAR98 median,BCC,own_paired_n,90.0
+STAR98 median,BCC,own_gain_rho,0.5041160621601578
+STAR98 median,BCC,common_gain_rho,0.32220971622832173
+STAR98 median,BCC,common_score_rho,-0.03836724057430907
+STAR98 median,BCC,common_gain_mae,0.05029384864224552
+STAR98 median,CCR,train_support,101.0
+STAR98 median,CCR,valid_scores,95.0
+STAR98 median,CCR,own_paired_n,101.0
+STAR98 median,CCR,own_gain_rho,0.916913220733838
+STAR98 median,CCR,common_gain_rho,-0.2263034771114999
+STAR98 median,CCR,common_score_rho,0.0594290958692594
+STAR98 median,CCR,common_gain_mae,0.09505528726458495
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,train_support,28
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,valid_scores,15
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,own_paired_n,25
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,own_gain_rho,0.37326264659481795
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,common_gain_rho,0.18648005718994112
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,common_score_rho,0.3712851255189087
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,common_gain_mae,0.16815681327938717
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,train_support,29
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,valid_scores,27
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,own_paired_n,26
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,own_gain_rho,0.8561656387312732
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,common_gain_rho,-0.37619206243122316
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,common_score_rho,0.3344400367269559
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,common_gain_mae,0.194800729316004
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,train_support,36
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,valid_scores,34
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,own_paired_n,36
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,own_gain_rho,0.9832035543880971
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,common_gain_rho,0.24374443354676448
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,common_score_rho,0.6065268462675303
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,common_gain_mae,0.2119301589868032
+"exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",common,n,13
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",FDH,train_support,28
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",FDH,valid_scores,14
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",FDH,own_paired_n,25
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",FDH,own_gain_rho,0.6429137929076288
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",FDH,common_gain_rho,0.4252292084379536
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",FDH,common_score_rho,0.622187670953651
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",FDH,common_gain_mae,0.10828322339250197
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",BCC,train_support,29
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",BCC,valid_scores,25
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",BCC,own_paired_n,26
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",BCC,own_gain_rho,0.8417820560005879
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",BCC,common_gain_rho,-0.16303957478336145
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",BCC,common_score_rho,0.21514900771294473
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",BCC,common_gain_mae,0.1288970281146521
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",CCR,train_support,36
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",CCR,valid_scores,33
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",CCR,own_paired_n,36
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",CCR,own_gain_rho,0.9924705600061026
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",CCR,common_gain_rho,-0.08140773264814125
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",CCR,common_score_rho,0.3925015681249667
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",CCR,common_gain_mae,0.25875200645987684
+"exclude_R10=False;weights=[0.6, 0.2, 0.2]",common,n,13
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",FDH,train_support,28
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",FDH,valid_scores,17
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",FDH,own_paired_n,25
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",FDH,own_gain_rho,0.29394561497925065
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",FDH,common_gain_rho,-0.07798247183404244
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",FDH,common_score_rho,-0.06312542858741912
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",FDH,common_gain_mae,0.2515508985903342
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",BCC,train_support,29
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",BCC,valid_scores,27
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",BCC,own_paired_n,26
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",BCC,own_gain_rho,0.8623696484389484
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",BCC,common_gain_rho,-0.43167461993607126
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",BCC,common_score_rho,0.19238225855213448
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",BCC,common_gain_mae,0.268511096614768
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",CCR,train_support,36
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",CCR,valid_scores,35
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",CCR,own_paired_n,36
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",CCR,own_gain_rho,0.9852628889698761
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",CCR,common_gain_rho,0.44638695929674954
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",CCR,common_score_rho,0.1983942041318887
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",CCR,common_gain_mae,0.22910135836139436
+"exclude_R10=False;weights=[0.2, 0.6, 0.2]",common,n,16
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",FDH,train_support,28
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",FDH,valid_scores,18
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",FDH,own_paired_n,25
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",FDH,own_gain_rho,0.3210928257729132
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",FDH,common_gain_rho,-0.08362217913361708
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",FDH,common_score_rho,0.4773271528352183
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",FDH,common_gain_mae,0.1865003635261516
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",BCC,train_support,29
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",BCC,valid_scores,28
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",BCC,own_paired_n,26
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",BCC,own_gain_rho,0.8986314544123444
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",BCC,common_gain_rho,-0.2941355380917153
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",BCC,common_score_rho,0.5356266524181459
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",BCC,common_gain_mae,0.16975861450957758
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",CCR,train_support,36
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",CCR,valid_scores,34
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",CCR,own_paired_n,36
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",CCR,own_gain_rho,0.984490638501709
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",CCR,common_gain_rho,0.3698374504791959
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",CCR,common_score_rho,0.6431163547741682
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",CCR,common_gain_mae,0.2266551622631826
+"exclude_R10=False;weights=[0.2, 0.2, 0.6]",common,n,15
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,train_support,27
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,valid_scores,14
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,own_paired_n,25
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,own_gain_rho,0.37326264659481795
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,common_gain_rho,0.18648005718994112
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,common_score_rho,0.3712851255189087
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",FDH,common_gain_mae,0.15749940853301475
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,train_support,27
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,valid_scores,25
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,own_paired_n,25
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,own_gain_rho,0.8497125599350844
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,common_gain_rho,-0.37619206243122316
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,common_score_rho,0.3344400367269559
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",BCC,common_gain_mae,0.18013009830201165
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,train_support,33
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,valid_scores,32
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,own_paired_n,33
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,own_gain_rho,0.9801955411510074
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,common_gain_rho,0.24374443354676448
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,common_score_rho,0.5555105694786725
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",CCR,common_gain_mae,0.1974096626728266
+"exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]",common,n,13
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",FDH,train_support,27
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",FDH,valid_scores,13
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",FDH,own_paired_n,25
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",FDH,own_gain_rho,0.6429137929076288
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",FDH,common_gain_rho,0.4252292084379536
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",FDH,common_score_rho,0.6047431568147635
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",FDH,common_gain_mae,0.10016110800608688
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",BCC,train_support,27
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",BCC,valid_scores,23
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",BCC,own_paired_n,25
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",BCC,own_gain_rho,0.8373811304938495
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",BCC,common_gain_rho,-0.16303957478336145
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",BCC,common_score_rho,0.21514900771294473
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",BCC,common_gain_mae,0.11902910835848476
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",CCR,train_support,33
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",CCR,valid_scores,32
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",CCR,own_paired_n,33
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",CCR,own_gain_rho,0.9915601271353669
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",CCR,common_gain_rho,-0.08140773264814125
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",CCR,common_score_rho,0.37505705398607936
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",CCR,common_gain_mae,0.2391151675737211
+"exclude_R10=True;weights=[0.6, 0.2, 0.2]",common,n,13
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",FDH,train_support,27
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",FDH,valid_scores,16
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",FDH,own_paired_n,25
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",FDH,own_gain_rho,0.3532205122331938
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",FDH,common_gain_rho,0.07115408256083484
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",FDH,common_score_rho,0.02404778231901681
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",FDH,common_gain_mae,0.2306561389920551
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",BCC,train_support,27
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",BCC,valid_scores,25
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",BCC,own_paired_n,25
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",BCC,own_gain_rho,0.8521942478979135
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",BCC,common_gain_rho,-0.29545560216778005
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",BCC,common_score_rho,0.1007000884608829
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",BCC,common_gain_mae,0.24567823094097327
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",CCR,train_support,33
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",CCR,valid_scores,32
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",CCR,own_paired_n,33
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",CCR,own_gain_rho,0.9832038139115732
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",CCR,common_gain_rho,0.5425780885728168
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",CCR,common_score_rho,0.1247478707798997
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",CCR,common_gain_mae,0.20931115488372287
+"exclude_R10=True;weights=[0.2, 0.6, 0.2]",common,n,16
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",FDH,train_support,27
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",FDH,valid_scores,17
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",FDH,own_paired_n,25
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",FDH,own_gain_rho,0.3210928257729132
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",FDH,common_gain_rho,-0.08362217913361708
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",FDH,common_score_rho,0.38987790346082724
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",FDH,common_gain_mae,0.1786002531891656
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",BCC,train_support,27
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",BCC,valid_scores,26
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",BCC,own_paired_n,25
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",BCC,own_gain_rho,0.9025064922303708
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",BCC,common_gain_rho,-0.2941355380917153
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",BCC,common_score_rho,0.5410922305040452
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",BCC,common_gain_mae,0.1604362281913487
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",CCR,train_support,33
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",CCR,valid_scores,32
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",CCR,own_paired_n,33
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",CCR,own_gain_rho,0.9811982987378627
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",CCR,common_gain_rho,0.3698374504791959
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",CCR,common_score_rho,0.6103228862587715
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",CCR,common_gain_mae,0.21691911984851744
+"exclude_R10=True;weights=[0.2, 0.2, 0.6]",common,n,15
+synthetic portfolios,enumeration/MILP/greedy,n,120
+synthetic portfolios,enumeration/MILP/greedy,max_milp_difference,1.2789769243681803e-13
+synthetic portfolios,enumeration/MILP/greedy,greedy_suboptimal,48
+synthetic portfolios,enumeration/MILP/greedy,greedy_mean_relative_gap,0.08221983389941287
+synthetic portfolios,enumeration/MILP/greedy,greedy_max_relative_gap,0.7241379310344828
+theory,rational checks,cases,1000

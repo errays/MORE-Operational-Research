@@ -1,0 +1,87 @@
+STAR98 1
+STAR98 2
+STAR98 3
+STAR98 4
+STAR98 5
+STAR98 6
+STAR98 7
+STAR98 8
+STAR98 9
+STAR98 10
+health exclude_R10=False;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]
+health exclude_R10=False;weights=[0.6, 0.2, 0.2]
+health exclude_R10=False;weights=[0.2, 0.6, 0.2]
+health exclude_R10=False;weights=[0.2, 0.2, 0.6]
+health exclude_R10=True;weights=[0.3333333333333333, 0.3333333333333333, 0.3333333333333333]
+health exclude_R10=True;weights=[0.6, 0.2, 0.2]
+health exclude_R10=True;weights=[0.2, 0.6, 0.2]
+health exclude_R10=True;weights=[0.2, 0.2, 0.6]
+{
+  "star": {
+    "FDH": {
+      "train_support": 90.5,
+      "valid_scores": 70.5,
+      "own_paired_n": 87.5,
+      "own_gain_rho": 0.443512317433976,
+      "common_gain_rho": 0.29731792481011765,
+      "common_score_rho": 0.06355342636442045,
+      "common_gain_mae": 0.060786203136993934
+    },
+    "BCC": {
+      "train_support": 92.5,
+      "valid_scores": 84.0,
+      "own_paired_n": 90.0,
+      "own_gain_rho": 0.5041160621601578,
+      "common_gain_rho": 0.32220971622832173,
+      "common_score_rho": -0.03836724057430907,
+      "common_gain_mae": 0.05029384864224552
+    },
+    "CCR": {
+      "train_support": 101.0,
+      "valid_scores": 95.0,
+      "own_paired_n": 101.0,
+      "own_gain_rho": 0.916913220733838,
+      "common_gain_rho": -0.2263034771114999,
+      "common_score_rho": 0.0594290958692594,
+      "common_gain_mae": 0.09505528726458495
+    }
+  },
+  "health": {
+    "n": 36,
+    "common_n": 13,
+    "FDH": {
+      "train_support": 28,
+      "valid_scores": 15,
+      "own_paired_n": 25,
+      "own_gain_rho": 0.37326264659481795,
+      "common_gain_rho": 0.18648005718994112,
+      "common_score_rho": 0.3712851255189087,
+      "common_gain_mae": 0.16815681327938717
+    },
+    "BCC": {
+      "train_support": 29,
+      "valid_scores": 27,
+      "own_paired_n": 26,
+      "own_gain_rho": 0.8561656387312732,
+      "common_gain_rho": -0.37619206243122316,
+      "common_score_rho": 0.3344400367269559,
+      "common_gain_mae": 0.194800729316004
+    },
+    "CCR": {
+      "train_support": 36,
+      "valid_scores": 34,
+      "own_paired_n": 36,
+      "own_gain_rho": 0.9832035543880971,
+      "common_gain_rho": 0.24374443354676448,
+      "common_score_rho": 0.6065268462675303,
+      "common_gain_mae": 0.2119301589868032
+    }
+  },
+  "synthetic": {
+    "n": 120,
+    "max_milp_difference": 1.2789769243681803e-13,
+    "greedy_suboptimal": 48,
+    "greedy_mean_relative_gap": 0.08221983389941287,
+    "greedy_max_relative_gap": 0.7241379310344828
+  }
+}

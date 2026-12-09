@@ -1,0 +1,11 @@
+PROTOCOL.md: OK
+README.md: OK
+REFERENCES.md: OK
+Theory_3.2.tex: OK
+requirements.txt: OK
+results/article_tables.csv: OK
+results/run.log: OK
+results/synthetic_portfolios.csv: OK
+results/validation.json: OK
+source/tables.py: OK
+source/validate.py: OK
