@@ -1,0 +1,4 @@
+package main
+import("testing";"os";"strings";"path/filepath")
+func TestAsset(t *testing.T){d:=t.TempDir();a,e:=ensureAsset(d,[]byte("abc"));if e!=nil{t.Fatal(e)};b,e:=os.ReadFile(a);if e!=nil||string(b)!="abc"{t.Fatal("content mismatch")};p,e:=ensureAsset(d,[]byte("abc"));if e!=nil||a!=p{t.Fatal("not idempotent")};q,e:=ensureAsset(d,[]byte("xyz"));if e!=nil||q==a{t.Fatal("versions collide")};if filepath.Base(q)!="MORE-Studio.html"{t.Fatal(q)}}
+func TestURL(t *testing.T){u,e:=fileURL(`C:\Users\Éric\MORE Studio\a #.html`);if e!=nil||u!="file:///C:/Users/%C3%89ric/MORE%20Studio/a%20%23.html"{t.Fatal(u,e)};if _,e=fileURL(`relative.html`);e==nil{t.Fatal("relative path accepted")};a,e:=appArgs(`C:\MORE\a.html`,`C:\MORE Profile`);if e!=nil||!strings.HasPrefix(a[0],"--app=file:///")||a[1]!=`--user-data-dir=C:\MORE Profile`{t.Fatal(a,e)}}

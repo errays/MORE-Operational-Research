@@ -1,0 +1,169 @@
+{
+  "mode": "dynamic",
+  "name": "Maintenance \u2014 remplacement sur 3 p\u00e9riodes",
+  "initial": "old",
+  "risk": "expected",
+  "discount": 1,
+  "terminal": {
+    "old": 0,
+    "new": 1
+  },
+  "stages": [
+    {
+      "old": {
+        "baseline": "keep",
+        "actions": [
+          {
+            "id": "keep",
+            "reward": 1,
+            "next": [
+              {
+                "state": "old",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "replace",
+            "reward": 0,
+            "next": [
+              {
+                "state": "new",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      },
+      "new": {
+        "baseline": "keep",
+        "actions": [
+          {
+            "id": "keep",
+            "reward": 3,
+            "next": [
+              {
+                "state": "new",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "replace",
+            "reward": 0,
+            "next": [
+              {
+                "state": "new",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "old": {
+        "baseline": "keep",
+        "actions": [
+          {
+            "id": "keep",
+            "reward": 1,
+            "next": [
+              {
+                "state": "old",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "replace",
+            "reward": 0,
+            "next": [
+              {
+                "state": "new",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      },
+      "new": {
+        "baseline": "keep",
+        "actions": [
+          {
+            "id": "keep",
+            "reward": 3,
+            "next": [
+              {
+                "state": "new",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "replace",
+            "reward": 0,
+            "next": [
+              {
+                "state": "new",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "old": {
+        "baseline": "keep",
+        "actions": [
+          {
+            "id": "keep",
+            "reward": 1,
+            "next": [
+              {
+                "state": "old",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "replace",
+            "reward": 0,
+            "next": [
+              {
+                "state": "new",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      },
+      "new": {
+        "baseline": "keep",
+        "actions": [
+          {
+            "id": "keep",
+            "reward": 3,
+            "next": [
+              {
+                "state": "new",
+                "p": 1
+              }
+            ]
+          },
+          {
+            "id": "replace",
+            "reward": 0,
+            "next": [
+              {
+                "state": "new",
+                "p": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

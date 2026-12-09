@@ -1,0 +1,7 @@
+# Licensing scope — MORE 3.5.0
+
+The original MORE software code owned jointly by Youssef Er-Rays and Meriem M’dioud is licensed under the MIT License in [LICENSE-MIT.txt](LICENSE-MIT.txt), following their joint approval as reported by the requesting user on 9 December 2026. This applies to their original software contributions only, including original implementation, test and reproduction scripts in the source directories and tools of the consolidated archive. The copyright year 2026 is used as the proposed year of this version's notice. Any third-party portions retain their own applicable terms and notices; no third-party rights are granted here.
+
+Research manuscripts, mathematical exposition, raw or derived datasets, empirical outputs, archived certificates and results, figures, third-party materials and institutional marks are outside this software license grant unless separately and expressly licensed. This does not assert exclusive rights over public-domain materials. Dependencies are not relicensed. See [DATA_AND_RIGHTS.md](DATA_AND_RIGHTS.md) and [CONSOLIDATION.md](CONSOLIDATION.md).
+
+The GitHub repository is a mixed-content research archive. Do not describe all its contents as MIT-licensed. Before depositing the full archive, verify redistribution permissions and applicable notices for all included materials, and select appropriate Zenodo rights metadata. Alternatively, deposit a separately reviewed code-only package under MIT. No institutional endorsement is implied.

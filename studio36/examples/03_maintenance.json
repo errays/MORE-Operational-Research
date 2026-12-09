@@ -1,0 +1,60 @@
+{
+  "name": "Maintenance",
+  "variables": [
+    "préventif",
+    "correctif"
+  ],
+  "baseline": [
+    2,
+    8
+  ],
+  "objectives": [
+    {
+      "name": "Temps arrêt",
+      "coeff": [
+        1,
+        4
+      ],
+      "lower": 0,
+      "upper": 50,
+      "sense": "min",
+      "weight": 1
+    }
+  ],
+  "resources": [
+    {
+      "name": "heures techniciens",
+      "coeff": [
+        2,
+        1
+      ],
+      "limit": 16,
+      "reference_limit": 22
+    },
+    {
+      "name": "kits préventifs",
+      "coeff": [
+        1,
+        0
+      ],
+      "limit": 4,
+      "reference_limit": 7
+    }
+  ],
+  "A": [
+    [
+      1,
+      1
+    ],
+    [
+      -1,
+      -1
+    ]
+  ],
+  "rhs": [
+    10,
+    -10
+  ],
+  "actions": [],
+  "resource_grid": true
+}

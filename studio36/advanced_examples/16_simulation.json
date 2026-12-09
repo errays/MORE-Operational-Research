@@ -1,0 +1,32 @@
+{
+  "mode": "simulation",
+  "name": "File hospitalière M/M/c — simulation interne",
+  "arrival_rate": 8,
+  "service_rate": 5,
+  "servers": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "baseline": "2",
+  "jobs": 2500,
+  "warmup": 500,
+  "replications": 30,
+  "objectives": [
+    {
+      "name": "Temps attente (h)",
+      "sense": "min",
+      "lower": 0,
+      "upper": 2,
+      "weight": 0.8
+    },
+    {
+      "name": "Serveurs",
+      "sense": "min",
+      "lower": 1,
+      "upper": 6,
+      "weight": 0.2
+    }
+  ]
+}

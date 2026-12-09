@@ -1,0 +1,17 @@
+mask,scenario,potential
+000,normal,100
+001,normal,109
+010,normal,106
+011,normal,115
+100,normal,103
+101,normal,112
+110,normal,109
+111,normal,118
+000,stress,90
+001,stress,99
+010,stress,96
+011,stress,105
+100,stress,93
+101,stress,102
+110,stress,99
+111,stress,108

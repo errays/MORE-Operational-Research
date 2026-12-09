@@ -1,0 +1,42 @@
+{
+  "mode": "pareto_lp",
+  "name": "Front continu biobjectif",
+  "A": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "b": [
+    5,
+    5,
+    7,
+    10
+  ],
+  "objectives": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "senses": [
+    "max",
+    "max"
+  ]
+}
