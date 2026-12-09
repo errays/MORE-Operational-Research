@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: Please cite this research software and the version-specific archived release
+  when available.
+title: 'MORE: Multi-Objective Operational and Robust Efficiency'
+type: software
+version: 3.5.0
+authors:
+- family-names: Er-Rays
+  given-names: Youssef
+  affiliation: Polydisciplinary Faculty of Larache, Abdelmalek Essaâdi University,
+    Larache, Morocco
+- family-names: M’dioud
+  given-names: Meriem
+  affiliation: National School of Applied Sciences (ENSA), Ibn Tofail University,
+    Kenitra, Morocco
+abstract: MORE is a decision-oriented research framework linking operational efficiency,
+  recoverability, resource-constrained interventions, mathematical certification and
+  robust decision-making. Version 3.5.0 is a consolidated research archive of versions
+  3.1–3.5, including a formal core, exact certificates for selected optimization problems,
+  standalone empirical and synthetic research supplements, and automated verification
+  workflows. The checks reproduce the v3.1 reference results and verify selected archived
+  results of the extensions. Comparative and retrospective empirical findings are
+  mixed; universal superiority, prospective effectiveness and independent human replication
+  have not been established. The research supplements are not integrated into the
+  native Go and JavaScript engines. Some original datasets are excluded pending redistribution
+  clearance. The original software code is approved for MIT licensing; see LICENSE_SCOPE.md
+  for exclusions. The full archive is not uniformly licensed.
+repository-code: https://github.com/errays/MORE-Operational-Research
+keywords:
+- operations research
+- operational efficiency
+- operational recoverability
+- decision-making
+- robust optimization
+- decision regret
+- mathematical certification
+- reproducibility
