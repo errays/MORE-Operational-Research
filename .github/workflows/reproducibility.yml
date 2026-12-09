@@ -31,4 +31,7 @@ jobs:
             reproduction/article_tables.csv
             reproduction/article_tables.tex
             reproduction/certificate_verification.json
+            reproduction/native_results/integration_validation.json
+            reproduction/native_results/advanced/validation.json
+            reproduction/results/certification.json
           if-no-files-found: warn
