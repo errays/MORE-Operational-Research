@@ -1,0 +1,9 @@
+Go 1.23+, Python 3 pour le builder, aucune dépendance Go externe.
+Depuis Sources : python source/build.py ; copier web/MORE_Studio_3.0.html vers launcher/studio.html.
+Depuis Sources/launcher :
+  go test ./...
+  GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags '-s -w -H=windowsgui' -o ../setup/launcher.exe .
+Depuis Sources/setup :
+  GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags '-s -w -H=windowsgui' -o MORE-Studio-Setup.exe .
+Test HTML : python test_smoke.py [chemin vers ZIP Desktop 3.0 original pour le test de régression facultatif]. Nécessite Playwright et Chromium /usr/bin/chromium sous Linux.
+Moteur 3.0.1 + modules appliqués 3.1–3.5; voir INTEGRATION_SCOPE.md.

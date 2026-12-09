@@ -1,0 +1,84 @@
+{
+  "name": "Activités hospitalières entières",
+  "variables": [
+    "consultations",
+    "interventions"
+  ],
+  "baseline": [
+    20,
+    5
+  ],
+  "objectives": [
+    {
+      "name": "Consultations",
+      "coeff": [
+        1,
+        0
+      ],
+      "lower": 0,
+      "upper": 80,
+      "sense": "max",
+      "weight": 1
+    },
+    {
+      "name": "Interventions",
+      "coeff": [
+        0,
+        1
+      ],
+      "lower": 0,
+      "upper": 20,
+      "sense": "max",
+      "weight": 1
+    }
+  ],
+  "resources": [
+    {
+      "name": "heures médecins",
+      "coeff": [
+        0.5,
+        2
+      ],
+      "limit": 40,
+      "reference_limit": 50
+    },
+    {
+      "name": "heures infirmiers",
+      "coeff": [
+        0.25,
+        3
+      ],
+      "limit": 40,
+      "reference_limit": 60
+    },
+    {
+      "name": "heures bloc",
+      "coeff": [
+        0,
+        1
+      ],
+      "limit": 10,
+      "reference_limit": 15
+    }
+  ],
+  "A": [
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "rhs": [
+    -20,
+    -5
+  ],
+  "actions": [],
+  "types": [
+    "integer",
+    "integer"
+  ],
+  "resource_grid": true
+}

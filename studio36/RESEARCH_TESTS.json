@@ -1,0 +1,12 @@
+{
+  "certificates": 49,
+  "tamper_rejections": 49,
+  "bounds": 1000,
+  "bounds_tighter": 620,
+  "decision_instances": 160,
+  "decision_rows": 960,
+  "adaptive_instances": 320,
+  "adaptive_rows": 2240,
+  "max_metric_abs_difference": 4.999378688808065e-11,
+  "recovery_and_negative_checks": "passed"
+}

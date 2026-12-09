@@ -1,0 +1,45 @@
+{
+  "mode": "pareto",
+  "name": "Compromis non convexe (candidats)",
+  "senses": [
+    "min",
+    "max"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "values": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "B",
+      "values": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "C",
+      "values": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "D",
+      "values": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "E",
+      "values": [
+        4,
+        4
+      ]
+    }
+  ]
+}

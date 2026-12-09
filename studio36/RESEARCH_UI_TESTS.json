@@ -1,0 +1,35 @@
+{
+  "tests": [
+    {
+      "module": "recovery",
+      "run_and_json_export": "passed"
+    },
+    {
+      "module": "finite_profile",
+      "run_and_json_export": "passed"
+    },
+    {
+      "module": "bounds",
+      "run_and_json_export": "passed"
+    },
+    {
+      "module": "certificate",
+      "run_and_json_export": "passed"
+    },
+    {
+      "module": "decision",
+      "run_and_json_export": "passed"
+    },
+    {
+      "module": "adaptive",
+      "run_and_json_export": "passed"
+    },
+    {
+      "invalid_input": "rejected"
+    },
+    {
+      "navigation_language": "passed"
+    }
+  ],
+  "page_errors": []
+}

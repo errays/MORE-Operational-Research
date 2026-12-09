@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\title{MORE 3.2: Scope, identification and limits of operational recoverability}
+\author{Research working draft --- authorship to be confirmed}
+\begin{document}\maketitle
+\section{Scope and equivalences}
+This supplement is intended to accompany the MORE 3.1 methodology, not replace its certificates. Let $V(r)=\sup_{\pi\in\Pi(r)}U(\pi)$ under fixed utility, information structure and a nested family of nonempty feasible policy sets, with finite values. The choice of reference technology is modular; its estimated values are not invariant to this choice.
+\begin{proposition}[Reduction to single-output DEA or FDH]
+Let the baseline output be $q>0$, fixed inputs $x$, and zero lower anchor. For the convex free-disposal VRS technology, $V(x)=\max\{Y\lambda:X\lambda\le x,\mathbf 1^\top\lambda=1,\lambda\ge0\}$. If the baseline belongs to this technology, $q/V(x)$ is the reciprocal of the output expansion factor of BCC. Removing the convexity equality gives the corresponding CCR score. Restricting $\lambda$ to one selected observation gives FDH.
+\end{proposition}
+\begin{proof} With a single output, the radial expansion program maximizes $\phi$ subject to $Y\lambda\ge\phi q$. For any feasible $\lambda$, the best $\phi$ equals $Y\lambda/q$. Thus $\phi^*=V(x)/q$. The other cases follow by changing the admissible reference set.\end{proof}
+Consequently, MORE is not a novel estimator merely because it expresses the same score as a normalized value ratio. For multiple outputs a weighted utility generally differs from radial expansion; comparisons require explicit preferences.
+\begin{proposition}[Uniform CRS expansion]
+For the above CRS program, if $V(x)$ is finite and $s>0$, $V(sx)=sV(x)$. Therefore $V(1.2x)-V(x)=0.2V(x)$.
+\end{proposition}
+\begin{proof} Multiplication by $s$ maps feasible reference intensities bijectively between the two programs. Their objective values scale by $s$.\end{proof}
+This explains why strong own-technology recovery rank correlations for CCR cannot be interpreted as evidence of a new independent recovery signal.
+\section{Recoverability and lack of identification}
+\begin{proposition}[General finite-catalogue representation]
+For any finite ground set $N$ and any finite nonnegative monotone set function $g:2^N\to\mathbb R_+$, with $g(\varnothing)=0$, there exists a nested finite decision model whose recovery function is exactly $g$.
+\end{proposition}
+\begin{proof} For each subset $T\subseteq N$, introduce one decision $d_T$ with utility $v_0+g(T)$, for some finite $v_0$. With intervention set $A$, admit precisely $d_T$ for $T\subseteq A$. Monotonicity gives $\max_{T\subseteq A}g(T)=g(A)$. Thus $V(A)-V(\varnothing)=g(A)$.\end{proof}
+This abstract representability result does not establish that every set function is physically realizable in every application. It shows that nesting alone cannot imply submodularity, concavity, greedy optimality or any particular pattern of resource interactions. With two actions, $g(\{1\})=g(\{2\})=0$ and $g(N)=1$ violates submodularity; the alternative $g(\{1\})=g(\{2\})=g(N)=1$ violates supermodularity. Both are admissible finite models.
+\begin{proposition}[Existence of minimal resource vectors]
+If the target upper-level set $S_\eta=\{r\in[r_0,r^*]:V(r)-V(r_0)\ge\eta[V(r^*)-V(r_0)]\}$ is nonempty and compact, each $r\in S_\eta$ dominates at least one Pareto-minimal point in $S_\eta$.
+\end{proposition}
+\begin{proof} Minimize the sum of coordinates over the nonempty compact set $S_\eta\cap\{z:z\le r\}$. A strict componentwise improvement would reduce this sum, contradicting optimality.\end{proof}
+Compactness is not automatic: for $r\in[0,1]$, let $V(0)=0$ and $V(r)=1$ for $r>0$. Every positive resource attains any positive fraction up to one, yet no minimal positive resource exists. A grid only establishes minimality on that grid.
+\section{Preference and uncertainty limitations}
+For a cost minimization model with observed cost 80 and optimal cost 72, a utility upper cost anchor of 100 yields $(100-80)/(100-72)=5/7$; an anchor of 200 yields $120/128=15/16$. Conventional cost efficiency is $72/80=0.9$. Affine invariance of the utility and lower reference jointly does not establish invariance under an arbitrary re-anchoring or reweighting of objectives. In robust optimization, improving a non-worst scenario need not improve the worst-case objective; scenario-wise strict Pareto efficiency cannot be inferred solely from a max--min optimum.
+\section{Validation design and falsification}
+The empirical script compares FDH, BCC and CCR reference profiles using disjoint catalogues, with common-case comparisons to held-out FDH recovery. The target is an observational reference gain, not an observed treatment effect. Uniform 20 percent expansion, socioeconomic bands, resource definitions and weighted activity aggregates are experimental choices. Report unsupported observations without clipping. Repeated random partitions are dependent. Temporal splits of the same Moroccan regions do not constitute independent organizational replication. The synthetic portfolio experiment compares exact enumeration with MILP and a specified greedy heuristic for the same two- or three-resource problem. It establishes a limited algorithmic benchmark, not superiority of MORE over mathematical programming. All results, including unfavorable comparisons, must be retained. Independent prospective tests and peer review remain necessary.
+\end{document}

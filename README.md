@@ -42,3 +42,8 @@ The strict reference run uses the local environment with default thread settings
 ## Research consolidation: MORE 3.1-3.5
 
 See [CONSOLIDATION.md](CONSOLIDATION.md) for the versioned research archive, verification scope and limitations. Versions 3.2-3.5 are standalone supplements; the native 3.1 workflow is preserved.
+
+
+## MORE Studio Desktop 3.6.0-rc1
+
+Applied research modules and build instructions: [studio36/INTEGRATION_SCOPE.md](studio36/INTEGRATION_SCOPE.md). Research 3.1–3.5 historical archives unchanged; see test reports and limitations. No new DOI assigned yet. Release candidate; native Windows testing pending.
