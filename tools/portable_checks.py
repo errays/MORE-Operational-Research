@@ -46,3 +46,44 @@ def certification_fields(p):
 
 def advanced_fields(p):
     return len(p)==2 and p[0]=='nlp_scipy' and isinstance(p[1],int)
+
+
+# Native integration: only the six observed floating-point detail fields.
+# All counters, identifiers, analytical targets and other fields stay exact.
+def integration_fields(p):
+    return (len(p)==3 and p[0]=='details' and isinstance(p[1],int)
+            and p[2] in ('go_error','js_error','Q','V0','V_current','V_reference'))
+
+
+def compare_integration(old,new):
+    errors,deltas=compare(old,new,integration_fields)
+    for key,d in deltas.items():
+        if d>1e-12: errors.append(key+': outside integration absolute tolerance 1e-12')
+    return errors,deltas
+
+
+def portable_table_rows(old,new):
+    """Check every row exactly except the rounded QP error diagnostic.
+    Return errors and a comparison-only copy; never alter raw outputs.
+    """
+    if len(old)!=117 or len(new)!=117:
+        return ['table row count mismatch'],None
+    normalized=[list(r) for r in new]
+    errors=[]; matches=0
+    for i,(a,b) in enumerate(zip(old,new)):
+        if len(a)!=4 or len(b)!=4:
+            errors.append('row shape '+str(i)); continue
+        if (a[0],a[1],a[3])==('certification','qp_max_abs_difference','certification.json'):
+            matches+=1
+            if (a[0],a[1],a[3])!=(b[0],b[1],b[3]):
+                errors.append('diagnostic row identity mismatch'); continue
+            try:
+                x,y=float(a[2]),float(b[2])
+                if not (math.isfinite(x) and math.isfinite(y) and 0<=x<=ATOL and 0<=y<=ATOL and abs(x-y)<=ATOL):
+                    raise ValueError('diagnostic outside tolerance')
+            except (ValueError,TypeError):
+                errors.append('invalid QP diagnostic row'); continue
+            normalized[i][2]=a[2]
+        elif a!=b: errors.append('exact table row mismatch '+str(i))
+    if matches!=1: errors.append('expected exactly one QP diagnostic row')
+    return errors,normalized
