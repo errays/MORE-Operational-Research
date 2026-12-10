@@ -1,0 +1,62 @@
+name: MORE 3.1 phase 2 validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONHASHSEED: '0'
+jobs:
+  phase2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: validation31
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python -m pip install -r requirements.txt osqp==1.0.4
+      - run: python -m pip freeze > evidence/environment.txt
+      - run: python tools/replay.py --workers 1 --output evidence/serial
+      - run: python tools/replay.py --workers 2 --output evidence/parallel
+      - run: python tools/test_validation.py
+      - run: python tools/compare_qp.py --certificates evidence/serial --output evidence/qp_comparison.json --require-osqp
+      - name: Check numerical comparison thresholds
+        run: |
+          python - <<'PY2'
+          import json, math
+          from pathlib import Path
+          r = json.loads(Path('evidence/qp_comparison.json').read_text())
+          assert len(r['rows']) == 24
+          for row in r['rows']:
+              for solver in ('slsqp', 'osqp'):
+                  v = row[solver]
+                  assert math.isfinite(v['error']) and v['error'] <= 1e-6, (row['file'], solver, v)
+                  assert math.isfinite(v['violation']) and v['violation'] <= 1e-7, (row['file'], solver, v)
+          PY2
+      - run: python tools/synthetic_bench.py --output evidence/synthetic
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: more31-phase2-validation
+          path: |
+            validation31/evidence/environment.txt
+            validation31/evidence/serial/report.json
+            validation31/evidence/parallel/report.json
+            validation31/evidence/qp_comparison.json
+            validation31/evidence/synthetic/summary.json
+          if-no-files-found: warn
+  docker-phase2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t more31-validation ./validation31
+      - run: docker run --rm more31-validation
