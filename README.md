@@ -37,7 +37,7 @@ Suggested tag `v3.1.0`, subject to the authors' approval. See `PUBLISH_FR.md` fo
 
 ### Exact versus portable verification
 
-The strict reference run uses the local environment with default thread settings (no explicit OpenBLAS/OMP/MKL overrides). Historical CI used strict byte identity; the review candidate uses portable verification and has not yet been validated end-to-end. A separate single-thread strict run reproduced the 117 table rows and 49 certificates but failed strict byte comparison of two numerical reports because of SLSQP last-digit differences (see `reference/single_thread_strict_report.json`). An optional non-strict mode allows only pre-specified numerical diagnostics within absolute 1e-8 while still demanding exact tables, exact certificate files and other outputs. Its full single-thread re-execution did not finish within the execution limit, so that mode is not claimed validated end-to-end. No guarantee of strict identity across platforms is made.
+The archival mode requires byte identity in the reference environment. Portable mode preserves exact rational certificates and all 116 non-diagnostic article table rows; only the rounded QP numerical error row may differ within absolute 1e-8. The raw CSV and LaTeX outputs are retained unchanged. Six named native integration detail fields may vary by at most 1e-12; counters and all other fields remain exact. This policy revision follows observed runner differences on commit 77d7417 and requires a new full CI validation. See docs/MORE31_CERTIFICATION.md. No universal bitwise portability is claimed.
 
 ## Research consolidation: MORE 3.1-3.5
 

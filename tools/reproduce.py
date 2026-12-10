@@ -2,7 +2,7 @@
 """Reproduce in an isolated directory. Never overwrite archived output tables."""
 from pathlib import Path
 import argparse, csv, hashlib, json, math, os, shutil, subprocess, sys, tempfile, copy
-from portable_checks import compare, certification_fields, advanced_fields, THREAD_KEYS
+from portable_checks import compare, certification_fields, advanced_fields, THREAD_KEYS, compare_integration, portable_table_rows
 P=Path(__file__).resolve().parents[1]
 
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -43,7 +43,7 @@ def write_latex(p,rows):
     lines.extend([r'\hline',r'\end{longtable}']);p.write_text('\n'.join(lines)+'\n',encoding='utf-8')
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--output',default='reproduction');modes=ap.add_mutually_exclusive_group();modes.add_argument('--require-byte-identical',action='store_true');modes.add_argument('--verify-certificates',action='store_true',help='portable mode (default), exact certificates and tables');ap.add_argument('--full-native',action='store_true');a=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--output',default='reproduction');modes=ap.add_mutually_exclusive_group();modes.add_argument('--require-byte-identical',action='store_true');modes.add_argument('--verify-certificates',action='store_true',help='portable mode (default), exact certificates and scientific rows; one diagnostic row tolerant');ap.add_argument('--full-native',action='store_true');a=ap.parse_args()
     if not a.require_byte_identical:
         for key in THREAD_KEYS: os.environ[key]='1'
         os.environ['PYTHONHASHSEED']='0'
@@ -75,7 +75,20 @@ def main():
             if not f.is_file() or sha(f)!=h:mismatches.append(name)
         rows=table(m);write_table(out/'article_tables.csv',rows);write_latex(out/'article_tables.tex',rows)
         table_match=all(sha(out/f'article_tables.{ext}')==sha(P/f'reference/article_tables.{ext}') for ext in ('csv','tex'))
-        # Exact table match can be too strict for last-digit numerical error estimates on another platform.
+        # Preserve raw generated CSV/TeX. Compare a temporary normalized copy only.
+        with (P/'reference/article_tables.csv').open(encoding='utf-8',newline='') as f:
+            reader=csv.reader(f); header=next(reader); archived_rows=list(reader)
+        table_errors,normalized=portable_table_rows(archived_rows,rows)
+        if header!=['section','metric','value','source']: table_errors.append('table header mismatch')
+        if not table_errors:
+            with tempfile.TemporaryDirectory(prefix='more-table-check-') as tmp:
+                tmp=Path(tmp)
+                write_table(tmp/'article_tables.csv',normalized)
+                write_latex(tmp/'article_tables.tex',normalized)
+                if not all(sha(tmp/f'article_tables.{ext}')==sha(P/f'reference/article_tables.{ext}') for ext in ('csv','tex')):
+                    table_errors.append('normalized table byte mismatch')
+        portable_table_match=not table_errors
+        # Exact mode still requires literal byte identity.
         # No mismatches are hidden: strict mode treats every mismatch as failure.
         report={'files_compared':len(expected),'byte_identical':len(expected)-len(mismatches),'byte_mismatches':mismatches,'article_tables_byte_identical':table_match,'article_table_rows':len(rows),'exact_certificates_verified':len(exact),'native_regression_requested':a.full_native,'python':sys.version.split()[0],'thread_environment':{k:os.environ.get(k) for k in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','PYTHONHASHSEED')}}
         if a.full_native:
@@ -92,7 +105,13 @@ def main():
             except (ValueError, OSError, TypeError) as exc:
                 unexpected.append('results/certification.json'); diagnostics['certification_error']=str(exc)
         if a.full_native:
-            if not report['studio25_integration_byte_identical']:unexpected.append('studio25_integration.json')
+            if not report['studio25_integration_byte_identical']:
+                try:
+                    errors,deltas=compare_integration(load(P/'reference/studio25_integration.json'),load(s/'results/integration_validation.json'))
+                    diagnostics['integration']=dict(errors=errors,absolute_changes=deltas)
+                    if errors: unexpected.append('studio25_integration.json')
+                except (ValueError,OSError,TypeError) as exc:
+                    unexpected.append('studio25_integration.json'); diagnostics['integration_error']=str(exc)
             if not report['studio30_advanced_byte_identical']:
                 try:
                     errors,deltas=compare(load(P/'reference/studio30_advanced.json'),load(s/'results/advanced/validation.json'),advanced_fields)
@@ -103,7 +122,9 @@ def main():
         report['verification_mode']='byte-identical' if a.require_byte_identical else 'portable'
         report['diagnostic_rtol']=1e-7; report['diagnostic_atol']=1e-8
         report['diagnostic_differences']=diagnostics;report['unexpected_differences']=unexpected
-        report['scientific_reproduction_passed']=table_match and not unexpected
+        report['article_tables_portable_match']=portable_table_match
+        report['article_tables_portable_errors']=table_errors
+        report['scientific_reproduction_passed']=(table_match if a.require_byte_identical else portable_table_match) and not unexpected
         (out/'certificate_verification.json').write_text(json.dumps(exact,indent=2)+'\n');(out/'reproduction_report.json').write_text(json.dumps(report,indent=2)+'\n');shutil.copytree(m/'results',out/'results',dirs_exist_ok=True)
         print(json.dumps(report,indent=2))
         if not report['scientific_reproduction_passed'] or (a.require_byte_identical and (mismatches or any(v is False for k,v in report.items() if k.endswith('_byte_identical')))):raise SystemExit(1)

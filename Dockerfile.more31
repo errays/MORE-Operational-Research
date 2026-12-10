@@ -13,6 +13,8 @@ RUN python -m pip install --no-cache-dir -r requirements-lock.txt
 COPY more31 more31
 COPY studio30/source studio30/source
 COPY studio30/examples studio30/examples
+COPY studio30/advanced_examples studio30/advanced_examples
+COPY studio30/reference_python studio30/reference_python
 COPY reference reference
 COPY tools tools
 COPY tests/fast tests/fast
