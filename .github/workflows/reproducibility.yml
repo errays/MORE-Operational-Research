@@ -50,3 +50,13 @@ jobs:
             reproduction/native_results/advanced/validation.json
             reproduction/results/certification.json
           if-no-files-found: warn
+
+  docker-historical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build historical MORE image
+        run: docker build --platform linux/amd64 -f Dockerfile.more31 -t more31-repro .
+      - name: Validate historical MORE container
+        run: docker run --rm --platform linux/amd64 more31-repro
