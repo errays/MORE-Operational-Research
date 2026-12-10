@@ -1,0 +1,11 @@
+# MORE 3.1: exact certificate contract
+
+LP: max c^T x subject to Ax <= b, x >= 0. For an optimal witness x,y, check x,y >= 0, Ax <= b, A^T y >= c, c^T x = b^T y. For infeasibility check y >= 0, A^T y >= 0 and b^T y < 0 (Farkas). All checks use Fraction; no float tolerance in this verifier. Unboundedness is not certified.
+
+MILP: max c^T x + e^T z, Ax + Dz <= b, x >= 0, z binary, k <= 12. For every z, verify the reduced LP with RHS b-Dz. The witness must cover each binary assignment once. Global optimum is max of certified feasible leaf values plus e^T z; infeasibility requires all leaves infeasible. Enumeration is exponential and not a general MILP proof format.
+
+QP: min 1/2 ||Rx-d||^2 + q^T x subject to Ax <= b, x >= 0. H=R^T R is PSD by construction. For witness x,y,z, require x,y,z >= 0, slack b-Ax >= 0, R^T(Rx-d)+q+A^T y-z=0, y_i slack_i=0, z_j x_j=0. Sufficient for global optimality in this convex family; no general nonconvex or infeasibility certification. Multiple optima are possible.
+
+JSON records: {kind, model, certificate}. LP model A,b,c; witness status, y and x for optimal. MILP model A,D,b,c,e; witness leaves [{z,witness}]. QP model R,d,q,A,b; witness x,y,z. Exact rationals should use JSON integers or strings (e.g. "3/7"); avoid binary floats. The original checker is authoritative for mathematical and dimension checks. This document is not a new proof of the MORE theory. Certificates only establish statements about their encoded models; empirical validity, intervention causality, novelty and comparative effectiveness require separate evidence.
+
+Archive verification: `python tools/verify_archived_certificates.py` checks inventory, SHA-256 and all rational witnesses without a numerical solver. Reproduction: `python tools/reproduce.py --verify-certificates --full-native` regenerates the historical pipeline; only allowlisted numerical diagnostics are tolerant (rtol 1e-7, atol 1e-8); certificate files and tables must remain byte-identical. `--require-byte-identical` is the original reference-environment audit (no thread override in the runner). No guarantees of bitwise identity or runtime across platforms. A rounded diagnostic shown in an official table can still cause an exact-table failure; report it, do not silently freeze or replace it.

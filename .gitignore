@@ -10,3 +10,7 @@ studio30/web/
 studio30/examples/exemple_sante.csv
 .env
 *.pem
+
+# Explicit restricted generated output policy
+**/reproduction/
+*.prof

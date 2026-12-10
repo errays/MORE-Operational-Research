@@ -1,0 +1,21 @@
+# Candidate recipe, not an image digest lock. Build and verify before publication.
+FROM golang:1.23.2-bookworm AS go
+FROM node:22.16.0-bookworm AS node
+FROM python:3.13.5-slim-bookworm
+COPY --from=go /usr/local/go /usr/local/go
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+ENV PATH=/usr/local/go/bin:$PATH CGO_ENABLED=0 PYTHONUNBUFFERED=1 \
+    OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+    BLIS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONHASHSEED=0
+WORKDIR /app
+COPY requirements-lock.txt .
+RUN python -m pip install --no-cache-dir -r requirements-lock.txt
+COPY more31 more31
+COPY studio30/source studio30/source
+COPY studio30/examples studio30/examples
+COPY reference reference
+COPY tools tools
+COPY tests/fast tests/fast
+RUN mkdir -p /app/reproduction && useradd --uid 10001 --create-home reviewer && chown -R reviewer /app
+USER reviewer
+CMD ["python", "tools/reproduce.py", "--verify-certificates", "--full-native"]
