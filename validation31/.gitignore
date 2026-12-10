@@ -1,0 +1,7 @@
+/evidence/*
+!/evidence/historical_hashes.json
+/patch_phase1/
+/README_FR.md
+/RELEASE_GATE_FR.md
+__pycache__/
+*.pyc
